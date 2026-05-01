@@ -1,7 +1,7 @@
 # Leetcode Progress Tracker
 
 **Goal:** 3 problems per week. Build confidence across all core patterns.
-**Started:** _(fill in when you start)_
+**Started:** 2026-05-01
 
 ---
 
@@ -10,13 +10,14 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
+| 2026-04-27 – 2026-05-03 | 1 | 3 | 🔄 in progress |
 
 ---
 
 ## Stats
-- Total solved: 0
-- Easy: 0 | Medium: 0 | Hard: 0
-- Tracker active since: _(fill in)_
+- Total solved: 1
+- Easy: 1 | Medium: 0 | Hard: 0
+- Tracker active since: 2026-05-01
 
 ---
 
@@ -25,6 +26,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-05-01 | 1 | Two Sum | Easy | Arrays & Hashing | 4 | Hash map approach |
 
 ---
 
@@ -33,6 +35,7 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
+| 1 | Two Sum | 2026-05-01 | 1 | 2.50 | 3 | 2026-05-04 | 0 | 0 |
 
 ---
 
@@ -61,7 +64,7 @@
 
 | Pattern | Target | Solved | Gap | Last New | Days Stale | Priority |
 |---------|--------|--------|-----|----------|------------|----------|
-| Arrays & Hashing | 10 | 0 | **10** | never | — | 🔥 urgent |
+| Arrays & Hashing | 10 | 1 | **9** | 2026-05-01 | 0 | 🔥 urgent |
 | Two Pointers | 5 | 0 | **5** | never | — | 🔥 urgent |
 | Sliding Window | 6 | 0 | **6** | never | — | 🔥 urgent |
 | Stack | 7 | 0 | **7** | never | — | 🔥 urgent |
@@ -84,7 +87,7 @@
 
 | Category | Problems Solved | Coverage Notes |
 |----------|----------------|----------------|
-| Arrays & Hashing | 0 | Not started |
+| Arrays & Hashing | 1 | Two Sum ✓ |
 | Two Pointers | 0 | Not started |
 | Sliding Window | 0 | Not started |
 | Stack | 0 | Not started |
