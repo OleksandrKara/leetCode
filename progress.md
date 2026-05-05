@@ -1,6 +1,6 @@
 # Leetcode Progress Tracker
 
-**Goal:** 15 problems by 2026-05-31 (Blind 75). 3/week pace to stay on track.
+**Goal:** 15 problems by 2026-05-31, 30 total by 2026-06-30 (Blind 75). 3/week in May, ~3.5/week in June.
 **Started:** 2026-05-01
 
 ---
