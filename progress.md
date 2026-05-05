@@ -43,7 +43,7 @@
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
 | 1 | Two Sum | 2026-05-05 | 2 | 2.60 | 7 | 2026-05-12 | 0 | 0 |
-| 20 | Valid Parentheses | 2026-05-05 | 1 | 2.36 | 3 | 2026-05-08 | 0 | 0 |
+| 20 | Valid Parentheses | 2026-05-05 | 2 | 2.46 | 7 | 2026-05-12 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-05-03 | 1 | 2.36 | 3 | 2026-05-06 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-05-04 | 1 | 2.36 | 3 | 2026-05-07 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-05-04 | 1 | 2.50 | 3 | 2026-05-07 | 0 | 0 |
@@ -125,7 +125,6 @@
 - #128 Longest Consecutive Sequence (conf 3) — borderline pass, EF 2.36, review sooner
 - #121 Best Time to Buy and Sell Stock (conf 3) — borderline pass, EF 2.36, review sooner
 - #3 Longest Substring Without Repeating Characters — 4 attempts across 4 days despite conf 4; watch for retention
-- #20 Valid Parentheses (conf 3) — Stack is a new pattern; EF 2.36, review due May 8
 
 ---
 
