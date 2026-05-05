@@ -1,6 +1,6 @@
 # Leetcode Progress Tracker
 
-**Goal:** 15 problems by 2026-05-31, 30 total by 2026-06-30 (Blind 75). 3/week in May, ~3.5/week in June.
+**Milestones:** 15 by May 31 · 30 by Jun 30 · 50 by Jul 31 · 75 by Aug 31 · 105 by Sep 30
 **Started:** 2026-05-01
 
 ---
