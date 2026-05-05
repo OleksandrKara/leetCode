@@ -10,14 +10,14 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-05-04 – 2026-05-10 | 5 | 3 | ✅ done |
+| 2026-05-04 – 2026-05-10 | 6 | 3 | ✅ done |
 | 2026-04-27 – 2026-05-03 | 2 | 3 | ❌ missed |
 
 ---
 
 ## Stats
-- Total solved: 7
-- Easy: 5 | Medium: 1 | Hard: 1
+- Total solved: 8
+- Easy: 5 | Medium: 2 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -27,6 +27,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-05-05 | 153 | Find Minimum in Rotated Sorted Array | Medium | Binary Search | 3+ | Solution needed; first binary search problem |
 | 2026-05-05 | 20 | Valid Parentheses | Easy | Stack | 1 | First stack problem; new pattern |
 | 2026-05-04 | 128 | Longest Consecutive Sequence | Hard | Arrays & Hashing | 2 | |
 | 2026-05-04 | 3 | Longest Substring Without Repeating Characters | Medium | Sliding Window | 4 | 4 attempts across May 1–4 |
@@ -42,9 +43,14 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
+| 153 | Find Minimum in Rotated Sorted Array | 2026-05-05 | 0 | 2.18 | 1 | 2026-05-06 | 1 | 0 |
+| 121 | Best Time to Buy and Sell Stock | 2026-05-03 | 1 | 2.36 | 3 | 2026-05-06 | 0 | 0 |
+| 128 | Longest Consecutive Sequence | 2026-05-04 | 1 | 2.36 | 3 | 2026-05-07 | 0 | 0 |
+| 3 | Longest Substring Without Repeating Characters | 2026-05-04 | 1 | 2.50 | 3 | 2026-05-07 | 0 | 0 |
+| 242 | Valid Anagram | 2026-05-04 | 1 | 2.50 | 3 | 2026-05-07 | 0 | 0 |
+| 125 | Valid Palindrome | 2026-05-04 | 1 | 2.50 | 3 | 2026-05-07 | 0 | 0 |
 | 1 | Two Sum | 2026-05-05 | 2 | 2.60 | 7 | 2026-05-12 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-05-05 | 2 | 2.46 | 7 | 2026-05-12 | 0 | 0 |
-| 121 | Best Time to Buy and Sell Stock | 2026-05-03 | 1 | 2.36 | 3 | 2026-05-06 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-05-04 | 1 | 2.36 | 3 | 2026-05-07 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-05-04 | 1 | 2.50 | 3 | 2026-05-07 | 0 | 0 |
 | 242 | Valid Anagram | 2026-05-04 | 1 | 2.50 | 3 | 2026-05-07 | 0 | 0 |
@@ -81,7 +87,7 @@
 | Two Pointers | 5 | 1 | **4** | 2026-05-04 | 0 | 🔥 urgent |
 | Sliding Window | 6 | 2 | **4** | 2026-05-04 | 0 | 🔥 urgent |
 | Stack | 7 | 1 | **6** | 2026-05-05 | 0 | 🔥 urgent |
-| Binary Search | 7 | 0 | **7** | never | — | 🔥 urgent |
+| Binary Search | 7 | 1 | **6** | 2026-05-05 | 0 | 🔥 urgent |
 | Linked List | 10 | 0 | **10** | never | — | 🔥 urgent |
 | Trees | 12 | 0 | **12** | never | — | 🔥 urgent |
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
@@ -104,7 +110,7 @@
 | Two Pointers | 1 | Valid Palindrome ✓ |
 | Sliding Window | 2 | Best Time to Buy and Sell Stock ✓, Longest Substring Without Repeating Characters ✓ |
 | Stack | 1 | Valid Parentheses ✓ |
-| Binary Search | 0 | Not started |
+| Binary Search | 1 | Find Minimum in Rotated Sorted Array ✓ |
 | Linked List | 0 | Not started |
 | Trees | 0 | Not started |
 | Tries | 0 | Not started |
@@ -122,6 +128,7 @@
 ## Weak Spots Summary
 *(use this to prioritize new problems — fills in as you go)*
 
+- #153 Find Minimum in Rotated Sorted Array (conf 2, Fails=1) — solution needed; key: compare nums[mid] vs nums[right] only; back tomorrow
 - #128 Longest Consecutive Sequence (conf 3) — borderline pass, EF 2.36, review sooner
 - #121 Best Time to Buy and Sell Stock (conf 3) — borderline pass, EF 2.36, review sooner
 - #3 Longest Substring Without Repeating Characters — 4 attempts across 4 days despite conf 4; watch for retention
