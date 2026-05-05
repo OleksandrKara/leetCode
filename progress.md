@@ -1,6 +1,6 @@
 # Leetcode Progress Tracker
 
-**Goal:** 3 problems per week. Build confidence across all core patterns.
+**Goal:** 15 problems by 2026-05-31 (Blind 75). 3/week pace to stay on track.
 **Started:** 2026-05-01
 
 ---
