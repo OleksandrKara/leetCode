@@ -43,7 +43,7 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 153 | Find Minimum in Rotated Sorted Array | 2026-05-05 | 0 | 2.18 | 1 | 2026-05-06 | 1 | 0 |
+| 153 | Find Minimum in Rotated Sorted Array | 2026-05-06 | 1 | 2.04 | 3 | 2026-05-09 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-05-03 | 1 | 2.36 | 3 | 2026-05-06 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-05-04 | 1 | 2.36 | 3 | 2026-05-07 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-05-04 | 1 | 2.50 | 3 | 2026-05-07 | 0 | 0 |
@@ -124,7 +124,7 @@
 ## Weak Spots Summary
 *(use this to prioritize new problems — fills in as you go)*
 
-- #153 Find Minimum in Rotated Sorted Array (conf 2, Fails=1) — solution needed; key: compare nums[mid] vs nums[right] only; back tomorrow
+- #153 Find Minimum in Rotated Sorted Array (conf 3) — concept solid; recurring mistake: while(left!=mid) instead of while(left<right); mid is derived, not a stable boundary
 - #128 Longest Consecutive Sequence (conf 3) — borderline pass, EF 2.36, review sooner
 - #121 Best Time to Buy and Sell Stock (conf 3) — borderline pass, EF 2.36, review sooner
 - #3 Longest Substring Without Repeating Characters — 4 attempts across 4 days despite conf 4; watch for retention
@@ -140,6 +140,9 @@
 ---
 
 ## Session Notes
+
+**2026-05-06**
+- #153 retry: conf 3, Fails cleared — concept solid, while-loop termination condition was the bug (left!=mid vs left<right)
 
 **2026-05-04**
 - Bulk-logged 6 problems from Blind 75 list (5 new + Two Sum already tracked)
