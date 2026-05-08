@@ -10,14 +10,14 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-05-04 – 2026-05-10 | 6 | 3 | ✅ done |
+| 2026-05-04 – 2026-05-10 | 7 | 3 | ✅ done |
 | 2026-04-27 – 2026-05-03 | 2 | 3 | ❌ missed |
 
 ---
 
 ## Stats
-- Total solved: 8
-- Easy: 5 | Medium: 2 | Hard: 1
+- Total solved: 9
+- Easy: 6 | Medium: 2 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -27,6 +27,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-05-08 | 206 | Reverse Linked List | Easy | Linked List | 1 | First linked list problem; save next before redirecting |
 | 2026-05-05 | 153 | Find Minimum in Rotated Sorted Array | Medium | Binary Search | 3+ | Solution needed; first binary search problem |
 | 2026-05-05 | 20 | Valid Parentheses | Easy | Stack | 1 | First stack problem; new pattern |
 | 2026-05-04 | 128 | Longest Consecutive Sequence | Hard | Arrays & Hashing | 2 | |
@@ -43,6 +44,7 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
+| 206 | Reverse Linked List | 2026-05-08 | 1 | 2.36 | 3 | 2026-05-11 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-05-06 | 1 | 2.04 | 3 | 2026-05-09 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-05-06 | 2 | 2.22 | 7 | 2026-05-13 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-05-07 | 2 | 2.36 | 7 | 2026-05-14 | 0 | 0 |
@@ -84,7 +86,7 @@
 | Sliding Window | 6 | 2 | **4** | 2026-05-04 | 0 | 🔥 urgent |
 | Stack | 7 | 1 | **6** | 2026-05-05 | 0 | 🔥 urgent |
 | Binary Search | 7 | 1 | **6** | 2026-05-05 | 0 | 🔥 urgent |
-| Linked List | 10 | 0 | **10** | never | — | 🔥 urgent |
+| Linked List | 10 | 1 | **9** | 2026-05-08 | 0 | 🔥 urgent |
 | Trees | 12 | 0 | **12** | never | — | 🔥 urgent |
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
 | Heap / Priority Queue | 7 | 0 | **7** | never | — | 🔥 urgent |
@@ -107,7 +109,7 @@
 | Sliding Window | 2 | Best Time to Buy and Sell Stock ✓, Longest Substring Without Repeating Characters ✓ |
 | Stack | 1 | Valid Parentheses ✓ |
 | Binary Search | 1 | Find Minimum in Rotated Sorted Array ✓ |
-| Linked List | 0 | Not started |
+| Linked List | 1 | Reverse Linked List ✓ |
 | Trees | 0 | Not started |
 | Tries | 0 | Not started |
 | Heap / Priority Queue | 0 | Not started |
