@@ -45,7 +45,7 @@
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
 | 206 | Reverse Linked List | 2026-05-08 | 1 | 2.36 | 3 | 2026-05-11 | 0 | 0 |
-| 153 | Find Minimum in Rotated Sorted Array | 2026-05-06 | 1 | 2.04 | 3 | 2026-05-09 | 0 | 0 |
+| 153 | Find Minimum in Rotated Sorted Array | 2026-05-09 | 2 | 2.04 | 7 | 2026-05-16 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-05-06 | 2 | 2.22 | 7 | 2026-05-13 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-05-07 | 2 | 2.36 | 7 | 2026-05-14 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-05-07 | 2 | 2.36 | 7 | 2026-05-14 | 0 | 0 |
@@ -126,7 +126,7 @@
 ## Weak Spots Summary
 *(use this to prioritize new problems — fills in as you go)*
 
-- #153 Find Minimum in Rotated Sorted Array (conf 3) — concept solid; recurring mistake: while(left!=mid) instead of while(left<right); mid is derived, not a stable boundary
+- #153 Find Minimum in Rotated Sorted Array (conf 4) — watch: compare values not indexes; while(left<right) is the termination
 - #128 Longest Consecutive Sequence — two traps: iterate mySet not nums (duplicates → O(n²)), guard checks start not end of sequence
 - #121 Best Time to Buy and Sell Stock (conf 3×2) — sticky concept: left = cheapest buy seen so far, move left when right is cheaper
 - #3 Longest Substring Without Repeating Characters (conf 3×2) — recurring friction: left/right both start at 0, while loop condition, moving left pointer inside inner loop
