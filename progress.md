@@ -46,7 +46,7 @@
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
 | 226 | Invert Binary Tree | 2026-05-10 | 0 | 2.18 | 1 | 2026-05-11 | 1 | 0 |
-| 206 | Reverse Linked List | 2026-05-08 | 1 | 2.36 | 3 | 2026-05-11 | 0 | 0 |
+| 206 | Reverse Linked List | 2026-05-11 | 2 | 2.46 | 7 | 2026-05-18 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-05-09 | 2 | 2.04 | 7 | 2026-05-16 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-05-06 | 2 | 2.22 | 7 | 2026-05-13 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-05-07 | 2 | 2.36 | 7 | 2026-05-14 | 0 | 0 |
