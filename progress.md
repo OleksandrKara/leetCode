@@ -59,7 +59,7 @@
 | 242 | Valid Anagram | 2026-05-07 | 2 | 2.60 | 7 | 2026-05-14 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-05-07 | 2 | 2.60 | 7 | 2026-05-14 | 0 | 0 |
 | 1 | Two Sum | 2026-05-05 | 2 | 2.60 | 7 | 2026-05-12 | 0 | 0 |
-| 20 | Valid Parentheses | 2026-05-05 | 2 | 2.46 | 7 | 2026-05-12 | 0 | 0 |
+| 20 | Valid Parentheses | 2026-05-12 | 0 | 2.14 | 1 | 2026-05-13 | 1 | 0 |
 
 ---
 
@@ -134,6 +134,7 @@
 *(use this to prioritize new problems — fills in as you go)*
 
 - #100 Same Tree (conf 2, Fails=1) — null checks first, then val, then recurse; same skeleton as #572
+- #20 Valid Parentheses (conf 2, Fails=1) — recurring trap: two loops instead of one; map direction closing→opening
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
 - #153 Find Minimum in Rotated Sorted Array (conf 4) — watch: compare values not indexes; while(left<right) is the termination
 - #128 Longest Consecutive Sequence — two traps: iterate mySet not nums (duplicates → O(n²)), guard checks start not end of sequence
