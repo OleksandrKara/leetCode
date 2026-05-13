@@ -11,14 +11,14 @@
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
 | 2026-05-04 – 2026-05-10 | 8 | 3 | ✅ done |
-| 2026-05-11 – 2026-05-17 | 3 | 3 | ✅ done |
+| 2026-05-11 – 2026-05-17 | 4 | 3 | ✅ done |
 | 2026-04-27 – 2026-05-03 | 2 | 3 | ❌ missed |
 
 ---
 
 ## Stats
-- Total solved: 12
-- Easy: 9 | Medium: 2 | Hard: 1
+- Total solved: 13
+- Easy: 10 | Medium: 2 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -28,6 +28,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-05-12 | 572 | Subtree of Another Tree | Easy | Trees | 1 | Solution needed; reuses isSameTree; base cases: subRoot==null→true, root==null→false |
 | 2026-05-11 | 100 | Same Tree | Easy | Trees | 1 | Conf 2 fail; close but looked up; pattern: null checks first, then val, then recurse |
 | 2026-05-11 | 104 | Maximum Depth of Binary Tree | Easy | Trees | 1 | Recursion still new; aha: 1 + Math.max(left, right) |
 | 2026-05-10 | 226 | Invert Binary Tree | Easy | Trees | 1 | First tree problem; recursion new concept; solution needed |
@@ -48,6 +49,7 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
+| 572 | Subtree of Another Tree | 2026-05-12 | 0 | 2.18 | 1 | 2026-05-13 | 1 | 0 |
 | 100 | Same Tree | 2026-05-12 | 1 | 2.28 | 3 | 2026-05-15 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-05-11 | 1 | 2.36 | 3 | 2026-05-14 | 0 | 0 |
 | 226 | Invert Binary Tree | 2026-05-11 | 1 | 2.28 | 3 | 2026-05-14 | 0 | 0 |
@@ -94,7 +96,7 @@
 | Stack | 7 | 1 | **6** | 2026-05-05 | 0 | 🔥 urgent |
 | Binary Search | 7 | 1 | **6** | 2026-05-05 | 0 | 🔥 urgent |
 | Linked List | 10 | 1 | **9** | 2026-05-08 | 0 | 🔥 urgent |
-| Trees | 12 | 3 | **9** | 2026-05-11 | 0 | 🔥 urgent |
+| Trees | 12 | 4 | **8** | 2026-05-12 | 0 | 🔥 urgent |
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
 | Heap / Priority Queue | 7 | 0 | **7** | never | — | 🔥 urgent |
 | Backtracking | 8 | 0 | **8** | never | — | 🔥 urgent |
@@ -117,7 +119,7 @@
 | Stack | 1 | Valid Parentheses ✓ |
 | Binary Search | 1 | Find Minimum in Rotated Sorted Array ✓ |
 | Linked List | 1 | Reverse Linked List ✓ |
-| Trees | 3 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓ |
+| Trees | 4 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓ |
 | Tries | 0 | Not started |
 | Heap / Priority Queue | 0 | Not started |
 | Backtracking | 0 | Not started |
@@ -134,6 +136,7 @@
 *(use this to prioritize new problems — fills in as you go)*
 
 - #100 Same Tree — clicked on retry (conf 5); null checks first, then val, then recurse
+- #572 Subtree of Another Tree (conf 2, Fails=1) — solution needed; subRoot==null→true is counterintuitive; reuses isSameTree
 - #20 Valid Parentheses (conf 2, Fails=1) — recurring trap: two loops instead of one; map direction closing→opening
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
 - #153 Find Minimum in Rotated Sorted Array (conf 4) — watch: compare values not indexes; while(left<right) is the termination
