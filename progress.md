@@ -49,7 +49,7 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 572 | Subtree of Another Tree | 2026-05-12 | 0 | 2.18 | 1 | 2026-05-13 | 1 | 0 |
+| 572 | Subtree of Another Tree | 2026-05-13 | 1 | 2.04 | 3 | 2026-05-16 | 0 | 0 |
 | 100 | Same Tree | 2026-05-12 | 1 | 2.28 | 3 | 2026-05-15 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-05-11 | 1 | 2.36 | 3 | 2026-05-14 | 0 | 0 |
 | 226 | Invert Binary Tree | 2026-05-11 | 1 | 2.28 | 3 | 2026-05-14 | 0 | 0 |
@@ -136,7 +136,7 @@
 *(use this to prioritize new problems — fills in as you go)*
 
 - #100 Same Tree — clicked on retry (conf 5); null checks first, then val, then recurse
-- #572 Subtree of Another Tree (conf 2, Fails=1) — solution needed; subRoot==null→true is counterintuitive; reuses isSameTree
+- #572 Subtree of Another Tree (conf 3) — sticky: subRoot==null→true counterintuitive; watch retention at May 16 review
 - #20 Valid Parentheses (conf 2, Fails=1) — recurring trap: two loops instead of one; map direction closing→opening
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
 - #153 Find Minimum in Rotated Sorted Array (conf 4) — watch: compare values not indexes; while(left<right) is the termination
