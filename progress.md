@@ -57,7 +57,7 @@
 | 153 | Find Minimum in Rotated Sorted Array | 2026-05-09 | 2 | 2.04 | 7 | 2026-05-16 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-05-06 | 2 | 2.22 | 7 | 2026-05-13 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-05-07 | 2 | 2.36 | 7 | 2026-05-14 | 0 | 0 |
-| 3 | Longest Substring Without Repeating Characters | 2026-05-07 | 2 | 2.36 | 7 | 2026-05-14 | 0 | 0 |
+| 3 | Longest Substring Without Repeating Characters | 2026-05-14 | 3 | 2.36 | 17 | 2026-05-31 | 0 | 0 |
 | 242 | Valid Anagram | 2026-05-07 | 2 | 2.60 | 7 | 2026-05-14 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-05-07 | 2 | 2.60 | 7 | 2026-05-14 | 0 | 0 |
 | 1 | Two Sum | 2026-05-12 | 3 | 2.70 | 18 | 2026-05-30 | 0 | 0 |
