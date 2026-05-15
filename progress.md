@@ -52,7 +52,7 @@
 | 572 | Subtree of Another Tree | 2026-05-13 | 1 | 2.04 | 3 | 2026-05-16 | 0 | 0 |
 | 100 | Same Tree | 2026-05-15 | 2 | 2.38 | 7 | 2026-05-22 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-05-15 | 2 | 2.22 | 7 | 2026-05-22 | 0 | 0 |
-| 226 | Invert Binary Tree | 2026-05-11 | 1 | 2.28 | 3 | 2026-05-14 | 0 | 0 |
+| 226 | Invert Binary Tree | 2026-05-15 | 2 | 2.38 | 7 | 2026-05-22 | 0 | 0 |
 | 206 | Reverse Linked List | 2026-05-11 | 2 | 2.46 | 7 | 2026-05-18 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-05-09 | 2 | 2.04 | 7 | 2026-05-16 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-05-06 | 2 | 2.22 | 7 | 2026-05-13 | 0 | 0 |
