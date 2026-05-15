@@ -59,7 +59,7 @@
 | 128 | Longest Consecutive Sequence | 2026-05-07 | 2 | 2.36 | 7 | 2026-05-14 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-05-14 | 3 | 2.36 | 17 | 2026-05-31 | 0 | 0 |
 | 242 | Valid Anagram | 2026-05-07 | 2 | 2.60 | 7 | 2026-05-14 | 0 | 0 |
-| 125 | Valid Palindrome | 2026-05-07 | 2 | 2.60 | 7 | 2026-05-14 | 0 | 0 |
+| 125 | Valid Palindrome | 2026-05-15 | 3 | 2.70 | 18 | 2026-06-02 | 0 | 0 |
 | 1 | Two Sum | 2026-05-12 | 3 | 2.70 | 18 | 2026-05-30 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-05-13 | 1 | 2.24 | 3 | 2026-05-16 | 0 | 0 |
 
