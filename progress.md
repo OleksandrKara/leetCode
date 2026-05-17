@@ -11,14 +11,14 @@
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
 | 2026-05-04 – 2026-05-10 | 8 | 3 | ✅ done |
-| 2026-05-11 – 2026-05-17 | 4 | 3 | ✅ done |
+| 2026-05-11 – 2026-05-17 | 5 | 3 | ✅ done |
 | 2026-04-27 – 2026-05-03 | 2 | 3 | ❌ missed |
 
 ---
 
 ## Stats
-- Total solved: 13
-- Easy: 10 | Medium: 2 | Hard: 1
+- Total solved: 14
+- Easy: 11 | Medium: 2 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -28,6 +28,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-05-17 | 21 | Merge Two Sorted Lists | Easy | Linked List | 1 | Solution needed; iterative dummy node approach; while both != null, pick smaller, attach remainder |
 | 2026-05-12 | 572 | Subtree of Another Tree | Easy | Trees | 1 | Solution needed; reuses isSameTree; base cases: subRoot==null→true, root==null→false |
 | 2026-05-11 | 100 | Same Tree | Easy | Trees | 1 | Conf 2 fail; close but looked up; pattern: null checks first, then val, then recurse |
 | 2026-05-11 | 104 | Maximum Depth of Binary Tree | Easy | Trees | 1 | Recursion still new; aha: 1 + Math.max(left, right) |
@@ -53,6 +54,7 @@
 | 100 | Same Tree | 2026-05-15 | 2 | 2.38 | 7 | 2026-05-22 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-05-15 | 2 | 2.22 | 7 | 2026-05-22 | 0 | 0 |
 | 226 | Invert Binary Tree | 2026-05-15 | 2 | 2.38 | 7 | 2026-05-22 | 0 | 0 |
+| 21 | Merge Two Sorted Lists | 2026-05-17 | 0 | 2.18 | 1 | 2026-05-18 | 1 | 0 |
 | 206 | Reverse Linked List | 2026-05-11 | 2 | 2.46 | 7 | 2026-05-18 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-05-17 | 3 | 2.14 | 14 | 2026-05-31 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-05-06 | 2 | 2.22 | 7 | 2026-05-13 | 0 | 0 |
@@ -95,7 +97,7 @@
 | Sliding Window | 6 | 2 | **4** | 2026-05-04 | 0 | 🔥 urgent |
 | Stack | 7 | 1 | **6** | 2026-05-05 | 0 | 🔥 urgent |
 | Binary Search | 7 | 1 | **6** | 2026-05-05 | 0 | 🔥 urgent |
-| Linked List | 10 | 1 | **9** | 2026-05-08 | 0 | 🔥 urgent |
+| Linked List | 10 | 2 | **8** | 2026-05-17 | 0 | 🔥 urgent |
 | Trees | 12 | 4 | **8** | 2026-05-12 | 0 | 🔥 urgent |
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
 | Heap / Priority Queue | 7 | 0 | **7** | never | — | 🔥 urgent |
@@ -118,7 +120,7 @@
 | Sliding Window | 2 | Best Time to Buy and Sell Stock ✓, Longest Substring Without Repeating Characters ✓ |
 | Stack | 1 | Valid Parentheses ✓ |
 | Binary Search | 1 | Find Minimum in Rotated Sorted Array ✓ |
-| Linked List | 1 | Reverse Linked List ✓ |
+| Linked List | 2 | Reverse Linked List ✓, Merge Two Sorted Lists ✓ |
 | Trees | 4 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓ |
 | Tries | 0 | Not started |
 | Heap / Priority Queue | 0 | Not started |
@@ -136,6 +138,7 @@
 *(use this to prioritize new problems — fills in as you go)*
 
 - #100 Same Tree — clicked on retry (conf 5); null checks first, then val, then recurse
+- #21 Merge Two Sorted Lists (conf 2, Fails=1) — dummy node pattern; while both != null pick smaller; attach remainder
 - #572 Subtree of Another Tree (conf 3) — sticky: subRoot==null→true counterintuitive; watch retention at May 16 review
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
