@@ -49,7 +49,7 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 572 | Subtree of Another Tree | 2026-05-13 | 1 | 2.04 | 3 | 2026-05-16 | 0 | 0 |
+| 572 | Subtree of Another Tree | 2026-05-17 | 2 | 2.04 | 7 | 2026-05-24 | 0 | 0 |
 | 100 | Same Tree | 2026-05-15 | 2 | 2.38 | 7 | 2026-05-22 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-05-15 | 2 | 2.22 | 7 | 2026-05-22 | 0 | 0 |
 | 226 | Invert Binary Tree | 2026-05-15 | 2 | 2.38 | 7 | 2026-05-22 | 0 | 0 |
