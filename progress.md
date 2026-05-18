@@ -54,7 +54,7 @@
 | 100 | Same Tree | 2026-05-15 | 2 | 2.38 | 7 | 2026-05-22 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-05-15 | 2 | 2.22 | 7 | 2026-05-22 | 0 | 0 |
 | 226 | Invert Binary Tree | 2026-05-15 | 2 | 2.38 | 7 | 2026-05-22 | 0 | 0 |
-| 21 | Merge Two Sorted Lists | 2026-05-17 | 0 | 2.18 | 1 | 2026-05-18 | 1 | 0 |
+| 21 | Merge Two Sorted Lists | 2026-05-18 | 1 | 2.28 | 3 | 2026-05-21 | 0 | 0 |
 | 206 | Reverse Linked List | 2026-05-11 | 2 | 2.46 | 7 | 2026-05-18 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-05-17 | 3 | 2.14 | 14 | 2026-05-31 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-05-06 | 2 | 2.22 | 7 | 2026-05-13 | 0 | 0 |
@@ -138,7 +138,7 @@
 *(use this to prioritize new problems — fills in as you go)*
 
 - #100 Same Tree — clicked on retry (conf 5); null checks first, then val, then recurse
-- #21 Merge Two Sorted Lists (conf 2, Fails=1) — dummy node pattern; while both != null pick smaller; attach remainder
+- #21 Merge Two Sorted Lists — clicked on retry (conf 5); dummy node pattern locked in
 - #572 Subtree of Another Tree (conf 3) — sticky: subRoot==null→true counterintuitive; watch retention at May 16 review
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
