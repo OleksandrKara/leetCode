@@ -55,7 +55,7 @@
 | 104 | Maximum Depth of Binary Tree | 2026-05-15 | 2 | 2.22 | 7 | 2026-05-22 | 0 | 0 |
 | 226 | Invert Binary Tree | 2026-05-15 | 2 | 2.38 | 7 | 2026-05-22 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-05-18 | 1 | 2.28 | 3 | 2026-05-21 | 0 | 0 |
-| 206 | Reverse Linked List | 2026-05-11 | 2 | 2.46 | 7 | 2026-05-18 | 0 | 0 |
+| 206 | Reverse Linked List | 2026-05-18 | 3 | 2.46 | 17 | 2026-06-04 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-05-17 | 3 | 2.14 | 14 | 2026-05-31 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-05-06 | 2 | 2.22 | 7 | 2026-05-13 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-05-15 | 3 | 2.22 | 17 | 2026-06-01 | 0 | 0 |
