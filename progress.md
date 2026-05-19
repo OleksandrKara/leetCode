@@ -57,7 +57,7 @@
 | 21 | Merge Two Sorted Lists | 2026-05-18 | 1 | 2.28 | 3 | 2026-05-21 | 0 | 0 |
 | 206 | Reverse Linked List | 2026-05-18 | 3 | 2.46 | 17 | 2026-06-04 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-05-17 | 3 | 2.14 | 14 | 2026-05-31 | 0 | 0 |
-| 121 | Best Time to Buy and Sell Stock | 2026-05-06 | 2 | 2.22 | 7 | 2026-05-13 | 0 | 0 |
+| 121 | Best Time to Buy and Sell Stock | 2026-05-19 | 3 | 2.08 | 16 | 2026-06-04 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-05-15 | 3 | 2.22 | 17 | 2026-06-01 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-05-14 | 3 | 2.36 | 17 | 2026-05-31 | 0 | 0 |
 | 242 | Valid Anagram | 2026-05-15 | 3 | 2.70 | 18 | 2026-06-02 | 0 | 0 |
