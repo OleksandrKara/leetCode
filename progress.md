@@ -56,7 +56,7 @@
 | 100 | Same Tree | 2026-05-15 | 2 | 2.38 | 7 | 2026-05-22 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-05-15 | 2 | 2.22 | 7 | 2026-05-22 | 0 | 0 |
 | 226 | Invert Binary Tree | 2026-05-15 | 2 | 2.38 | 7 | 2026-05-22 | 0 | 0 |
-| 49 | Group Anagrams | 2026-05-19 | 0 | 2.18 | 1 | 2026-05-20 | 1 | 0 |
+| 49 | Group Anagrams | 2026-05-20 | 1 | 2.28 | 3 | 2026-05-23 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-05-18 | 1 | 2.28 | 3 | 2026-05-21 | 0 | 0 |
 | 206 | Reverse Linked List | 2026-05-18 | 3 | 2.46 | 17 | 2026-06-04 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-05-17 | 3 | 2.14 | 14 | 2026-05-31 | 0 | 0 |
@@ -141,7 +141,7 @@
 *(use this to prioritize new problems — fills in as you go)*
 
 - #100 Same Tree — clicked on retry (conf 5); null checks first, then val, then recurse
-- #49 Group Anagrams (conf 2, Fails=1) — sorted char key as HashMap key; computeIfAbsent; return new ArrayList<>(map.values())
+- #49 Group Anagrams — clicked on retry (conf 5); sorted char key + computeIfAbsent pattern locked in
 - #21 Merge Two Sorted Lists — clicked on retry (conf 5); dummy node pattern locked in
 - #572 Subtree of Another Tree (conf 3) — sticky: subRoot==null→true counterintuitive; watch retention at May 16 review
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
