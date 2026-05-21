@@ -59,7 +59,7 @@
 | 226 | Invert Binary Tree | 2026-05-15 | 2 | 2.38 | 7 | 2026-05-22 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-05-20 | 1 | 2.36 | 3 | 2026-05-23 | 0 | 0 |
 | 49 | Group Anagrams | 2026-05-20 | 1 | 2.28 | 3 | 2026-05-23 | 0 | 0 |
-| 21 | Merge Two Sorted Lists | 2026-05-18 | 1 | 2.28 | 3 | 2026-05-21 | 0 | 0 |
+| 21 | Merge Two Sorted Lists | 2026-05-21 | 2 | 2.38 | 7 | 2026-05-28 | 0 | 0 |
 | 206 | Reverse Linked List | 2026-05-18 | 3 | 2.46 | 17 | 2026-06-04 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-05-17 | 3 | 2.14 | 14 | 2026-05-31 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-05-19 | 3 | 2.08 | 16 | 2026-06-04 | 0 | 0 |
