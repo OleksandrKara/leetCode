@@ -59,7 +59,7 @@
 | 33 | Search in Rotated Sorted Array | 2026-05-22 | 1 | 2.36 | 3 | 2026-05-25 | 0 | 0 |
 | 572 | Subtree of Another Tree | 2026-05-17 | 2 | 2.04 | 7 | 2026-05-24 | 0 | 0 |
 | 100 | Same Tree | 2026-05-21 | 3 | 2.48 | 17 | 2026-06-07 | 0 | 0 |
-| 104 | Maximum Depth of Binary Tree | 2026-05-15 | 2 | 2.22 | 7 | 2026-05-22 | 0 | 0 |
+| 104 | Maximum Depth of Binary Tree | 2026-05-22 | 3 | 2.32 | 16 | 2026-06-07 | 0 | 0 |
 | 226 | Invert Binary Tree | 2026-05-15 | 2 | 2.38 | 7 | 2026-05-22 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-05-20 | 1 | 2.36 | 3 | 2026-05-23 | 0 | 0 |
 | 49 | Group Anagrams | 2026-05-20 | 1 | 2.28 | 3 | 2026-05-23 | 0 | 0 |
