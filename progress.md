@@ -11,15 +11,15 @@
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
 | 2026-05-04 – 2026-05-10 | 8 | 3 | ✅ done |
-| 2026-05-18 – 2026-05-24 | 2 | 3 | 🔄 in progress |
+| 2026-05-18 – 2026-05-24 | 3 | 3 | ✅ done |
 | 2026-05-11 – 2026-05-17 | 5 | 3 | ✅ done |
 | 2026-04-27 – 2026-05-03 | 2 | 3 | ❌ missed |
 
 ---
 
 ## Stats
-- Total solved: 16
-- Easy: 11 | Medium: 4 | Hard: 1
+- Total solved: 17
+- Easy: 11 | Medium: 5 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -29,6 +29,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-05-21 | 11 | Container With Most Water | Medium | Two Pointers | 1 | Two pointers clicked immediately; width = right−left, move shorter pointer inward |
 | 2026-05-20 | 347 | Top K Frequent Elements | Medium | Arrays & Hashing | 1 | Freq map + stream sort by value desc + limit(k) + mapToInt + toArray |
 | 2026-05-19 | 49 | Group Anagrams | Medium | Arrays & Hashing | 1 | Solution needed; sorted char key → HashMap<String,List<String>>; computeIfAbsent; return new ArrayList<>(map.values()) |
 | 2026-05-17 | 21 | Merge Two Sorted Lists | Easy | Linked List | 1 | Solution needed; iterative dummy node approach; while both != null, pick smaller, attach remainder |
@@ -53,6 +54,7 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
+| 11 | Container With Most Water | 2026-05-21 | 1 | 2.60 | 3 | 2026-05-24 | 0 | 0 |
 | 572 | Subtree of Another Tree | 2026-05-17 | 2 | 2.04 | 7 | 2026-05-24 | 0 | 0 |
 | 100 | Same Tree | 2026-05-21 | 3 | 2.48 | 17 | 2026-06-07 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-05-15 | 2 | 2.22 | 7 | 2026-05-22 | 0 | 0 |
@@ -98,7 +100,7 @@
 | Pattern | Target | Solved | Gap | Last New | Days Stale | Priority |
 |---------|--------|--------|-----|----------|------------|----------|
 | Arrays & Hashing | 10 | 5 | **5** | 2026-05-20 | 0 | 🔥 urgent |
-| Two Pointers | 5 | 1 | **4** | 2026-05-04 | 0 | 🔥 urgent |
+| Two Pointers | 5 | 2 | **3** | 2026-05-21 | 0 | 🔥 urgent |
 | Sliding Window | 6 | 2 | **4** | 2026-05-04 | 0 | 🔥 urgent |
 | Stack | 7 | 1 | **6** | 2026-05-05 | 0 | 🔥 urgent |
 | Binary Search | 7 | 1 | **6** | 2026-05-05 | 0 | 🔥 urgent |
@@ -121,7 +123,7 @@
 | Category | Problems Solved | Coverage Notes |
 |----------|----------------|----------------|
 | Arrays & Hashing | 5 | Two Sum ✓, Valid Anagram ✓, Longest Consecutive Sequence ✓, Group Anagrams ✓, Top K Frequent Elements ✓ |
-| Two Pointers | 1 | Valid Palindrome ✓ |
+| Two Pointers | 2 | Valid Palindrome ✓, Container With Most Water ✓ |
 | Sliding Window | 2 | Best Time to Buy and Sell Stock ✓, Longest Substring Without Repeating Characters ✓ |
 | Stack | 1 | Valid Parentheses ✓ |
 | Binary Search | 1 | Find Minimum in Rotated Sorted Array ✓ |
@@ -164,6 +166,9 @@
 ---
 
 ## Session Notes
+
+**2026-05-21**
+- #11 Container With Most Water: conf 5, first attempt — two-pointer pattern clicked immediately without hints
 
 **2026-05-06**
 - #153 retry: conf 3, Fails cleared — concept solid, while-loop termination condition was the bug (left!=mid vs left<right)
