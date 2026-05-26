@@ -57,7 +57,7 @@
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
 | 11 | Container With Most Water | 2026-05-25 | 2 | 2.70 | 7 | 2026-06-01 | 0 | 0 |
 | 33 | Search in Rotated Sorted Array | 2026-05-25 | 2 | 2.46 | 7 | 2026-06-01 | 0 | 0 |
-| 572 | Subtree of Another Tree | 2026-05-17 | 2 | 2.04 | 7 | 2026-05-24 | 0 | 0 |
+| 572 | Subtree of Another Tree | 2026-05-25 | 3 | 2.04 | 14 | 2026-06-08 | 0 | 0 |
 | 100 | Same Tree | 2026-05-21 | 3 | 2.48 | 17 | 2026-06-07 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-05-22 | 3 | 2.32 | 16 | 2026-06-07 | 0 | 0 |
 | 226 | Invert Binary Tree | 2026-05-22 | 3 | 2.38 | 17 | 2026-06-08 | 0 | 0 |
@@ -149,7 +149,7 @@
 - #100 Same Tree — clicked on retry (conf 5); null checks first, then val, then recurse
 - #49 Group Anagrams — clicked on retry (conf 5); sorted char key + computeIfAbsent pattern locked in
 - #21 Merge Two Sorted Lists — clicked on retry (conf 5); dummy node pattern locked in
-- #572 Subtree of Another Tree (conf 3) — sticky: subRoot==null→true counterintuitive; watch retention at May 16 review
+- #572 Subtree of Another Tree (conf 4) — recurring trap: returned isSameTree instead of isSubtree in recursive call; had to check past submission
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
 - #33 Search in Rotated Sorted Array (conf 3) — slowness on range-check step; trap: return the index when mid==target, not the value
