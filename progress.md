@@ -10,6 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
+| 2026-05-25 – 2026-05-31 | 2 | 3 | 🔄 in progress |
 | 2026-05-04 – 2026-05-10 | 8 | 3 | ✅ done |
 | 2026-05-18 – 2026-05-24 | 4 | 3 | ✅ done |
 | 2026-05-11 – 2026-05-17 | 5 | 3 | ✅ done |
@@ -18,8 +19,8 @@
 ---
 
 ## Stats
-- Total solved: 18
-- Easy: 11 | Medium: 6 | Hard: 1
+- Total solved: 20
+- Easy: 12 | Medium: 7 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -29,6 +30,8 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-05-27 | 5 | Longest Palindromic Substring | Medium | Dynamic Programming | 1 | Conf 3; needed implementation then bugs reproducing it — expand-around-center, check odd + even centers, track best (start,len) |
+| 2026-05-27 | 235 | Lowest Common Ancestor of a Binary Search Tree | Easy | Trees | 1 | Conf 4; learned new BST trick — compare both vals to node, walk toward the split point (first node between p and q) |
 | 2026-05-22 | 33 | Search in Rotated Sorted Array | Medium | Binary Search | 1 | Conf 3; slow on range-check step; edge case trap: return index not value |
 | 2026-05-21 | 11 | Container With Most Water | Medium | Two Pointers | 1 | Two pointers clicked immediately; width = right−left, move shorter pointer inward |
 | 2026-05-20 | 347 | Top K Frequent Elements | Medium | Arrays & Hashing | 1 | Freq map + stream sort by value desc + limit(k) + mapToInt + toArray |
@@ -72,6 +75,8 @@
 | 242 | Valid Anagram | 2026-05-15 | 3 | 2.70 | 18 | 2026-06-02 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-05-15 | 3 | 2.70 | 18 | 2026-06-02 | 0 | 0 |
 | 1 | Two Sum | 2026-05-12 | 3 | 2.70 | 18 | 2026-05-30 | 0 | 0 |
+| 235 | Lowest Common Ancestor of a BST | 2026-05-27 | 1 | 2.50 | 3 | 2026-05-30 | 0 | 0 |
+| 5 | Longest Palindromic Substring | 2026-05-27 | 1 | 2.36 | 3 | 2026-05-30 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-05-25 | 3 | 2.44 | 16 | 2026-06-10 | 0 | 0 |
 
 ---
@@ -107,12 +112,12 @@
 | Stack | 7 | 1 | **6** | 2026-05-05 | 0 | 🔥 urgent |
 | Binary Search | 7 | 2 | **5** | 2026-05-22 | 0 | 🔥 urgent |
 | Linked List | 10 | 2 | **8** | 2026-05-17 | 0 | 🔥 urgent |
-| Trees | 12 | 4 | **8** | 2026-05-12 | 0 | 🔥 urgent |
+| Trees | 12 | 5 | **7** | 2026-05-27 | 0 | 🔥 urgent |
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
 | Heap / Priority Queue | 7 | 0 | **7** | never | — | 🔥 urgent |
 | Backtracking | 8 | 0 | **8** | never | — | 🔥 urgent |
 | Graphs | 10 | 0 | **10** | never | — | 🔥 urgent |
-| Dynamic Programming | 12 | 0 | **12** | never | — | 🔥 urgent |
+| Dynamic Programming | 12 | 1 | **11** | 2026-05-27 | 0 | 🔥 urgent |
 | Greedy | 8 | 0 | **8** | never | — | 🔥 urgent |
 | Intervals | 5 | 0 | **5** | never | — | 🔥 urgent |
 | Bit Manipulation | 5 | 0 | **5** | never | — | 🔥 urgent |
@@ -130,12 +135,12 @@
 | Stack | 1 | Valid Parentheses ✓ |
 | Binary Search | 2 | Find Minimum in Rotated Sorted Array ✓, Search in Rotated Sorted Array ✓ |
 | Linked List | 2 | Reverse Linked List ✓, Merge Two Sorted Lists ✓ |
-| Trees | 4 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓ |
+| Trees | 5 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓ |
 | Tries | 0 | Not started |
 | Heap / Priority Queue | 0 | Not started |
 | Backtracking | 0 | Not started |
 | Graphs | 0 | Not started |
-| Dynamic Programming | 0 | Not started |
+| Dynamic Programming | 1 | Longest Palindromic Substring ✓ (expand-around-center) |
 | Greedy | 0 | Not started |
 | Intervals | 0 | Not started |
 | Bit Manipulation | 0 | Not started |
@@ -146,6 +151,7 @@
 ## Weak Spots Summary
 *(use this to prioritize new problems — fills in as you go)*
 
+- #5 Longest Palindromic Substring (conf 3) — needed implementation, then bugs reproducing it; watch: expand from both odd (i,i) and even (i,i+1) centers, helper returns length, recover substring from best (start,len)
 - #100 Same Tree — clicked on retry (conf 5); null checks first, then val, then recurse
 - #49 Group Anagrams — clicked on retry (conf 5); sorted char key + computeIfAbsent pattern locked in
 - #21 Merge Two Sorted Lists — clicked on retry (conf 5); dummy node pattern locked in
@@ -169,6 +175,10 @@
 ---
 
 ## Session Notes
+
+**2026-05-27**
+- #235 Lowest Common Ancestor of a BST: conf 4, new pattern learned — exploit BST ordering instead of generic LCA. If both p and q < node, go left; both > node, go right; otherwise node is the split point = LCA. O(h), no extra space.
+- #5 Longest Palindromic Substring: conf 3, first DP-category problem (DP 0→1). Looked up implementation, then bugs reproducing expand-around-center. Key friction: handling odd vs even centers and recovering the substring from the best (start, length). Worth a clean re-derive on next review.
 
 **2026-05-22**
 - #33 Search in Rotated Sorted Array: conf 3 — range-check logic slow; index-not-value edge case noted
