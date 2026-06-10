@@ -10,6 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
+| 2026-06-09 – 2026-06-15 | 1 | 3 | 🔄 in progress |
 | 2026-06-02 – 2026-06-08 | 2 | 3 | ❌ missed |
 | 2026-05-25 – 2026-05-31 | 3 | 3 | ✅ done |
 | 2026-05-04 – 2026-05-10 | 8 | 3 | ✅ done |
@@ -20,8 +21,8 @@
 ---
 
 ## Stats
-- Total solved: 23
-- Easy: 13 | Medium: 9 | Hard: 1
+- Total solved: 24
+- Easy: 13 | Medium: 10 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -31,6 +32,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-06-09 | 98 | Validate Binary Search Tree | Medium | Trees | 3+ | Conf 3; painful, "easy to forget"; min/max bounds recursion — left subtree gets new max=node.val, right subtree gets new min=node.val; aha: violations can come from any ancestor, not just parent; use long bounds for Integer.MIN/MAX_VALUE edge cases |
 | 2026-06-08 | 141 | Linked List Cycle | Easy | Linked List | 1 | Conf 5; HashSet<ListNode> of node references (not values — duplicates exist); while not null, check before add; fast return true or false |
 | 2026-06-08 | 102 | Binary Tree Level Order Traversal | Medium | Trees | 1 | Grade 2 fail; overcomplicated with 2-node method signature; needed AI. Aha: dfs(node, level, map) — single node, pass node.left/right in recursion; LinkedHashMap preserves level order |
 | 2026-05-31 | 200 | Number of Islands | Medium | Graphs | 1 | Conf 2 fail; watched + repeated. First Graph problem. Flood-fill: count = # of fresh sinks initiated; sink mutates grid (cell → '0') to prevent re-count; recursion guards = OOB + cell != '1' |
@@ -68,6 +70,7 @@
 | 100 | Same Tree | 2026-06-07 | 4 | 2.58 | 42 | 2026-07-19 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-06-07 | 4 | 2.42 | 37 | 2026-07-14 | 0 | 0 |
 | 226 | Invert Binary Tree | 2026-06-09 | 1 | 2.16 | 3 | 2026-06-12 | 0 | 0 |
+| 98 | Validate Binary Search Tree | 2026-06-09 | 1 | 2.36 | 3 | 2026-06-12 | 0 | 0 |
 | 102 | Binary Tree Level Order Traversal | 2026-06-09 | 1 | 2.18 | 3 | 2026-06-12 | 0 | 0 |
 | 141 | Linked List Cycle | 2026-06-08 | 1 | 2.60 | 3 | 2026-06-11 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-06-05 | 3 | 2.46 | 17 | 2026-06-22 | 0 | 0 |
@@ -119,7 +122,7 @@
 | Stack | 7 | 1 | **6** | 2026-05-05 | 0 | 🔥 urgent |
 | Binary Search | 7 | 2 | **5** | 2026-05-22 | 0 | 🔥 urgent |
 | Linked List | 10 | 3 | **7** | 2026-06-08 | 0 | 🔥 urgent |
-| Trees | 12 | 6 | **6** | 2026-06-08 | 0 | 🔥 urgent |
+| Trees | 12 | 7 | **5** | 2026-06-09 | 0 | 🔥 urgent |
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
 | Heap / Priority Queue | 7 | 0 | **7** | never | — | 🔥 urgent |
 | Backtracking | 8 | 0 | **8** | never | — | 🔥 urgent |
@@ -142,7 +145,7 @@
 | Stack | 1 | Valid Parentheses ✓ |
 | Binary Search | 2 | Find Minimum in Rotated Sorted Array ✓, Search in Rotated Sorted Array ✓ |
 | Linked List | 3 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓ |
-| Trees | 6 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓ |
+| Trees | 7 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓, Validate Binary Search Tree ✓ |
 | Tries | 0 | Not started |
 | Heap / Priority Queue | 0 | Not started |
 | Backtracking | 0 | Not started |
@@ -188,6 +191,7 @@
 
 **2026-06-09**
 - #226 Invert Binary Tree: conf 5, Fails cleared. Key moment: resisted urge to overcomplicate — kept the swap simple. Reps 0→1, next 2026-06-12.
+- #98 Validate Binary Search Tree: **new problem** (Trees 6→7, Gap 6→5). Conf 3, 3+ attempts, "painful." Aha: BST validity is bound-inheritance, not parent-only comparison — left subtree tightens upper bound to node.val, right subtree tightens lower bound to node.val; a violation can trace back to any ancestor. Trap to remember: use `long` bounds (Integer.MIN/MAX_VALUE edge cases). New SR entry: Reps 0→1, EF 2.36, next 2026-06-12.
 - #235 LCA of BST: conf 5, Fails cleared. BST split-point pattern locked. Reps 0→1, next 2026-06-12.
 - #102 Binary Tree Level Order Traversal: conf 4, Fails cleared. User flags it as "easy to forget." Reps 0→1, EF stable at 2.18, next 2026-06-12.
 - #200 Number of Islands: conf 3. Aha immediate (count fresh flood starts, sink visited). Three impl bugs: `int` instead of `char` in the `'1'` check; `grid.length` instead of `grid.length-1` in bounds; mutating `i`/`j` with `++` inside the recursive call instead of passing `i+1`/`i-1`/`j+1`/`j-1`. Pattern lodged, execution still rough. Reps 2→3, EF 2.28→2.14, next 2026-06-25.
