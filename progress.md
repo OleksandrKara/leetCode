@@ -10,7 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-06-09 – 2026-06-15 | 1 | 3 | 🔄 in progress |
+| 2026-06-09 – 2026-06-15 | 2 | 3 | 🔄 in progress |
 | 2026-06-02 – 2026-06-08 | 2 | 3 | ❌ missed |
 | 2026-05-25 – 2026-05-31 | 3 | 3 | ✅ done |
 | 2026-05-04 – 2026-05-10 | 8 | 3 | ✅ done |
@@ -21,8 +21,8 @@
 ---
 
 ## Stats
-- Total solved: 24
-- Easy: 13 | Medium: 10 | Hard: 1
+- Total solved: 25
+- Easy: 14 | Medium: 10 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -32,6 +32,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-06-11 | 346 | Moving Average from Data Stream | Easy | Sliding Window | 1 | Conf 4; first time using Queue interface — looked up poll()/remove() difference (special-value vs exception on empty); learned ArrayDeque is the default Queue/Deque impl over LinkedList (array-backed, no null elements, better cache locality) |
 | 2026-06-09 | 98 | Validate Binary Search Tree | Medium | Trees | 3+ | Conf 3; painful, "easy to forget"; min/max bounds recursion — left subtree gets new max=node.val, right subtree gets new min=node.val; aha: violations can come from any ancestor, not just parent; use long bounds for Integer.MIN/MAX_VALUE edge cases |
 | 2026-06-08 | 141 | Linked List Cycle | Easy | Linked List | 1 | Conf 5; HashSet<ListNode> of node references (not values — duplicates exist); while not null, check before add; fast return true or false |
 | 2026-06-08 | 102 | Binary Tree Level Order Traversal | Medium | Trees | 1 | Grade 2 fail; overcomplicated with 2-node method signature; needed AI. Aha: dfs(node, level, map) — single node, pass node.left/right in recursion; LinkedHashMap preserves level order |
@@ -87,6 +88,7 @@
 | 235 | Lowest Common Ancestor of a BST | 2026-06-09 | 1 | 2.06 | 3 | 2026-06-12 | 0 | 0 |
 | 5 | Longest Palindromic Substring | 2026-06-08 | 2 | 2.14 | 7 | 2026-06-15 | 0 | 0 |
 | 200 | Number of Islands | 2026-06-09 | 3 | 2.14 | 16 | 2026-06-25 | 0 | 0 |
+| 346 | Moving Average from Data Stream | 2026-06-11 | 1 | 2.50 | 3 | 2026-06-14 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
 
 ---
@@ -118,7 +120,7 @@
 |---------|--------|--------|-----|----------|------------|----------|
 | Arrays & Hashing | 10 | 5 | **5** | 2026-05-20 | 0 | 🔥 urgent |
 | Two Pointers | 5 | 2 | **3** | 2026-05-21 | 0 | 🔥 urgent |
-| Sliding Window | 6 | 2 | **4** | 2026-05-04 | 0 | 🔥 urgent |
+| Sliding Window | 6 | 3 | **3** | 2026-06-11 | 0 | 🔥 urgent |
 | Stack | 7 | 1 | **6** | 2026-05-05 | 0 | 🔥 urgent |
 | Binary Search | 7 | 2 | **5** | 2026-05-22 | 0 | 🔥 urgent |
 | Linked List | 10 | 3 | **7** | 2026-06-08 | 0 | 🔥 urgent |
@@ -141,7 +143,7 @@
 |----------|----------------|----------------|
 | Arrays & Hashing | 5 | Two Sum ✓, Valid Anagram ✓, Longest Consecutive Sequence ✓, Group Anagrams ✓, Top K Frequent Elements ✓ |
 | Two Pointers | 2 | Valid Palindrome ✓, Container With Most Water ✓ |
-| Sliding Window | 2 | Best Time to Buy and Sell Stock ✓, Longest Substring Without Repeating Characters ✓ |
+| Sliding Window | 3 | Best Time to Buy and Sell Stock ✓, Longest Substring Without Repeating Characters ✓, Moving Average from Data Stream ✓ |
 | Stack | 1 | Valid Parentheses ✓ |
 | Binary Search | 2 | Find Minimum in Rotated Sorted Array ✓, Search in Rotated Sorted Array ✓ |
 | Linked List | 3 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓ |
@@ -190,6 +192,7 @@
 ## Session Notes
 
 **2026-06-11**
+- #346 Moving Average from Data Stream: **new problem** (Sliding Window 2→3, Gap 4→3). Conf 4, first time using Java's Queue interface — learned poll()/peek()/offer() (return special value on empty/full) vs remove()/element()/add() (throw exception); ArrayDeque is the default Queue/Deque impl over LinkedList. New SR entry: Reps 0→1, EF 2.50, next 2026-06-14.
 - #20 Valid Parentheses: conf 5, Reps 3→4. Two-loop trap (closing→opening map, single stack) is solid. Interval jumps to 39d, next 2026-07-20.
 - #3 Longest Substring Without Repeating Characters: conf 5, Reps 1→2. **Two consecutive conf-5/4 reviews** after a long run of fails — sliding window + hashmap bookkeeping has finally consolidated. Interval 3→7, next 2026-06-18, EF still recovering at 1.82.
 - #141 Linked List Cycle: conf 5, Reps 1→2. Solved with iterative approach this time vs. recursion-based on first solve — comfortable across both styles. Interval 3→7, next 2026-06-18, EF→2.70.
