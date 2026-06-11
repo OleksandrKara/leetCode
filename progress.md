@@ -72,7 +72,7 @@
 | 226 | Invert Binary Tree | 2026-06-09 | 1 | 2.16 | 3 | 2026-06-12 | 0 | 0 |
 | 98 | Validate Binary Search Tree | 2026-06-09 | 1 | 2.36 | 3 | 2026-06-12 | 0 | 0 |
 | 102 | Binary Tree Level Order Traversal | 2026-06-09 | 1 | 2.18 | 3 | 2026-06-12 | 0 | 0 |
-| 141 | Linked List Cycle | 2026-06-08 | 1 | 2.60 | 3 | 2026-06-11 | 0 | 0 |
+| 141 | Linked List Cycle | 2026-06-11 | 2 | 2.70 | 7 | 2026-06-18 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-06-05 | 3 | 2.46 | 17 | 2026-06-22 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-05 | 3 | 2.48 | 17 | 2026-06-22 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-05-28 | 3 | 2.48 | 17 | 2026-06-14 | 0 | 0 |
@@ -192,6 +192,7 @@
 **2026-06-11**
 - #20 Valid Parentheses: conf 5, Reps 3→4. Two-loop trap (closing→opening map, single stack) is solid. Interval jumps to 39d, next 2026-07-20.
 - #3 Longest Substring Without Repeating Characters: conf 5, Reps 1→2. **Two consecutive conf-5/4 reviews** after a long run of fails — sliding window + hashmap bookkeeping has finally consolidated. Interval 3→7, next 2026-06-18, EF still recovering at 1.82.
+- #141 Linked List Cycle: conf 5, Reps 1→2. Solved with iterative approach this time vs. recursion-based on first solve — comfortable across both styles. Interval 3→7, next 2026-06-18, EF→2.70.
 
 **2026-06-09**
 - #226 Invert Binary Tree: conf 5, Fails cleared. Key moment: resisted urge to overcomplicate — kept the swap simple. Reps 0→1, next 2026-06-12.
