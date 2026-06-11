@@ -80,14 +80,14 @@
 | 153 | Find Minimum in Rotated Sorted Array | 2026-06-06 | 4 | 2.14 | 30 | 2026-07-06 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-06-06 | 4 | 2.08 | 33 | 2026-07-09 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-06-06 | 4 | 2.32 | 39 | 2026-07-15 | 0 | 0 |
-| 3 | Longest Substring Without Repeating Characters | 2026-06-08 | 1 | 1.72 | 3 | 2026-06-11 | 0 | 0 |
+| 3 | Longest Substring Without Repeating Characters | 2026-06-11 | 2 | 1.82 | 7 | 2026-06-18 | 0 | 0 |
 | 242 | Valid Anagram | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 1 | Two Sum | 2026-06-04 | 4 | 2.80 | 50 | 2026-07-24 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-06-09 | 1 | 2.06 | 3 | 2026-06-12 | 0 | 0 |
 | 5 | Longest Palindromic Substring | 2026-06-08 | 2 | 2.14 | 7 | 2026-06-15 | 0 | 0 |
 | 200 | Number of Islands | 2026-06-09 | 3 | 2.14 | 16 | 2026-06-25 | 0 | 0 |
-| 20 | Valid Parentheses | 2026-05-25 | 3 | 2.44 | 16 | 2026-06-10 | 0 | 0 |
+| 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
 
 ---
 
@@ -188,6 +188,10 @@
 ---
 
 ## Session Notes
+
+**2026-06-11**
+- #20 Valid Parentheses: conf 5, Reps 3→4. Two-loop trap (closing→opening map, single stack) is solid. Interval jumps to 39d, next 2026-07-20.
+- #3 Longest Substring Without Repeating Characters: conf 5, Reps 1→2. **Two consecutive conf-5/4 reviews** after a long run of fails — sliding window + hashmap bookkeeping has finally consolidated. Interval 3→7, next 2026-06-18, EF still recovering at 1.82.
 
 **2026-06-09**
 - #226 Invert Binary Tree: conf 5, Fails cleared. Key moment: resisted urge to overcomplicate — kept the swap simple. Reps 0→1, next 2026-06-12.
