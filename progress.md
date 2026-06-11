@@ -10,7 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-06-09 – 2026-06-15 | 3 | 3 | ✅ done |
+| 2026-06-09 – 2026-06-15 | 4 | 3 | ✅ done |
 | 2026-06-02 – 2026-06-08 | 2 | 3 | ❌ missed |
 | 2026-05-25 – 2026-05-31 | 3 | 3 | ✅ done |
 | 2026-05-04 – 2026-05-10 | 8 | 3 | ✅ done |
@@ -21,8 +21,8 @@
 ---
 
 ## Stats
-- Total solved: 26
-- Easy: 14 | Medium: 11 | Hard: 1
+- Total solved: 27
+- Easy: 15 | Medium: 11 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -32,6 +32,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-06-11 | 217 | Contains Duplicate | Easy | Arrays & Hashing | 1 | Conf 5, independent. One-pass HashSet — `!set.add(num)` returns true on first repeat; caught own bug on the final return value (false, not true) by checking against the example output |
 | 2026-06-11 | 15 | 3Sum | Medium | Two Pointers | many | Conf 2 fail; needed AI assistance — many bugs, classic dedup edge cases. Aha (pre-code, self-derived): sorted array → moving left pointer right increases sum, moving right pointer left decreases sum, so you can navigate to target=0 deterministically |
 | 2026-06-11 | 346 | Moving Average from Data Stream | Easy | Sliding Window | 1 | Conf 4; first time using Queue interface — looked up poll()/remove() difference (special-value vs exception on empty); learned ArrayDeque is the default Queue/Deque impl over LinkedList (array-backed, no null elements, better cache locality) |
 | 2026-06-09 | 98 | Validate Binary Search Tree | Medium | Trees | 3+ | Conf 3; painful, "easy to forget"; min/max bounds recursion — left subtree gets new max=node.val, right subtree gets new min=node.val; aha: violations can come from any ancestor, not just parent; use long bounds for Integer.MIN/MAX_VALUE edge cases |
@@ -91,6 +92,7 @@
 | 200 | Number of Islands | 2026-06-09 | 3 | 2.14 | 16 | 2026-06-25 | 0 | 0 |
 | 346 | Moving Average from Data Stream | 2026-06-11 | 1 | 2.50 | 3 | 2026-06-14 | 0 | 0 |
 | 15 | 3Sum | 2026-06-11 | 0 | 2.18 | 1 | 2026-06-12 | 1 | 0 |
+| 217 | Contains Duplicate | 2026-06-11 | 1 | 2.60 | 3 | 2026-06-14 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
 
 ---
@@ -120,7 +122,7 @@
 
 | Pattern | Target | Solved | Gap | Last New | Days Stale | Priority |
 |---------|--------|--------|-----|----------|------------|----------|
-| Arrays & Hashing | 10 | 5 | **5** | 2026-05-20 | 0 | 🔥 urgent |
+| Arrays & Hashing | 10 | 6 | **4** | 2026-06-11 | 0 | 🔥 urgent |
 | Two Pointers | 5 | 3 | **2** | 2026-06-11 | 0 | 🔥 urgent |
 | Sliding Window | 6 | 3 | **3** | 2026-06-11 | 0 | 🔥 urgent |
 | Stack | 7 | 1 | **6** | 2026-05-05 | 0 | 🔥 urgent |
@@ -143,7 +145,7 @@
 
 | Category | Problems Solved | Coverage Notes |
 |----------|----------------|----------------|
-| Arrays & Hashing | 5 | Two Sum ✓, Valid Anagram ✓, Longest Consecutive Sequence ✓, Group Anagrams ✓, Top K Frequent Elements ✓ |
+| Arrays & Hashing | 6 | Two Sum ✓, Valid Anagram ✓, Longest Consecutive Sequence ✓, Group Anagrams ✓, Top K Frequent Elements ✓, Contains Duplicate ✓ |
 | Two Pointers | 3 | Valid Palindrome ✓, Container With Most Water ✓, 3Sum ✓ |
 | Sliding Window | 3 | Best Time to Buy and Sell Stock ✓, Longest Substring Without Repeating Characters ✓, Moving Average from Data Stream ✓ |
 | Stack | 1 | Valid Parentheses ✓ |
@@ -195,6 +197,7 @@
 ## Session Notes
 
 **2026-06-11**
+- #217 Contains Duplicate: **new problem** (Arrays & Hashing 5→6, Gap 5→4). Conf 5, independent. One-pass `!set.add(num)`; caught own bug (wrong final return value) by checking against the example output before finalizing — good self-verification habit. Reps 0→1, EF 2.60, next 2026-06-14.
 - #15 3Sum: **new problem** (Two Pointers 2→3, Gap 3→2). Conf 2 fail, needed AI — many bugs, classic dedup pitfalls. Got the core insight right *before* coding (sorted array → left++ increases sum, right-- decreases sum → deterministic walk to target=0), but translating that into correct loop/skip logic broke down. Tight retry tomorrow (Fails=1, Interval=1).
 - #346 Moving Average from Data Stream: **new problem** (Sliding Window 2→3, Gap 4→3). Conf 4, first time using Java's Queue interface — learned poll()/peek()/offer() (return special value on empty/full) vs remove()/element()/add() (throw exception); ArrayDeque is the default Queue/Deque impl over LinkedList. New SR entry: Reps 0→1, EF 2.50, next 2026-06-14.
 - #20 Valid Parentheses: conf 5, Reps 3→4. Two-loop trap (closing→opening map, single stack) is solid. Interval jumps to 39d, next 2026-07-20.
