@@ -10,7 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-06-09 – 2026-06-15 | 2 | 3 | 🔄 in progress |
+| 2026-06-09 – 2026-06-15 | 3 | 3 | ✅ done |
 | 2026-06-02 – 2026-06-08 | 2 | 3 | ❌ missed |
 | 2026-05-25 – 2026-05-31 | 3 | 3 | ✅ done |
 | 2026-05-04 – 2026-05-10 | 8 | 3 | ✅ done |
@@ -21,8 +21,8 @@
 ---
 
 ## Stats
-- Total solved: 25
-- Easy: 14 | Medium: 10 | Hard: 1
+- Total solved: 26
+- Easy: 14 | Medium: 11 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -32,6 +32,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-06-11 | 15 | 3Sum | Medium | Two Pointers | many | Conf 2 fail; needed AI assistance — many bugs, classic dedup edge cases. Aha (pre-code, self-derived): sorted array → moving left pointer right increases sum, moving right pointer left decreases sum, so you can navigate to target=0 deterministically |
 | 2026-06-11 | 346 | Moving Average from Data Stream | Easy | Sliding Window | 1 | Conf 4; first time using Queue interface — looked up poll()/remove() difference (special-value vs exception on empty); learned ArrayDeque is the default Queue/Deque impl over LinkedList (array-backed, no null elements, better cache locality) |
 | 2026-06-09 | 98 | Validate Binary Search Tree | Medium | Trees | 3+ | Conf 3; painful, "easy to forget"; min/max bounds recursion — left subtree gets new max=node.val, right subtree gets new min=node.val; aha: violations can come from any ancestor, not just parent; use long bounds for Integer.MIN/MAX_VALUE edge cases |
 | 2026-06-08 | 141 | Linked List Cycle | Easy | Linked List | 1 | Conf 5; HashSet<ListNode> of node references (not values — duplicates exist); while not null, check before add; fast return true or false |
@@ -89,6 +90,7 @@
 | 5 | Longest Palindromic Substring | 2026-06-08 | 2 | 2.14 | 7 | 2026-06-15 | 0 | 0 |
 | 200 | Number of Islands | 2026-06-09 | 3 | 2.14 | 16 | 2026-06-25 | 0 | 0 |
 | 346 | Moving Average from Data Stream | 2026-06-11 | 1 | 2.50 | 3 | 2026-06-14 | 0 | 0 |
+| 15 | 3Sum | 2026-06-11 | 0 | 2.18 | 1 | 2026-06-12 | 1 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
 
 ---
@@ -119,7 +121,7 @@
 | Pattern | Target | Solved | Gap | Last New | Days Stale | Priority |
 |---------|--------|--------|-----|----------|------------|----------|
 | Arrays & Hashing | 10 | 5 | **5** | 2026-05-20 | 0 | 🔥 urgent |
-| Two Pointers | 5 | 2 | **3** | 2026-05-21 | 0 | 🔥 urgent |
+| Two Pointers | 5 | 3 | **2** | 2026-06-11 | 0 | 🔥 urgent |
 | Sliding Window | 6 | 3 | **3** | 2026-06-11 | 0 | 🔥 urgent |
 | Stack | 7 | 1 | **6** | 2026-05-05 | 0 | 🔥 urgent |
 | Binary Search | 7 | 2 | **5** | 2026-05-22 | 0 | 🔥 urgent |
@@ -142,7 +144,7 @@
 | Category | Problems Solved | Coverage Notes |
 |----------|----------------|----------------|
 | Arrays & Hashing | 5 | Two Sum ✓, Valid Anagram ✓, Longest Consecutive Sequence ✓, Group Anagrams ✓, Top K Frequent Elements ✓ |
-| Two Pointers | 2 | Valid Palindrome ✓, Container With Most Water ✓ |
+| Two Pointers | 3 | Valid Palindrome ✓, Container With Most Water ✓, 3Sum ✓ |
 | Sliding Window | 3 | Best Time to Buy and Sell Stock ✓, Longest Substring Without Repeating Characters ✓, Moving Average from Data Stream ✓ |
 | Stack | 1 | Valid Parentheses ✓ |
 | Binary Search | 2 | Find Minimum in Rotated Sorted Array ✓, Search in Rotated Sorted Array ✓ |
@@ -171,6 +173,7 @@
 - #21 Merge Two Sorted Lists — clicked on retry (conf 5); dummy node pattern locked in
 - #572 Subtree of Another Tree (conf 4) — recurring trap: returned isSameTree instead of isSubtree in recursive call; had to check past submission
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
+- #15 3Sum (conf 2 fail, AI-assisted) — got the core two-pointer insight unaided (sorted → left++ raises sum, right-- lowers sum, converge to 0), but execution broke down on the classic dedup traps: skip duplicate `nums[i]` for the outer loop, skip duplicate `nums[left]`/`nums[right]` *after* finding a match (not before), and remember to move both pointers inward on a match. Tight retry 2026-06-12 — focus on writing the skip-duplicate logic cleanly from the insight, not from memory of broken code.
 - #102 Binary Tree Level Order Traversal — conf 4 after a grade-2 fail yesterday; user explicitly flags "easy to forget." The thing to anchor: `dfs(node, level, map)` — single-node signature, LinkedHashMap preserves insertion order for free. If next rep (2026-06-12) drops below conf 4, treat EF suppression as warranted.
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
 - #33 Search in Rotated Sorted Array (conf 3 → conf 4) — aha immediate: find sorted half first. Two traps: use `l < r` not `l != r`; use `l = mid + 1` not `l = mid` (infinite loop otherwise). HashSet workaround for -1 case is unnecessary — just `return -1` after the while loop exits.
@@ -192,6 +195,7 @@
 ## Session Notes
 
 **2026-06-11**
+- #15 3Sum: **new problem** (Two Pointers 2→3, Gap 3→2). Conf 2 fail, needed AI — many bugs, classic dedup pitfalls. Got the core insight right *before* coding (sorted array → left++ increases sum, right-- decreases sum → deterministic walk to target=0), but translating that into correct loop/skip logic broke down. Tight retry tomorrow (Fails=1, Interval=1).
 - #346 Moving Average from Data Stream: **new problem** (Sliding Window 2→3, Gap 4→3). Conf 4, first time using Java's Queue interface — learned poll()/peek()/offer() (return special value on empty/full) vs remove()/element()/add() (throw exception); ArrayDeque is the default Queue/Deque impl over LinkedList. New SR entry: Reps 0→1, EF 2.50, next 2026-06-14.
 - #20 Valid Parentheses: conf 5, Reps 3→4. Two-loop trap (closing→opening map, single stack) is solid. Interval jumps to 39d, next 2026-07-20.
 - #3 Longest Substring Without Repeating Characters: conf 5, Reps 1→2. **Two consecutive conf-5/4 reviews** after a long run of fails — sliding window + hashmap bookkeeping has finally consolidated. Interval 3→7, next 2026-06-18, EF still recovering at 1.82.
