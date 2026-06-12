@@ -10,7 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-06-09 – 2026-06-15 | 4 | 3 | ✅ done |
+| 2026-06-09 – 2026-06-15 | 5 | 3 | ✅ done |
 | 2026-06-02 – 2026-06-08 | 2 | 3 | ❌ missed |
 | 2026-05-25 – 2026-05-31 | 3 | 3 | ✅ done |
 | 2026-05-04 – 2026-05-10 | 8 | 3 | ✅ done |
@@ -21,8 +21,8 @@
 ---
 
 ## Stats
-- Total solved: 27
-- Easy: 15 | Medium: 11 | Hard: 1
+- Total solved: 28
+- Easy: 16 | Medium: 11 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -32,6 +32,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-06-12 | 191 | Number of 1 Bits | Easy | Bit Manipulation | 1 | Conf 3; first exposure to `&` and `>>>`. `n & 1` masks to the rightmost bit (only position where mask is 1), `n >>>= 1` shifts right filling with 0 (unsigned, unlike `>>` which sign-extends). Loop while n != 0, count when (n&1)==1 |
 | 2026-06-11 | 217 | Contains Duplicate | Easy | Arrays & Hashing | 1 | Conf 5, independent. One-pass HashSet — `!set.add(num)` returns true on first repeat; caught own bug on the final return value (false, not true) by checking against the example output |
 | 2026-06-11 | 15 | 3Sum | Medium | Two Pointers | many | Conf 2 fail; needed AI assistance — many bugs, classic dedup edge cases. Aha (pre-code, self-derived): sorted array → moving left pointer right increases sum, moving right pointer left decreases sum, so you can navigate to target=0 deterministically |
 | 2026-06-11 | 346 | Moving Average from Data Stream | Easy | Sliding Window | 1 | Conf 4; first time using Queue interface — looked up poll()/remove() difference (special-value vs exception on empty); learned ArrayDeque is the default Queue/Deque impl over LinkedList (array-backed, no null elements, better cache locality) |
@@ -93,6 +94,7 @@
 | 346 | Moving Average from Data Stream | 2026-06-11 | 1 | 2.50 | 3 | 2026-06-14 | 0 | 0 |
 | 15 | 3Sum | 2026-06-11 | 0 | 2.18 | 1 | 2026-06-12 | 1 | 0 |
 | 217 | Contains Duplicate | 2026-06-11 | 1 | 2.60 | 3 | 2026-06-14 | 0 | 0 |
+| 191 | Number of 1 Bits | 2026-06-12 | 1 | 2.36 | 3 | 2026-06-15 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
 
 ---
@@ -136,7 +138,7 @@
 | Dynamic Programming | 12 | 1 | **11** | 2026-05-27 | 0 | 🔥 urgent |
 | Greedy | 8 | 0 | **8** | never | — | 🔥 urgent |
 | Intervals | 5 | 0 | **5** | never | — | 🔥 urgent |
-| Bit Manipulation | 5 | 0 | **5** | never | — | 🔥 urgent |
+| Bit Manipulation | 5 | 1 | **4** | 2026-06-12 | 0 | 🔥 urgent |
 | Math | 3 | 0 | **3** | never | — | 🔥 urgent |
 
 ---
@@ -159,7 +161,7 @@
 | Dynamic Programming | 1 | Longest Palindromic Substring ✓ (expand-around-center) |
 | Greedy | 0 | Not started |
 | Intervals | 0 | Not started |
-| Bit Manipulation | 0 | Not started |
+| Bit Manipulation | 1 | Number of 1 Bits ✓ |
 | Math | 0 | Not started |
 
 ---
@@ -195,6 +197,9 @@
 ---
 
 ## Session Notes
+
+**2026-06-12**
+- #191 Number of 1 Bits: **new problem** (Bit Manipulation 0→1, Gap 5→4 — pattern unlocked). Conf 3, first exposure to `&` and `>>>`. Key mental model: `n & 1` masks everything except the rightmost bit; `n >>>= 1` shifts right with zero-fill (unsigned), unlike `>>` which sign-extends. Loop: while `n != 0`, check `(n & 1) == 1` to count, then `n >>>= 1`. New SR entry: Reps 0→1, EF 2.36, next 2026-06-15.
 
 **2026-06-11**
 - #217 Contains Duplicate: **new problem** (Arrays & Hashing 5→6, Gap 5→4). Conf 5, independent. One-pass `!set.add(num)`; caught own bug (wrong final return value) by checking against the example output before finalizing — good self-verification habit. Reps 0→1, EF 2.60, next 2026-06-14.
