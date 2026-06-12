@@ -10,7 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-06-09 – 2026-06-15 | 5 | 3 | ✅ done |
+| 2026-06-09 – 2026-06-15 | 6 | 3 | ✅ done |
 | 2026-06-02 – 2026-06-08 | 2 | 3 | ❌ missed |
 | 2026-05-25 – 2026-05-31 | 3 | 3 | ✅ done |
 | 2026-05-04 – 2026-05-10 | 8 | 3 | ✅ done |
@@ -21,8 +21,8 @@
 ---
 
 ## Stats
-- Total solved: 28
-- Easy: 16 | Medium: 11 | Hard: 1
+- Total solved: 29
+- Easy: 17 | Medium: 11 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -32,6 +32,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-06-12 | 268 | Missing Number | Easy | Bit Manipulation | 1 | Conf 5, independent. Second bit-manipulation problem same day — pattern building fast |
 | 2026-06-12 | 191 | Number of 1 Bits | Easy | Bit Manipulation | 1 | Conf 3; first exposure to `&` and `>>>`. `n & 1` masks to the rightmost bit (only position where mask is 1), `n >>>= 1` shifts right filling with 0 (unsigned, unlike `>>` which sign-extends). Loop while n != 0, count when (n&1)==1 |
 | 2026-06-11 | 217 | Contains Duplicate | Easy | Arrays & Hashing | 1 | Conf 5, independent. One-pass HashSet — `!set.add(num)` returns true on first repeat; caught own bug on the final return value (false, not true) by checking against the example output |
 | 2026-06-11 | 15 | 3Sum | Medium | Two Pointers | many | Conf 2 fail; needed AI assistance — many bugs, classic dedup edge cases. Aha (pre-code, self-derived): sorted array → moving left pointer right increases sum, moving right pointer left decreases sum, so you can navigate to target=0 deterministically |
@@ -95,6 +96,7 @@
 | 15 | 3Sum | 2026-06-12 | 1 | 2.18 | 3 | 2026-06-15 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-06-11 | 1 | 2.60 | 3 | 2026-06-14 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-06-12 | 1 | 2.36 | 3 | 2026-06-15 | 0 | 0 |
+| 268 | Missing Number | 2026-06-12 | 1 | 2.60 | 3 | 2026-06-15 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
 
 ---
@@ -138,7 +140,7 @@
 | Dynamic Programming | 12 | 1 | **11** | 2026-05-27 | 0 | 🔥 urgent |
 | Greedy | 8 | 0 | **8** | never | — | 🔥 urgent |
 | Intervals | 5 | 0 | **5** | never | — | 🔥 urgent |
-| Bit Manipulation | 5 | 1 | **4** | 2026-06-12 | 0 | 🔥 urgent |
+| Bit Manipulation | 5 | 2 | **3** | 2026-06-12 | 0 | 🔥 urgent |
 | Math | 3 | 0 | **3** | never | — | 🔥 urgent |
 
 ---
@@ -161,7 +163,7 @@
 | Dynamic Programming | 1 | Longest Palindromic Substring ✓ (expand-around-center) |
 | Greedy | 0 | Not started |
 | Intervals | 0 | Not started |
-| Bit Manipulation | 1 | Number of 1 Bits ✓ |
+| Bit Manipulation | 2 | Number of 1 Bits ✓, Missing Number ✓ |
 | Math | 0 | Not started |
 
 ---
@@ -204,6 +206,7 @@
 - #102 Binary Tree Level Order Traversal: conf 5, Reps 1→2, Interval→7, next 2026-06-19. Two clean reviews in a row — the "easy to forget" worry is resolved.
 - #235 LCA of BST: conf 5, Reps 1→2, Interval→7, next 2026-06-19.
 - #15 3Sum: conf 4, Fails cleared (recovered from yesterday's conf-2 fail). Aha was immediate this time; remaining time went to dedup corner cases. Reps 0→1, EF stable at 2.18, Interval 1→3, next 2026-06-15.
+- #268 Missing Number: **new problem** (Bit Manipulation 1→2, Gap 4→3). Conf 5, independent — second bit-manipulation problem same day, momentum building. New SR entry: Reps 0→1, EF 2.60, next 2026-06-15.
 - #191 Number of 1 Bits: **new problem** (Bit Manipulation 0→1, Gap 5→4 — pattern unlocked). Conf 3, first exposure to `&` and `>>>`. Key mental model: `n & 1` masks everything except the rightmost bit; `n >>>= 1` shifts right with zero-fill (unsigned), unlike `>>` which sign-extends. Loop: while `n != 0`, check `(n & 1) == 1` to count, then `n >>>= 1`. New SR entry: Reps 0→1, EF 2.36, next 2026-06-15.
 
 **2026-06-11**
