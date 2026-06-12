@@ -10,7 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-06-09 – 2026-06-15 | 6 | 3 | ✅ done |
+| 2026-06-09 – 2026-06-15 | 7 | 3 | ✅ done |
 | 2026-06-02 – 2026-06-08 | 2 | 3 | ❌ missed |
 | 2026-05-25 – 2026-05-31 | 3 | 3 | ✅ done |
 | 2026-05-04 – 2026-05-10 | 8 | 3 | ✅ done |
@@ -21,8 +21,8 @@
 ---
 
 ## Stats
-- Total solved: 29
-- Easy: 17 | Medium: 11 | Hard: 1
+- Total solved: 30
+- Easy: 17 | Medium: 12 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -32,6 +32,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-06-12 | 133 | Clone Graph | Medium | Graphs | many | Conf 2 fail; needed video explanation. Core template: DFS/BFS + `map<original,clone>`; `map.put(node, curr)` must happen **before** recursing into neighbors — otherwise cycles cause infinite recursion. Retry tomorrow |
 | 2026-06-12 | 268 | Missing Number | Easy | Bit Manipulation | 1 | Conf 5, independent. Second bit-manipulation problem same day — pattern building fast |
 | 2026-06-12 | 191 | Number of 1 Bits | Easy | Bit Manipulation | 1 | Conf 3; first exposure to `&` and `>>>`. `n & 1` masks to the rightmost bit (only position where mask is 1), `n >>>= 1` shifts right filling with 0 (unsigned, unlike `>>` which sign-extends). Loop while n != 0, count when (n&1)==1 |
 | 2026-06-11 | 217 | Contains Duplicate | Easy | Arrays & Hashing | 1 | Conf 5, independent. One-pass HashSet — `!set.add(num)` returns true on first repeat; caught own bug on the final return value (false, not true) by checking against the example output |
@@ -97,6 +98,7 @@
 | 217 | Contains Duplicate | 2026-06-11 | 1 | 2.60 | 3 | 2026-06-14 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-06-12 | 1 | 2.36 | 3 | 2026-06-15 | 0 | 0 |
 | 268 | Missing Number | 2026-06-12 | 1 | 2.60 | 3 | 2026-06-15 | 0 | 0 |
+| 133 | Clone Graph | 2026-06-12 | 0 | 2.18 | 1 | 2026-06-13 | 1 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
 
 ---
@@ -136,7 +138,7 @@
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
 | Heap / Priority Queue | 7 | 0 | **7** | never | — | 🔥 urgent |
 | Backtracking | 8 | 0 | **8** | never | — | 🔥 urgent |
-| Graphs | 10 | 1 | **9** | 2026-05-31 | 0 | 🔥 urgent |
+| Graphs | 10 | 2 | **8** | 2026-06-12 | 0 | 🔥 urgent |
 | Dynamic Programming | 12 | 1 | **11** | 2026-05-27 | 0 | 🔥 urgent |
 | Greedy | 8 | 0 | **8** | never | — | 🔥 urgent |
 | Intervals | 5 | 0 | **5** | never | — | 🔥 urgent |
@@ -159,7 +161,7 @@
 | Tries | 0 | Not started |
 | Heap / Priority Queue | 0 | Not started |
 | Backtracking | 0 | Not started |
-| Graphs | 1 | Number of Islands ✓ (flood-fill DFS) |
+| Graphs | 2 | Number of Islands ✓ (flood-fill DFS), Clone Graph ✓ |
 | Dynamic Programming | 1 | Longest Palindromic Substring ✓ (expand-around-center) |
 | Greedy | 0 | Not started |
 | Intervals | 0 | Not started |
@@ -171,6 +173,7 @@
 ## Weak Spots Summary
 *(use this to prioritize new problems — fills in as you go)*
 
+- #133 Clone Graph (conf 2 fail, needed video) — second Graphs problem. Identified the cycle risk and hashmap idea unaided, but the *order* (insert into map before recursing into neighbors) needed external explanation. Retry tomorrow: write `map.put(node, curr)` as the very next line after `new Node(...)`, before any loop.
 - #200 Number of Islands — aha (fresh sinks, '1'→'0' mutation, OOB guard) arrives quickly but impl bugs persist: `int` vs `char` in the cell check, `grid.length` vs `grid.length-1` in bounds, `i++` mutation inside the call vs passing `i+1`. Three consecutive reviews still conf ≤ 3 on impl. Focus next rep on writing the recursive call signature cleanly before filling in the body.
 - #5 Longest Palindromic Substring (conf 3 → conf 2 fail → conf 4 retry) — first review failed (looked at solution); second review unaided conf 4. Recurring fragility: odd vs even centers, recovering substring from (start, len). EF suppressed at 2.04 — tight SR schedule until it stabilises.
 - #235 Lowest Common Ancestor of BST (conf 2 fail → conf 5 next day) — started with generic recursion on first review, had to look at solution; came back next day conf 5 clean. BST split-point insight: don't recurse generically — compare both p.val and q.val to node.val, walk toward the side where they agree, stop when they straddle. Pattern lodged after one honest fail.
@@ -206,6 +209,7 @@
 - #102 Binary Tree Level Order Traversal: conf 5, Reps 1→2, Interval→7, next 2026-06-19. Two clean reviews in a row — the "easy to forget" worry is resolved.
 - #235 LCA of BST: conf 5, Reps 1→2, Interval→7, next 2026-06-19.
 - #15 3Sum: conf 4, Fails cleared (recovered from yesterday's conf-2 fail). Aha was immediate this time; remaining time went to dedup corner cases. Reps 0→1, EF stable at 2.18, Interval 1→3, next 2026-06-15.
+- #133 Clone Graph: **new problem** (Graphs 1→2, Gap 9→8). Conf 2 fail, needed video. Template: DFS/BFS + `Map<Node,Node>` original→clone; `map.put(node, curr)` must happen *before* recursing into neighbors, otherwise cycles → infinite recursion. User's neighbor-wiring loop (`if not in map, recurse; then add map.get(n) to curr.neighbors`) was correct once the put-order was right. Tight retry 2026-06-13.
 - #268 Missing Number: **new problem** (Bit Manipulation 1→2, Gap 4→3). Conf 5, independent — second bit-manipulation problem same day, momentum building. New SR entry: Reps 0→1, EF 2.60, next 2026-06-15.
 - #191 Number of 1 Bits: **new problem** (Bit Manipulation 0→1, Gap 5→4 — pattern unlocked). Conf 3, first exposure to `&` and `>>>`. Key mental model: `n & 1` masks everything except the rightmost bit; `n >>>= 1` shifts right with zero-fill (unsigned), unlike `>>` which sign-extends. Loop: while `n != 0`, check `(n & 1) == 1` to count, then `n >>>= 1`. New SR entry: Reps 0→1, EF 2.36, next 2026-06-15.
 
