@@ -73,9 +73,9 @@
 | 572 | Subtree of Another Tree | 2026-06-08 | 4 | 2.14 | 29 | 2026-07-07 | 0 | 0 |
 | 100 | Same Tree | 2026-06-07 | 4 | 2.58 | 42 | 2026-07-19 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-06-07 | 4 | 2.42 | 37 | 2026-07-14 | 0 | 0 |
-| 226 | Invert Binary Tree | 2026-06-09 | 1 | 2.16 | 3 | 2026-06-12 | 0 | 0 |
-| 98 | Validate Binary Search Tree | 2026-06-09 | 1 | 2.36 | 3 | 2026-06-12 | 0 | 0 |
-| 102 | Binary Tree Level Order Traversal | 2026-06-09 | 1 | 2.18 | 3 | 2026-06-12 | 0 | 0 |
+| 226 | Invert Binary Tree | 2026-06-12 | 2 | 2.26 | 7 | 2026-06-19 | 0 | 0 |
+| 98 | Validate Binary Search Tree | 2026-06-12 | 2 | 2.36 | 7 | 2026-06-19 | 0 | 0 |
+| 102 | Binary Tree Level Order Traversal | 2026-06-12 | 2 | 2.28 | 7 | 2026-06-19 | 0 | 0 |
 | 141 | Linked List Cycle | 2026-06-11 | 2 | 2.70 | 7 | 2026-06-18 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-06-05 | 3 | 2.46 | 17 | 2026-06-22 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-05 | 3 | 2.48 | 17 | 2026-06-22 | 0 | 0 |
@@ -88,7 +88,7 @@
 | 242 | Valid Anagram | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 1 | Two Sum | 2026-06-04 | 4 | 2.80 | 50 | 2026-07-24 | 0 | 0 |
-| 235 | Lowest Common Ancestor of a BST | 2026-06-09 | 1 | 2.06 | 3 | 2026-06-12 | 0 | 0 |
+| 235 | Lowest Common Ancestor of a BST | 2026-06-12 | 2 | 2.16 | 7 | 2026-06-19 | 0 | 0 |
 | 5 | Longest Palindromic Substring | 2026-06-08 | 2 | 2.14 | 7 | 2026-06-15 | 0 | 0 |
 | 200 | Number of Islands | 2026-06-09 | 3 | 2.14 | 16 | 2026-06-25 | 0 | 0 |
 | 346 | Moving Average from Data Stream | 2026-06-11 | 1 | 2.50 | 3 | 2026-06-14 | 0 | 0 |
@@ -178,7 +178,7 @@
 - #572 Subtree of Another Tree (conf 4) — recurring trap: returned isSameTree instead of isSubtree in recursive call; had to check past submission
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
 - #15 3Sum (conf 2 fail, AI-assisted) — got the core two-pointer insight unaided (sorted → left++ raises sum, right-- lowers sum, converge to 0), but execution broke down on the classic dedup traps: skip duplicate `nums[i]` for the outer loop, skip duplicate `nums[left]`/`nums[right]` *after* finding a match (not before), and remember to move both pointers inward on a match. Tight retry 2026-06-12 — focus on writing the skip-duplicate logic cleanly from the insight, not from memory of broken code.
-- #102 Binary Tree Level Order Traversal — conf 4 after a grade-2 fail yesterday; user explicitly flags "easy to forget." The thing to anchor: `dfs(node, level, map)` — single-node signature, LinkedHashMap preserves insertion order for free. If next rep (2026-06-12) drops below conf 4, treat EF suppression as warranted.
+- #102 Binary Tree Level Order Traversal — conf 2 fail → conf 4 → conf 5; the "easy to forget" worry didn't materialize. `dfs(node, level, map)` signature + LinkedHashMap pattern has consolidated over 3 reviews.
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
 - #33 Search in Rotated Sorted Array (conf 3 → conf 4) — aha immediate: find sorted half first. Two traps: use `l < r` not `l != r`; use `l = mid + 1` not `l = mid` (infinite loop otherwise). HashSet workaround for -1 case is unnecessary — just `return -1` after the while loop exits.
 - #153 Find Minimum in Rotated Sorted Array (conf 4 stable) — recurring trap: `mid = left + (right - left) / 2` not `mid = left` — the latter causes infinite loop when left and right are adjacent. while(left < right) termination is solid now.
@@ -199,6 +199,10 @@
 ## Session Notes
 
 **2026-06-12**
+- #226 Invert Binary Tree: conf 5, Reps 1→2, Interval→7, next 2026-06-19.
+- #98 Validate Binary Search Tree: conf 4 ("solved fast since done yesterday"), Reps 1→2, EF flat at 2.36, Interval→7, next 2026-06-19.
+- #102 Binary Tree Level Order Traversal: conf 5, Reps 1→2, Interval→7, next 2026-06-19. Two clean reviews in a row — the "easy to forget" worry is resolved.
+- #235 LCA of BST: conf 5, Reps 1→2, Interval→7, next 2026-06-19.
 - #191 Number of 1 Bits: **new problem** (Bit Manipulation 0→1, Gap 5→4 — pattern unlocked). Conf 3, first exposure to `&` and `>>>`. Key mental model: `n & 1` masks everything except the rightmost bit; `n >>>= 1` shifts right with zero-fill (unsigned), unlike `>>` which sign-extends. Loop: while `n != 0`, check `(n & 1) == 1` to count, then `n >>>= 1`. New SR entry: Reps 0→1, EF 2.36, next 2026-06-15.
 
 **2026-06-11**
