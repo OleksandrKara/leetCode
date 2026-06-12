@@ -92,7 +92,7 @@
 | 5 | Longest Palindromic Substring | 2026-06-08 | 2 | 2.14 | 7 | 2026-06-15 | 0 | 0 |
 | 200 | Number of Islands | 2026-06-09 | 3 | 2.14 | 16 | 2026-06-25 | 0 | 0 |
 | 346 | Moving Average from Data Stream | 2026-06-11 | 1 | 2.50 | 3 | 2026-06-14 | 0 | 0 |
-| 15 | 3Sum | 2026-06-11 | 0 | 2.18 | 1 | 2026-06-12 | 1 | 0 |
+| 15 | 3Sum | 2026-06-12 | 1 | 2.18 | 3 | 2026-06-15 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-06-11 | 1 | 2.60 | 3 | 2026-06-14 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-06-12 | 1 | 2.36 | 3 | 2026-06-15 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
@@ -177,7 +177,7 @@
 - #21 Merge Two Sorted Lists — clicked on retry (conf 5); dummy node pattern locked in
 - #572 Subtree of Another Tree (conf 4) — recurring trap: returned isSameTree instead of isSubtree in recursive call; had to check past submission
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
-- #15 3Sum (conf 2 fail, AI-assisted) — got the core two-pointer insight unaided (sorted → left++ raises sum, right-- lowers sum, converge to 0), but execution broke down on the classic dedup traps: skip duplicate `nums[i]` for the outer loop, skip duplicate `nums[left]`/`nums[right]` *after* finding a match (not before), and remember to move both pointers inward on a match. Tight retry 2026-06-12 — focus on writing the skip-duplicate logic cleanly from the insight, not from memory of broken code.
+- #15 3Sum (conf 2 fail → conf 4 retry next day) — Fails cleared. Aha came immediately this time; remaining friction is purely the dedup corner cases (skip duplicate `nums[i]`, skip duplicate `nums[left]`/`nums[right]` after a match, move both pointers inward). Insight is solid — execution speed on corner cases is the only remaining gap.
 - #102 Binary Tree Level Order Traversal — conf 2 fail → conf 4 → conf 5; the "easy to forget" worry didn't materialize. `dfs(node, level, map)` signature + LinkedHashMap pattern has consolidated over 3 reviews.
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
 - #33 Search in Rotated Sorted Array (conf 3 → conf 4) — aha immediate: find sorted half first. Two traps: use `l < r` not `l != r`; use `l = mid + 1` not `l = mid` (infinite loop otherwise). HashSet workaround for -1 case is unnecessary — just `return -1` after the while loop exits.
@@ -203,6 +203,7 @@
 - #98 Validate Binary Search Tree: conf 4 ("solved fast since done yesterday"), Reps 1→2, EF flat at 2.36, Interval→7, next 2026-06-19.
 - #102 Binary Tree Level Order Traversal: conf 5, Reps 1→2, Interval→7, next 2026-06-19. Two clean reviews in a row — the "easy to forget" worry is resolved.
 - #235 LCA of BST: conf 5, Reps 1→2, Interval→7, next 2026-06-19.
+- #15 3Sum: conf 4, Fails cleared (recovered from yesterday's conf-2 fail). Aha was immediate this time; remaining time went to dedup corner cases. Reps 0→1, EF stable at 2.18, Interval 1→3, next 2026-06-15.
 - #191 Number of 1 Bits: **new problem** (Bit Manipulation 0→1, Gap 5→4 — pattern unlocked). Conf 3, first exposure to `&` and `>>>`. Key mental model: `n & 1` masks everything except the rightmost bit; `n >>>= 1` shifts right with zero-fill (unsigned), unlike `>>` which sign-extends. Loop: while `n != 0`, check `(n & 1) == 1` to count, then `n >>>= 1`. New SR entry: Reps 0→1, EF 2.36, next 2026-06-15.
 
 **2026-06-11**
