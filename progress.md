@@ -98,7 +98,7 @@
 | 217 | Contains Duplicate | 2026-06-11 | 1 | 2.60 | 3 | 2026-06-14 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-06-12 | 1 | 2.36 | 3 | 2026-06-15 | 0 | 0 |
 | 268 | Missing Number | 2026-06-12 | 1 | 2.60 | 3 | 2026-06-15 | 0 | 0 |
-| 133 | Clone Graph | 2026-06-12 | 0 | 2.18 | 1 | 2026-06-13 | 1 | 0 |
+| 133 | Clone Graph | 2026-06-13 | 1 | 2.28 | 3 | 2026-06-16 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
 
 ---
@@ -173,7 +173,7 @@
 ## Weak Spots Summary
 *(use this to prioritize new problems — fills in as you go)*
 
-- #133 Clone Graph (conf 2 fail, needed video) — second Graphs problem. Identified the cycle risk and hashmap idea unaided, but the *order* (insert into map before recursing into neighbors) needed external explanation. Retry tomorrow: write `map.put(node, curr)` as the very next line after `new Node(...)`, before any loop.
+- #133 Clone Graph (conf 2 fail → conf 5 next-day retry) — Fails cleared. User flagged uncertainty about retention vs. recall ("both instinct and memory"); 2026-06-16 review is the real test of whether the map-before-recurse insight stuck independent of yesterday's video.
 - #200 Number of Islands — aha (fresh sinks, '1'→'0' mutation, OOB guard) arrives quickly but impl bugs persist: `int` vs `char` in the cell check, `grid.length` vs `grid.length-1` in bounds, `i++` mutation inside the call vs passing `i+1`. Three consecutive reviews still conf ≤ 3 on impl. Focus next rep on writing the recursive call signature cleanly before filling in the body.
 - #5 Longest Palindromic Substring (conf 3 → conf 2 fail → conf 4 retry) — first review failed (looked at solution); second review unaided conf 4. Recurring fragility: odd vs even centers, recovering substring from (start, len). EF suppressed at 2.04 — tight SR schedule until it stabilises.
 - #235 Lowest Common Ancestor of BST (conf 2 fail → conf 5 next day) — started with generic recursion on first review, had to look at solution; came back next day conf 5 clean. BST split-point insight: don't recurse generically — compare both p.val and q.val to node.val, walk toward the side where they agree, stop when they straddle. Pattern lodged after one honest fail.
@@ -202,6 +202,9 @@
 ---
 
 ## Session Notes
+
+**2026-06-13**
+- #133 Clone Graph: conf 5, Fails cleared. Fast retry — user attributed it to "both instinct and memory," flagged uncertainty about retention. Reps 0→1, EF 2.18→2.28, Interval→3, next 2026-06-16 (real retention test).
 
 **2026-06-12**
 - #226 Invert Binary Tree: conf 5, Reps 1→2, Interval→7, next 2026-06-19.
