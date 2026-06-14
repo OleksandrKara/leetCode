@@ -93,9 +93,9 @@
 | 235 | Lowest Common Ancestor of a BST | 2026-06-12 | 2 | 2.16 | 7 | 2026-06-19 | 0 | 0 |
 | 5 | Longest Palindromic Substring | 2026-06-08 | 2 | 2.14 | 7 | 2026-06-15 | 0 | 0 |
 | 200 | Number of Islands | 2026-06-09 | 3 | 2.14 | 16 | 2026-06-25 | 0 | 0 |
-| 346 | Moving Average from Data Stream | 2026-06-11 | 1 | 2.50 | 3 | 2026-06-14 | 0 | 0 |
+| 346 | Moving Average from Data Stream | 2026-06-14 | 2 | 2.60 | 7 | 2026-06-21 | 0 | 0 |
 | 15 | 3Sum | 2026-06-12 | 1 | 2.18 | 3 | 2026-06-15 | 0 | 0 |
-| 217 | Contains Duplicate | 2026-06-11 | 1 | 2.60 | 3 | 2026-06-14 | 0 | 0 |
+| 217 | Contains Duplicate | 2026-06-14 | 2 | 2.70 | 7 | 2026-06-21 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-06-12 | 1 | 2.36 | 3 | 2026-06-15 | 0 | 0 |
 | 268 | Missing Number | 2026-06-12 | 1 | 2.60 | 3 | 2026-06-15 | 0 | 0 |
 | 133 | Clone Graph | 2026-06-13 | 1 | 2.28 | 3 | 2026-06-16 | 0 | 0 |
@@ -202,6 +202,10 @@
 ---
 
 ## Session Notes
+
+**2026-06-14**
+- #217 Contains Duplicate: conf 5, Reps 1→2, EF 2.60→2.70, Interval→7, next 2026-06-21.
+- #346 Moving Average from Data Stream: conf 5 (up from conf 4 three days ago), Reps 1→2, EF 2.50→2.60, Interval→7, next 2026-06-21. Queue/eviction pattern (`if queue.size() > size: queue.remove()`) is now solid — first review confirmed retention.
 
 **2026-06-13**
 - #133 Clone Graph: conf 5, Fails cleared. Fast retry — user attributed it to "both instinct and memory," flagged uncertainty about retention. Reps 0→1, EF 2.18→2.28, Interval→3, next 2026-06-16 (real retention test).
