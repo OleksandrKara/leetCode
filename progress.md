@@ -10,7 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-06-09 – 2026-06-15 | 7 | 3 | ✅ done |
+| 2026-06-09 – 2026-06-15 | 8 | 3 | ✅ done |
 | 2026-06-02 – 2026-06-08 | 2 | 3 | ❌ missed |
 | 2026-05-25 – 2026-05-31 | 3 | 3 | ✅ done |
 | 2026-05-04 – 2026-05-10 | 8 | 3 | ✅ done |
@@ -21,8 +21,8 @@
 ---
 
 ## Stats
-- Total solved: 30
-- Easy: 17 | Medium: 12 | Hard: 1
+- Total solved: 31
+- Easy: 18 | Medium: 12 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -32,6 +32,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-06-15 | 155 | Min Stack | Easy | Stack | many | Conf 3; needed AI help. O(1) getMin via auxiliary min-stack tracking the current minimum alongside each push. |
 | 2026-06-12 | 133 | Clone Graph | Medium | Graphs | many | Conf 2 fail; needed video explanation. Core template: DFS/BFS + `map<original,clone>`; `map.put(node, curr)` must happen **before** recursing into neighbors — otherwise cycles cause infinite recursion. Retry tomorrow |
 | 2026-06-12 | 268 | Missing Number | Easy | Bit Manipulation | 1 | Conf 5, independent. Second bit-manipulation problem same day — pattern building fast |
 | 2026-06-12 | 191 | Number of 1 Bits | Easy | Bit Manipulation | 1 | Conf 3; first exposure to `&` and `>>>`. `n & 1` masks to the rightmost bit (only position where mask is 1), `n >>>= 1` shifts right filling with 0 (unsigned, unlike `>>` which sign-extends). Loop while n != 0, count when (n&1)==1 |
@@ -81,7 +82,7 @@
 | 141 | Linked List Cycle | 2026-06-11 | 2 | 2.70 | 7 | 2026-06-18 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-06-05 | 3 | 2.46 | 17 | 2026-06-22 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-05 | 3 | 2.48 | 17 | 2026-06-22 | 0 | 0 |
-| 21 | Merge Two Sorted Lists | 2026-05-28 | 3 | 2.48 | 17 | 2026-06-14 | 0 | 0 |
+| 21 | Merge Two Sorted Lists | 2026-06-15 | 4 | 2.48 | 42 | 2026-07-27 | 0 | 0 |
 | 206 | Reverse Linked List | 2026-06-07 | 4 | 2.46 | 42 | 2026-07-19 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-06-06 | 4 | 2.14 | 30 | 2026-07-06 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-06-06 | 4 | 2.08 | 33 | 2026-07-09 | 0 | 0 |
@@ -100,6 +101,7 @@
 | 268 | Missing Number | 2026-06-15 | 2 | 2.70 | 7 | 2026-06-22 | 0 | 0 |
 | 133 | Clone Graph | 2026-06-13 | 1 | 2.28 | 3 | 2026-06-16 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
+| 155 | Min Stack | 2026-06-15 | 1 | 2.36 | 3 | 2026-06-18 | 0 | 0 |
 
 ---
 
@@ -130,7 +132,7 @@
 | Arrays & Hashing | 10 | 6 | **4** | 2026-06-11 | 0 | 🔥 urgent |
 | Two Pointers | 5 | 3 | **2** | 2026-06-11 | 0 | 🔥 urgent |
 | Sliding Window | 6 | 3 | **3** | 2026-06-11 | 0 | 🔥 urgent |
-| Stack | 7 | 1 | **6** | 2026-05-05 | 0 | 🔥 urgent |
+| Stack | 7 | 2 | **5** | 2026-06-15 | 0 | 🔥 urgent |
 | Binary Search | 7 | 2 | **5** | 2026-05-22 | 0 | 🔥 urgent |
 | Linked List | 10 | 3 | **7** | 2026-06-08 | 0 | 🔥 urgent |
 | Trees | 12 | 7 | **5** | 2026-06-09 | 0 | 🔥 urgent |
@@ -153,7 +155,7 @@
 | Arrays & Hashing | 6 | Two Sum ✓, Valid Anagram ✓, Longest Consecutive Sequence ✓, Group Anagrams ✓, Top K Frequent Elements ✓, Contains Duplicate ✓ |
 | Two Pointers | 3 | Valid Palindrome ✓, Container With Most Water ✓, 3Sum ✓ |
 | Sliding Window | 3 | Best Time to Buy and Sell Stock ✓, Longest Substring Without Repeating Characters ✓, Moving Average from Data Stream ✓ |
-| Stack | 1 | Valid Parentheses ✓ |
+| Stack | 2 | Valid Parentheses ✓, Min Stack ✓ |
 | Binary Search | 2 | Find Minimum in Rotated Sorted Array ✓, Search in Rotated Sorted Array ✓ |
 | Linked List | 3 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓ |
 | Trees | 7 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓, Validate Binary Search Tree ✓ |
@@ -205,6 +207,8 @@
 
 **2026-06-15**
 - #5 Longest Palindromic Substring: conf 4, Reps 2→3, EF flat 2.14, Interval 7→15, next 2026-06-30. Third review still hits the same wall: deriving startPoint from (i, len) is slow, plus an `l > 0` vs `l >= 0` off-by-one in the expand loop. Same friction family as prior reviews — worth a dedicated re-derive before the 06-30 review given the long gap.
+- #21 Merge Two Sorted Lists: conf 4, Reps 3→4, EF flat 2.48, Interval 17→42, next 2026-07-27. Minor bugs still creeping in — dummy-node pointer pattern is understood but not yet fully automatic.
+- #155 Min Stack: **new problem** (Stack 1→2, Gap 6→5). Conf 3, needed AI help. Key insight: maintain auxiliary min-stack tracking the running minimum — on push, push `Math.min(val, minStack.peek())` to min-stack; on pop, pop both; getMin is O(1) via minStack.peek(). New SR entry: Reps 0→1, EF 2.36, next 2026-06-18.
 - #15 3Sum: conf 4, Reps 1→2, EF flat 2.18, Interval 3→7, next 2026-06-22. Two clean reviews in a row — friction narrowed down to one specific bug: `if` instead of `while` for the duplicate-skip steps (`nums[l]==nums[l-1]`, `nums[r]==nums[r+1]`), so a run of 3+ duplicates isn't fully skipped.
 - #191 Number of 1 Bits: conf 2, **fail** (Fails 0→1, Reps reset 1→0, EF 2.36→2.04, Interval→1, next 2026-06-16). User retained the high-level concept (loop + count set bits) but couldn't recall the `&`/`>>>` bit-masking mechanics — first exposure was only 3 days ago, too soon to have stuck. Tight retry tomorrow.
 
