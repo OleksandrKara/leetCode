@@ -91,7 +91,7 @@
 | 125 | Valid Palindrome | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 1 | Two Sum | 2026-06-04 | 4 | 2.80 | 50 | 2026-07-24 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-06-12 | 2 | 2.16 | 7 | 2026-06-19 | 0 | 0 |
-| 5 | Longest Palindromic Substring | 2026-06-08 | 2 | 2.14 | 7 | 2026-06-15 | 0 | 0 |
+| 5 | Longest Palindromic Substring | 2026-06-15 | 3 | 2.14 | 15 | 2026-06-30 | 0 | 0 |
 | 200 | Number of Islands | 2026-06-09 | 3 | 2.14 | 16 | 2026-06-25 | 0 | 0 |
 | 346 | Moving Average from Data Stream | 2026-06-14 | 2 | 2.60 | 7 | 2026-06-21 | 0 | 0 |
 | 15 | 3Sum | 2026-06-12 | 1 | 2.18 | 3 | 2026-06-15 | 0 | 0 |
@@ -175,7 +175,7 @@
 
 - #133 Clone Graph (conf 2 fail → conf 5 next-day retry) — Fails cleared. User flagged uncertainty about retention vs. recall ("both instinct and memory"); 2026-06-16 review is the real test of whether the map-before-recurse insight stuck independent of yesterday's video.
 - #200 Number of Islands — aha (fresh sinks, '1'→'0' mutation, OOB guard) arrives quickly but impl bugs persist: `int` vs `char` in the cell check, `grid.length` vs `grid.length-1` in bounds, `i++` mutation inside the call vs passing `i+1`. Three consecutive reviews still conf ≤ 3 on impl. Focus next rep on writing the recursive call signature cleanly before filling in the body.
-- #5 Longest Palindromic Substring (conf 3 → conf 2 fail → conf 4 retry) — first review failed (looked at solution); second review unaided conf 4. Recurring fragility: odd vs even centers, recovering substring from (start, len). EF suppressed at 2.04 — tight SR schedule until it stabilises.
+- #5 Longest Palindromic Substring (conf 3 → conf 2 fail → conf 4 → conf 4) — third review still conf 4, same friction family: deriving the startPoint formula from (i, len) takes too long, and an `l > 0` vs `l >= 0` off-by-one crept into the expand-around-center loop bound. Reps now 3, Interval jumps to 15d (2026-06-30) — long gap is a real retention risk for this one.
 - #235 Lowest Common Ancestor of BST (conf 2 fail → conf 5 next day) — started with generic recursion on first review, had to look at solution; came back next day conf 5 clean. BST split-point insight: don't recurse generically — compare both p.val and q.val to node.val, walk toward the side where they agree, stop when they straddle. Pattern lodged after one honest fail.
 - #100 Same Tree — clicked on retry (conf 5); null checks first, then val, then recurse
 - #49 Group Anagrams — clicked on retry (conf 5); sorted char key + computeIfAbsent pattern locked in
@@ -202,6 +202,9 @@
 ---
 
 ## Session Notes
+
+**2026-06-15**
+- #5 Longest Palindromic Substring: conf 4, Reps 2→3, EF flat 2.14, Interval 7→15, next 2026-06-30. Third review still hits the same wall: deriving startPoint from (i, len) is slow, plus an `l > 0` vs `l >= 0` off-by-one in the expand loop. Same friction family as prior reviews — worth a dedicated re-derive before the 06-30 review given the long gap.
 
 **2026-06-14**
 - #217 Contains Duplicate: conf 5, Reps 1→2, EF 2.60→2.70, Interval→7, next 2026-06-21.
