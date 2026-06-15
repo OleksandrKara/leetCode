@@ -96,7 +96,7 @@
 | 346 | Moving Average from Data Stream | 2026-06-14 | 2 | 2.60 | 7 | 2026-06-21 | 0 | 0 |
 | 15 | 3Sum | 2026-06-15 | 2 | 2.18 | 7 | 2026-06-22 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-06-14 | 2 | 2.70 | 7 | 2026-06-21 | 0 | 0 |
-| 191 | Number of 1 Bits | 2026-06-12 | 1 | 2.36 | 3 | 2026-06-15 | 0 | 0 |
+| 191 | Number of 1 Bits | 2026-06-15 | 0 | 2.04 | 1 | 2026-06-16 | 1 | 0 |
 | 268 | Missing Number | 2026-06-12 | 1 | 2.60 | 3 | 2026-06-15 | 0 | 0 |
 | 133 | Clone Graph | 2026-06-13 | 1 | 2.28 | 3 | 2026-06-16 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
@@ -184,6 +184,7 @@
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
 - #15 3Sum (conf 2 fail → conf 4 → conf 4) — Fails cleared, two clean reviews in a row. Friction narrowed to one specific bug: using `if (l < r && nums[l] == nums[l-1]) l++` instead of `while` for the duplicate-skip steps, so multi-duplicate runs aren't fully consumed. Insight and overall structure are solid; this single while-vs-if detail is the last thing to nail down.
 - #102 Binary Tree Level Order Traversal — conf 2 fail → conf 4 → conf 5; the "easy to forget" worry didn't materialize. `dfs(node, level, map)` signature + LinkedHashMap pattern has consolidated over 3 reviews.
+- #191 Number of 1 Bits (conf 3 → conf 2 fail) — first SR review came only 3 days after first exposure to `&`/`>>>`, too soon to stick. User retained the concept (loop + count) but lost the bit-masking mechanics. Fails 0→1, tight retry 2026-06-16 — if it fails again watch for Fails≥3 → park.
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
 - #33 Search in Rotated Sorted Array (conf 3 → conf 4) — aha immediate: find sorted half first. Two traps: use `l < r` not `l != r`; use `l = mid + 1` not `l = mid` (infinite loop otherwise). HashSet workaround for -1 case is unnecessary — just `return -1` after the while loop exits.
 - #153 Find Minimum in Rotated Sorted Array (conf 4 stable) — recurring trap: `mid = left + (right - left) / 2` not `mid = left` — the latter causes infinite loop when left and right are adjacent. while(left < right) termination is solid now.
@@ -206,6 +207,7 @@
 **2026-06-15**
 - #5 Longest Palindromic Substring: conf 4, Reps 2→3, EF flat 2.14, Interval 7→15, next 2026-06-30. Third review still hits the same wall: deriving startPoint from (i, len) is slow, plus an `l > 0` vs `l >= 0` off-by-one in the expand loop. Same friction family as prior reviews — worth a dedicated re-derive before the 06-30 review given the long gap.
 - #15 3Sum: conf 4, Reps 1→2, EF flat 2.18, Interval 3→7, next 2026-06-22. Two clean reviews in a row — friction narrowed down to one specific bug: `if` instead of `while` for the duplicate-skip steps (`nums[l]==nums[l-1]`, `nums[r]==nums[r+1]`), so a run of 3+ duplicates isn't fully skipped.
+- #191 Number of 1 Bits: conf 2, **fail** (Fails 0→1, Reps reset 1→0, EF 2.36→2.04, Interval→1, next 2026-06-16). User retained the high-level concept (loop + count set bits) but couldn't recall the `&`/`>>>` bit-masking mechanics — first exposure was only 3 days ago, too soon to have stuck. Tight retry tomorrow.
 
 **2026-06-14**
 - #217 Contains Duplicate: conf 5, Reps 1→2, EF 2.60→2.70, Interval→7, next 2026-06-21.
