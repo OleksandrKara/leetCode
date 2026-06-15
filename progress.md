@@ -97,7 +97,7 @@
 | 15 | 3Sum | 2026-06-15 | 2 | 2.18 | 7 | 2026-06-22 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-06-14 | 2 | 2.70 | 7 | 2026-06-21 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-06-15 | 0 | 2.04 | 1 | 2026-06-16 | 1 | 0 |
-| 268 | Missing Number | 2026-06-12 | 1 | 2.60 | 3 | 2026-06-15 | 0 | 0 |
+| 268 | Missing Number | 2026-06-15 | 2 | 2.70 | 7 | 2026-06-22 | 0 | 0 |
 | 133 | Clone Graph | 2026-06-13 | 1 | 2.28 | 3 | 2026-06-16 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
 
@@ -108,8 +108,7 @@
 
 | # | Title | Pattern | Parked On | Reason | Bridge Problems |
 |---|-------|---------|-----------|--------|-----------------|
-
-*(none currently)*
+| 1971 | Find if Path Exists in Graph | Graphs | 2026-06-15 | Solution approach (Union-Find/DSU) felt too complex on first exposure — a new data structure layered on top of graph basics. Never reached the SR queue. | #997 Find the Town Judge (Easy — adjacency/degree counting, simpler graph input parsing); #841 Keys and Rooms (Medium — DFS reachability, same shape as #1971 but solvable with the BFS/DFS+visited-set toolkit from #133 Clone Graph, no Union-Find needed) |
 
 ---
 
