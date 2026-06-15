@@ -94,7 +94,7 @@
 | 5 | Longest Palindromic Substring | 2026-06-15 | 3 | 2.14 | 15 | 2026-06-30 | 0 | 0 |
 | 200 | Number of Islands | 2026-06-09 | 3 | 2.14 | 16 | 2026-06-25 | 0 | 0 |
 | 346 | Moving Average from Data Stream | 2026-06-14 | 2 | 2.60 | 7 | 2026-06-21 | 0 | 0 |
-| 15 | 3Sum | 2026-06-12 | 1 | 2.18 | 3 | 2026-06-15 | 0 | 0 |
+| 15 | 3Sum | 2026-06-15 | 2 | 2.18 | 7 | 2026-06-22 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-06-14 | 2 | 2.70 | 7 | 2026-06-21 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-06-12 | 1 | 2.36 | 3 | 2026-06-15 | 0 | 0 |
 | 268 | Missing Number | 2026-06-12 | 1 | 2.60 | 3 | 2026-06-15 | 0 | 0 |
@@ -182,7 +182,7 @@
 - #21 Merge Two Sorted Lists — clicked on retry (conf 5); dummy node pattern locked in
 - #572 Subtree of Another Tree (conf 4) — recurring trap: returned isSameTree instead of isSubtree in recursive call; had to check past submission
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
-- #15 3Sum (conf 2 fail → conf 4 retry next day) — Fails cleared. Aha came immediately this time; remaining friction is purely the dedup corner cases (skip duplicate `nums[i]`, skip duplicate `nums[left]`/`nums[right]` after a match, move both pointers inward). Insight is solid — execution speed on corner cases is the only remaining gap.
+- #15 3Sum (conf 2 fail → conf 4 → conf 4) — Fails cleared, two clean reviews in a row. Friction narrowed to one specific bug: using `if (l < r && nums[l] == nums[l-1]) l++` instead of `while` for the duplicate-skip steps, so multi-duplicate runs aren't fully consumed. Insight and overall structure are solid; this single while-vs-if detail is the last thing to nail down.
 - #102 Binary Tree Level Order Traversal — conf 2 fail → conf 4 → conf 5; the "easy to forget" worry didn't materialize. `dfs(node, level, map)` signature + LinkedHashMap pattern has consolidated over 3 reviews.
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
 - #33 Search in Rotated Sorted Array (conf 3 → conf 4) — aha immediate: find sorted half first. Two traps: use `l < r` not `l != r`; use `l = mid + 1` not `l = mid` (infinite loop otherwise). HashSet workaround for -1 case is unnecessary — just `return -1` after the while loop exits.
@@ -205,6 +205,7 @@
 
 **2026-06-15**
 - #5 Longest Palindromic Substring: conf 4, Reps 2→3, EF flat 2.14, Interval 7→15, next 2026-06-30. Third review still hits the same wall: deriving startPoint from (i, len) is slow, plus an `l > 0` vs `l >= 0` off-by-one in the expand loop. Same friction family as prior reviews — worth a dedicated re-derive before the 06-30 review given the long gap.
+- #15 3Sum: conf 4, Reps 1→2, EF flat 2.18, Interval 3→7, next 2026-06-22. Two clean reviews in a row — friction narrowed down to one specific bug: `if` instead of `while` for the duplicate-skip steps (`nums[l]==nums[l-1]`, `nums[r]==nums[r+1]`), so a run of 3+ duplicates isn't fully skipped.
 
 **2026-06-14**
 - #217 Contains Duplicate: conf 5, Reps 1→2, EF 2.60→2.70, Interval→7, next 2026-06-21.
