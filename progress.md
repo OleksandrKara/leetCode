@@ -10,6 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
+| 2026-06-16 – 2026-06-22 | 1 | 3 | 🔄 in progress |
 | 2026-06-09 – 2026-06-15 | 9 | 3 | ✅ done |
 | 2026-06-02 – 2026-06-08 | 2 | 3 | ❌ missed |
 | 2026-05-25 – 2026-05-31 | 3 | 3 | ✅ done |
@@ -21,8 +22,8 @@
 ---
 
 ## Stats
-- Total solved: 32
-- Easy: 19 | Medium: 12 | Hard: 1
+- Total solved: 33
+- Easy: 20 | Medium: 12 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -32,6 +33,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-06-16 | 876 | Middle of Linked List | Easy | Linked List | 1 | Conf 5, solved with HashSet (O(n) space). Note: fast/slow pointer (O(1) space) is the canonical approach — slow moves 1 step, fast moves 2; when fast hits end, slow is at middle. |
 | 2026-06-15 | 35 | Search Insert Position | Easy | Binary Search | many | Conf 2 fail; needed to look at submission. Binary search template not yet internalized — fell back to linear scan (l++ one step at a time). Key missed insight: eliminate half the space each step with mid = (l+r)/2. |
 | 2026-06-15 | 155 | Min Stack | Easy | Stack | many | Conf 3; needed AI help. O(1) getMin via auxiliary min-stack tracking the current minimum alongside each push. |
 | 2026-06-12 | 133 | Clone Graph | Medium | Graphs | many | Conf 2 fail; needed video explanation. Core template: DFS/BFS + `map<original,clone>`; `map.put(node, curr)` must happen **before** recursing into neighbors — otherwise cycles cause infinite recursion. Retry tomorrow |
@@ -104,6 +106,7 @@
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
 | 155 | Min Stack | 2026-06-15 | 1 | 2.36 | 3 | 2026-06-18 | 0 | 0 |
 | 35 | Search Insert Position | 2026-06-16 | 1 | 2.18 | 3 | 2026-06-19 | 0 | 0 |
+| 876 | Middle of Linked List | 2026-06-16 | 1 | 2.60 | 3 | 2026-06-19 | 0 | 0 |
 
 ---
 
@@ -136,7 +139,7 @@
 | Sliding Window | 6 | 3 | **3** | 2026-06-11 | 0 | 🔥 urgent |
 | Stack | 7 | 2 | **5** | 2026-06-15 | 0 | 🔥 urgent |
 | Binary Search | 7 | 3 | **4** | 2026-06-15 | 0 | 🔥 urgent |
-| Linked List | 10 | 3 | **7** | 2026-06-08 | 0 | 🔥 urgent |
+| Linked List | 10 | 4 | **6** | 2026-06-16 | 0 | 🔥 urgent |
 | Trees | 12 | 7 | **5** | 2026-06-09 | 0 | 🔥 urgent |
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
 | Heap / Priority Queue | 7 | 0 | **7** | never | — | 🔥 urgent |
@@ -159,7 +162,7 @@
 | Sliding Window | 3 | Best Time to Buy and Sell Stock ✓, Longest Substring Without Repeating Characters ✓, Moving Average from Data Stream ✓ |
 | Stack | 2 | Valid Parentheses ✓, Min Stack ✓ |
 | Binary Search | 3 | Find Minimum in Rotated Sorted Array ✓, Search in Rotated Sorted Array ✓, Search Insert Position ✓ |
-| Linked List | 3 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓ |
+| Linked List | 4 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓, Middle of Linked List ✓ |
 | Trees | 7 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓, Validate Binary Search Tree ✓ |
 | Tries | 0 | Not started |
 | Heap / Priority Queue | 0 | Not started |
@@ -209,6 +212,7 @@
 ## Session Notes
 
 **2026-06-16**
+- #876 Middle of Linked List: **new problem** (Linked List 3→4, Gap 7→6). Conf 5, solved with HashSet (O(n) space). Canonical approach is fast/slow pointer (O(1) space) — slow moves 1, fast moves 2; when fast reaches end, slow is at middle. Next review 2026-06-19 should test the O(1) approach.
 - #191 Number of 1 Bits: conf 2, **fail** (Fails 1→2, EF 2.04→1.72, Interval→1, next 2026-06-17). Typo blocked working submission — `&`/`>>>` mechanics still not internalized. One more fail triggers auto-park.
 - #133 Clone Graph: conf 3, borderline pass (Reps 1→2, EF 2.28→2.14, Interval→7, next 2026-06-23). Two key mistakes: used HashSet instead of HashMap (need original→clone mapping, not just visited set), and missed wiring neighbors for already-cloned nodes. Still fragile.
 - #35 Search Insert Position: conf 4, Fails cleared (Reps 0→1, EF 2.18, Interval→3, next 2026-06-19). Template clicked on retry. User flagged forgetting risk — next review on 06-19 is the real test.
