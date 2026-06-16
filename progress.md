@@ -98,12 +98,12 @@
 | 346 | Moving Average from Data Stream | 2026-06-14 | 2 | 2.60 | 7 | 2026-06-21 | 0 | 0 |
 | 15 | 3Sum | 2026-06-15 | 2 | 2.18 | 7 | 2026-06-22 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-06-14 | 2 | 2.70 | 7 | 2026-06-21 | 0 | 0 |
-| 191 | Number of 1 Bits | 2026-06-15 | 0 | 2.04 | 1 | 2026-06-16 | 1 | 0 |
+| 191 | Number of 1 Bits | 2026-06-16 | 0 | 1.72 | 1 | 2026-06-17 | 2 | 0 |
 | 268 | Missing Number | 2026-06-15 | 2 | 2.70 | 7 | 2026-06-22 | 0 | 0 |
-| 133 | Clone Graph | 2026-06-13 | 1 | 2.28 | 3 | 2026-06-16 | 0 | 0 |
+| 133 | Clone Graph | 2026-06-16 | 2 | 2.14 | 7 | 2026-06-23 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
 | 155 | Min Stack | 2026-06-15 | 1 | 2.36 | 3 | 2026-06-18 | 0 | 0 |
-| 35 | Search Insert Position | 2026-06-15 | 0 | 2.18 | 1 | 2026-06-16 | 1 | 0 |
+| 35 | Search Insert Position | 2026-06-16 | 1 | 2.18 | 3 | 2026-06-19 | 0 | 0 |
 
 ---
 
@@ -176,7 +176,7 @@
 ## Weak Spots Summary
 *(use this to prioritize new problems — fills in as you go)*
 
-- #133 Clone Graph (conf 2 fail → conf 5 next-day retry) — Fails cleared. User flagged uncertainty about retention vs. recall ("both instinct and memory"); 2026-06-16 review is the real test of whether the map-before-recurse insight stuck independent of yesterday's video.
+- #133 Clone Graph (conf 2 fail → conf 5 → conf 3) — 2026-06-16 review confirmed the retention worry was real: tried HashSet instead of HashMap (needs the original→clone mapping, not just visited tracking), and missed updating neighbors for already-cloned nodes. Borderline pass (conf 3). EF dipping to 2.14, Interval→7, next 2026-06-23. Still unstable — watch next review carefully.
 - #200 Number of Islands — aha (fresh sinks, '1'→'0' mutation, OOB guard) arrives quickly but impl bugs persist: `int` vs `char` in the cell check, `grid.length` vs `grid.length-1` in bounds, `i++` mutation inside the call vs passing `i+1`. Three consecutive reviews still conf ≤ 3 on impl. Focus next rep on writing the recursive call signature cleanly before filling in the body.
 - #5 Longest Palindromic Substring (conf 3 → conf 2 fail → conf 4 → conf 4) — third review still conf 4, same friction family: deriving the startPoint formula from (i, len) takes too long, and an `l > 0` vs `l >= 0` off-by-one crept into the expand-around-center loop bound. Reps now 3, Interval jumps to 15d (2026-06-30) — long gap is a real retention risk for this one.
 - #235 Lowest Common Ancestor of BST (conf 2 fail → conf 5 next day) — started with generic recursion on first review, had to look at solution; came back next day conf 5 clean. BST split-point insight: don't recurse generically — compare both p.val and q.val to node.val, walk toward the side where they agree, stop when they straddle. Pattern lodged after one honest fail.
@@ -187,8 +187,8 @@
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
 - #15 3Sum (conf 2 fail → conf 4 → conf 4) — Fails cleared, two clean reviews in a row. Friction narrowed to one specific bug: using `if (l < r && nums[l] == nums[l-1]) l++` instead of `while` for the duplicate-skip steps, so multi-duplicate runs aren't fully consumed. Insight and overall structure are solid; this single while-vs-if detail is the last thing to nail down.
 - #102 Binary Tree Level Order Traversal — conf 2 fail → conf 4 → conf 5; the "easy to forget" worry didn't materialize. `dfs(node, level, map)` signature + LinkedHashMap pattern has consolidated over 3 reviews.
-- #191 Number of 1 Bits (conf 3 → conf 2 fail) — first SR review came only 3 days after first exposure to `&`/`>>>`, too soon to stick. User retained the concept (loop + count) but lost the bit-masking mechanics. Fails 0→1, tight retry 2026-06-16 — if it fails again watch for Fails≥3 → park.
-- #35 Search Insert Position (conf 2 fail on first attempt) — fell back to linear scan instead of binary search. Needs to internalize `mid = (l+r)/2` as the entry move before anything else. Fails 0→1, retry 2026-06-16.
+- #191 Number of 1 Bits (conf 3 → conf 2 fail → conf 2 fail) — **Fails=2**, one away from auto-park. Two consecutive fails on `&`/`>>>` bit-masking. EF suppressed to 1.72, retry 2026-06-17 — if fails again, park and assign bridge problems on basic bitwise operators.
+- #35 Search Insert Position (conf 2 fail → conf 4 recovered) — Fails cleared. Binary search template clicked on retry: `mid=(l+r)/2`, eliminate half each step, `left` is the insert position when loop exits. User flagged risk of forgetting fast — watch 2026-06-19 review closely.
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
 - #33 Search in Rotated Sorted Array (conf 3 → conf 4) — aha immediate: find sorted half first. Two traps: use `l < r` not `l != r`; use `l = mid + 1` not `l = mid` (infinite loop otherwise). HashSet workaround for -1 case is unnecessary — just `return -1` after the while loop exits.
 - #153 Find Minimum in Rotated Sorted Array (conf 4 stable) — recurring trap: `mid = left + (right - left) / 2` not `mid = left` — the latter causes infinite loop when left and right are adjacent. while(left < right) termination is solid now.
@@ -207,6 +207,11 @@
 ---
 
 ## Session Notes
+
+**2026-06-16**
+- #191 Number of 1 Bits: conf 2, **fail** (Fails 1→2, EF 2.04→1.72, Interval→1, next 2026-06-17). Typo blocked working submission — `&`/`>>>` mechanics still not internalized. One more fail triggers auto-park.
+- #133 Clone Graph: conf 3, borderline pass (Reps 1→2, EF 2.28→2.14, Interval→7, next 2026-06-23). Two key mistakes: used HashSet instead of HashMap (need original→clone mapping, not just visited set), and missed wiring neighbors for already-cloned nodes. Still fragile.
+- #35 Search Insert Position: conf 4, Fails cleared (Reps 0→1, EF 2.18, Interval→3, next 2026-06-19). Template clicked on retry. User flagged forgetting risk — next review on 06-19 is the real test.
 
 **2026-06-15**
 - #5 Longest Palindromic Substring: conf 4, Reps 2→3, EF flat 2.14, Interval 7→15, next 2026-06-30. Third review still hits the same wall: deriving startPoint from (i, len) is slow, plus an `l > 0` vs `l >= 0` off-by-one in the expand loop. Same friction family as prior reviews — worth a dedicated re-derive before the 06-30 review given the long gap.
