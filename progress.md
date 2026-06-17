@@ -101,7 +101,7 @@
 | 346 | Moving Average from Data Stream | 2026-06-14 | 2 | 2.60 | 7 | 2026-06-21 | 0 | 0 |
 | 15 | 3Sum | 2026-06-15 | 2 | 2.18 | 7 | 2026-06-22 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-06-14 | 2 | 2.70 | 7 | 2026-06-21 | 0 | 0 |
-| 191 | Number of 1 Bits | 2026-06-16 | 0 | 1.72 | 1 | 2026-06-17 | 2 | 0 |
+| 191 | Number of 1 Bits | 2026-06-17 | 1 | 1.82 | 3 | 2026-06-20 | 0 | 0 |
 | 268 | Missing Number | 2026-06-15 | 2 | 2.70 | 7 | 2026-06-22 | 0 | 0 |
 | 133 | Clone Graph | 2026-06-16 | 2 | 2.14 | 7 | 2026-06-23 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
@@ -192,7 +192,7 @@
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
 - #15 3Sum (conf 2 fail → conf 4 → conf 4) — Fails cleared, two clean reviews in a row. Friction narrowed to one specific bug: using `if (l < r && nums[l] == nums[l-1]) l++` instead of `while` for the duplicate-skip steps, so multi-duplicate runs aren't fully consumed. Insight and overall structure are solid; this single while-vs-if detail is the last thing to nail down.
 - #102 Binary Tree Level Order Traversal — conf 2 fail → conf 4 → conf 5; the "easy to forget" worry didn't materialize. `dfs(node, level, map)` signature + LinkedHashMap pattern has consolidated over 3 reviews.
-- #191 Number of 1 Bits (conf 3 → conf 2 fail → conf 2 fail) — **Fails=2**, one away from auto-park. Two consecutive fails on `&`/`>>>` bit-masking. EF suppressed to 1.72, retry 2026-06-17 — if fails again, park and assign bridge problems on basic bitwise operators.
+- #191 Number of 1 Bits (conf 3 → conf 2 fail → conf 2 fail → conf 5) — Fails cleared on third retry. `&`/`>>>` bit-masking finally consolidated. EF recovering at 1.82, next 2026-06-20.
 - #35 Search Insert Position (conf 2 fail → conf 4 recovered) — Fails cleared. Binary search template clicked on retry: `mid=(l+r)/2`, eliminate half each step, `left` is the insert position when loop exits. User flagged risk of forgetting fast — watch 2026-06-19 review closely.
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
 - #33 Search in Rotated Sorted Array (conf 3 → conf 4) — aha immediate: find sorted half first. Two traps: use `l < r` not `l != r`; use `l = mid + 1` not `l = mid` (infinite loop otherwise). HashSet workaround for -1 case is unnecessary — just `return -1` after the while loop exits.
@@ -212,6 +212,9 @@
 ---
 
 ## Session Notes
+
+**2026-06-17**
+- #191 Number of 1 Bits: conf 5, **Fails cleared** (Reps 0→1, EF 1.72→1.82, Interval→3, next 2026-06-20). Third attempt after two consecutive fails — `&`/`>>>` bit-masking finally consolidated.
 
 **2026-06-16**
 - #876 Middle of Linked List: **new problem** (Linked List 3→4, Gap 7→6). Conf 5, solved with HashSet (O(n) space). Canonical approach is fast/slow pointer (O(1) space) — slow moves 1, fast moves 2; when fast reaches end, slow is at middle. Next review 2026-06-19 should test the O(1) approach.
