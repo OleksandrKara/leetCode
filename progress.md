@@ -105,7 +105,7 @@
 | 268 | Missing Number | 2026-06-15 | 2 | 2.70 | 7 | 2026-06-22 | 0 | 0 |
 | 133 | Clone Graph | 2026-06-16 | 2 | 2.14 | 7 | 2026-06-23 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
-| 155 | Min Stack | 2026-06-15 | 1 | 2.36 | 3 | 2026-06-18 | 0 | 0 |
+| 155 | Min Stack | 2026-06-18 | 2 | 2.46 | 7 | 2026-06-25 | 0 | 0 |
 | 35 | Search Insert Position | 2026-06-16 | 1 | 2.18 | 3 | 2026-06-19 | 0 | 0 |
 | 876 | Middle of Linked List | 2026-06-16 | 1 | 2.60 | 3 | 2026-06-19 | 0 | 0 |
 | 704 | Binary Search | 2026-06-16 | 1 | 2.50 | 3 | 2026-06-19 | 0 | 0 |
@@ -189,6 +189,7 @@
 - #49 Group Anagrams — clicked on retry (conf 5); sorted char key + computeIfAbsent pattern locked in
 - #21 Merge Two Sorted Lists — clicked on retry (conf 5); dummy node pattern locked in
 - #572 Subtree of Another Tree (conf 4) — recurring trap: returned isSameTree instead of isSubtree in recursive call; had to check past submission
+- #155 Min Stack (conf 3, needed AI help → conf 5) — clicked on first review; auxiliary min-stack pattern (push `Math.min(val, minStack.peek())`) locked in after one rep
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
 - #15 3Sum (conf 2 fail → conf 4 → conf 4) — Fails cleared, two clean reviews in a row. Friction narrowed to one specific bug: using `if (l < r && nums[l] == nums[l-1]) l++` instead of `while` for the duplicate-skip steps, so multi-duplicate runs aren't fully consumed. Insight and overall structure are solid; this single while-vs-if detail is the last thing to nail down.
 - #102 Binary Tree Level Order Traversal — conf 2 fail → conf 4 → conf 5; the "easy to forget" worry didn't materialize. `dfs(node, level, map)` signature + LinkedHashMap pattern has consolidated over 3 reviews.
@@ -212,6 +213,9 @@
 ---
 
 ## Session Notes
+
+**2026-06-18**
+- #155 Min Stack: conf 5, Reps 1→2, EF 2.36→2.46, Interval 3→7, next 2026-06-25. First review after needing AI help on the original solve — clean recall this time, pattern is sticking.
 
 **2026-06-17**
 - #191 Number of 1 Bits: conf 5, **Fails cleared** (Reps 0→1, EF 1.72→1.82, Interval→3, next 2026-06-20). Third attempt after two consecutive fails — `&`/`>>>` bit-masking finally consolidated.
