@@ -91,7 +91,7 @@
 | 153 | Find Minimum in Rotated Sorted Array | 2026-06-06 | 4 | 2.14 | 30 | 2026-07-06 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-06-06 | 4 | 2.08 | 33 | 2026-07-09 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-06-06 | 4 | 2.32 | 39 | 2026-07-15 | 0 | 0 |
-| 3 | Longest Substring Without Repeating Characters | 2026-06-11 | 2 | 1.82 | 7 | 2026-06-18 | 0 | 0 |
+| 3 | Longest Substring Without Repeating Characters | 2026-06-18 | 3 | 1.92 | 13 | 2026-07-01 | 0 | 0 |
 | 242 | Valid Anagram | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 1 | Two Sum | 2026-06-04 | 4 | 2.80 | 50 | 2026-07-24 | 0 | 0 |
@@ -200,7 +200,7 @@
 - #153 Find Minimum in Rotated Sorted Array (conf 4 stable) — recurring trap: `mid = left + (right - left) / 2` not `mid = left` — the latter causes infinite loop when left and right are adjacent. while(left < right) termination is solid now.
 - #128 Longest Consecutive Sequence — two traps: iterate mySet not nums (duplicates → O(n²)), guard checks start not end of sequence
 - #121 Best Time to Buy and Sell Stock (conf 3×2 → conf 4) — two-loop solution derived independently; needed hint to recall one-pass optimization. Trap: `r++` must be outside the if/else, not inside one branch. One-pass aha: if prices[r] < prices[l], found cheaper buy → move l; else compute profit. r always advances.
-- #3 Longest Substring Without Repeating Characters (conf 2 fail → conf 4 retry, ~30 min) — fourth review; first derivation without external help; recall slow + bugs in shrink loop, but unaided. Fails cleared. Pattern still shaky; if 06-07 review also takes >15 min, treat as conf 3 and consider invariant-first practice before code
+- #3 Longest Substring Without Repeating Characters (conf 2 fail → conf 4 → conf 5 → conf 5) — three consecutive passes, two clean conf 5s in a row. Sliding window + hashmap bookkeeping no longer fragile — pattern has consolidated. Reps now 3, Interval jumps to 13d (2026-07-01), EF recovering at 1.92.
 
 ---
 
@@ -216,6 +216,7 @@
 
 **2026-06-18**
 - #155 Min Stack: conf 5, Reps 1→2, EF 2.36→2.46, Interval 3→7, next 2026-06-25. First review after needing AI help on the original solve — clean recall this time, pattern is sticking.
+- #3 Longest Substring Without Repeating Characters: conf 5, Reps 2→3, EF 1.82→1.92, Interval 7→13, next 2026-07-01. Second conf-5 in a row after a long fail history — sliding window + hashmap bookkeeping has genuinely consolidated, not just a lucky rep.
 
 **2026-06-17**
 - #191 Number of 1 Bits: conf 5, **Fails cleared** (Reps 0→1, EF 1.72→1.82, Interval→3, next 2026-06-20). Third attempt after two consecutive fails — `&`/`>>>` bit-masking finally consolidated.
