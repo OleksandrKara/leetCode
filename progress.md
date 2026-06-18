@@ -83,7 +83,7 @@
 | 226 | Invert Binary Tree | 2026-06-12 | 2 | 2.26 | 7 | 2026-06-19 | 0 | 0 |
 | 98 | Validate Binary Search Tree | 2026-06-12 | 2 | 2.36 | 7 | 2026-06-19 | 0 | 0 |
 | 102 | Binary Tree Level Order Traversal | 2026-06-12 | 2 | 2.28 | 7 | 2026-06-19 | 0 | 0 |
-| 141 | Linked List Cycle | 2026-06-11 | 2 | 2.70 | 7 | 2026-06-18 | 0 | 0 |
+| 141 | Linked List Cycle | 2026-06-18 | 3 | 2.80 | 19 | 2026-07-07 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-06-05 | 3 | 2.46 | 17 | 2026-06-22 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-05 | 3 | 2.48 | 17 | 2026-06-22 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-06-15 | 4 | 2.48 | 42 | 2026-07-27 | 0 | 0 |
@@ -190,6 +190,7 @@
 - #21 Merge Two Sorted Lists — clicked on retry (conf 5); dummy node pattern locked in
 - #572 Subtree of Another Tree (conf 4) — recurring trap: returned isSameTree instead of isSubtree in recursive call; had to check past submission
 - #155 Min Stack (conf 3, needed AI help → conf 5) — clicked on first review; auxiliary min-stack pattern (push `Math.min(val, minStack.peek())`) locked in after one rep
+- #141 Linked List Cycle (conf 5 ×3) — three clean reviews, but all three used Set-based detection (recursion+set this time, iterative+set before that), never the canonical fast/slow two-pointer (Floyd's). Same gap as #876 Middle of Linked List — comfortable with the O(n)-space workaround, hasn't drilled the O(1) two-pointer technique on either problem yet.
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
 - #15 3Sum (conf 2 fail → conf 4 → conf 4) — Fails cleared, two clean reviews in a row. Friction narrowed to one specific bug: using `if (l < r && nums[l] == nums[l-1]) l++` instead of `while` for the duplicate-skip steps, so multi-duplicate runs aren't fully consumed. Insight and overall structure are solid; this single while-vs-if detail is the last thing to nail down.
 - #102 Binary Tree Level Order Traversal — conf 2 fail → conf 4 → conf 5; the "easy to forget" worry didn't materialize. `dfs(node, level, map)` signature + LinkedHashMap pattern has consolidated over 3 reviews.
@@ -217,6 +218,7 @@
 **2026-06-18**
 - #155 Min Stack: conf 5, Reps 1→2, EF 2.36→2.46, Interval 3→7, next 2026-06-25. First review after needing AI help on the original solve — clean recall this time, pattern is sticking.
 - #3 Longest Substring Without Repeating Characters: conf 5, Reps 2→3, EF 1.82→1.92, Interval 7→13, next 2026-07-01. Second conf-5 in a row after a long fail history — sliding window + hashmap bookkeeping has genuinely consolidated, not just a lucky rep.
+- #141 Linked List Cycle: conf 5, Reps 2→3, EF 2.70→2.80, Interval 7→19, next 2026-07-07. Solved with recursion + Set this time — third review, third Set-based variant, still hasn't used Floyd's fast/slow pointer. Long interval now (19d) means little incentive to revisit unless this gets called out directly.
 
 **2026-06-17**
 - #191 Number of 1 Bits: conf 5, **Fails cleared** (Reps 0→1, EF 1.72→1.82, Interval→3, next 2026-06-20). Third attempt after two consecutive fails — `&`/`>>>` bit-masking finally consolidated.
