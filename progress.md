@@ -95,7 +95,7 @@
 | 242 | Valid Anagram | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 1 | Two Sum | 2026-06-04 | 4 | 2.80 | 50 | 2026-07-24 | 0 | 0 |
-| 235 | Lowest Common Ancestor of a BST | 2026-06-12 | 2 | 2.16 | 7 | 2026-06-19 | 0 | 0 |
+| 235 | Lowest Common Ancestor of a BST | 2026-06-20 | 3 | 2.26 | 15 | 2026-07-05 | 0 | 0 |
 | 5 | Longest Palindromic Substring | 2026-06-15 | 3 | 2.14 | 15 | 2026-06-30 | 0 | 0 |
 | 200 | Number of Islands | 2026-06-09 | 3 | 2.14 | 16 | 2026-06-25 | 0 | 0 |
 | 346 | Moving Average from Data Stream | 2026-06-14 | 2 | 2.60 | 7 | 2026-06-21 | 0 | 0 |
@@ -215,6 +215,9 @@
 ---
 
 ## Session Notes
+
+**2026-06-20**
+- #235 LCA of BST: conf 5, Reps 2→3, EF 2.16→2.26, Interval 7→15, next 2026-07-05. One day late (negligible, no decay) — fourth consecutive clean pass, fully consolidated.
 
 **2026-06-19**
 - #226 Invert Binary Tree: conf 5, Reps 2→3, EF 2.26→2.36, Interval 7→16, next 2026-07-05. Two clean conf-5s in a row, no fail on record — recursion fully locked in.
