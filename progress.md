@@ -10,7 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-06-16 – 2026-06-22 | 2 | 3 | 🔄 in progress |
+| 2026-06-16 – 2026-06-22 | 3 | 3 | ✅ done |
 | 2026-06-09 – 2026-06-15 | 9 | 3 | ✅ done |
 | 2026-06-02 – 2026-06-08 | 2 | 3 | ❌ missed |
 | 2026-05-25 – 2026-05-31 | 3 | 3 | ✅ done |
@@ -22,8 +22,8 @@
 ---
 
 ## Stats
-- Total solved: 34
-- Easy: 21 | Medium: 12 | Hard: 1
+- Total solved: 35
+- Easy: 22 | Medium: 12 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -33,6 +33,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-06-20 | 338 | Counting Bits | Easy | Bit Manipulation | many | Conf 1 fail; spent several hours to understand. Canonical relation: `dp[i] = dp[i >> 1] + (i & 1)` — popcount(i) builds on popcount(i>>1) plus whether the lowest bit is set. |
 | 2026-06-16 | 704 | Binary Search | Easy | Binary Search | 2 | Conf 4; minor bugs self-fixed. Base template: `while(l<=r)`, `mid=(l+r)/2`, move `l=mid+1` or `r=mid-1`, return mid if found / -1 if not. |
 | 2026-06-16 | 876 | Middle of Linked List | Easy | Linked List | 1 | Conf 5, solved with HashSet (O(n) space). Note: fast/slow pointer (O(1) space) is the canonical approach — slow moves 1 step, fast moves 2; when fast hits end, slow is at middle. |
 | 2026-06-15 | 35 | Search Insert Position | Easy | Binary Search | many | Conf 2 fail; needed to look at submission. Binary search template not yet internalized — fell back to linear scan (l++ one step at a time). Key missed insight: eliminate half the space each step with mid = (l+r)/2. |
@@ -109,6 +110,7 @@
 | 35 | Search Insert Position | 2026-06-19 | 2 | 2.28 | 7 | 2026-06-26 | 0 | 0 |
 | 876 | Middle of Linked List | 2026-06-19 | 2 | 2.70 | 7 | 2026-06-26 | 0 | 0 |
 | 704 | Binary Search | 2026-06-19 | 2 | 2.60 | 7 | 2026-06-26 | 0 | 0 |
+| 338 | Counting Bits | 2026-06-20 | 0 | 1.96 | 1 | 2026-06-21 | 1 | 0 |
 
 ---
 
@@ -147,10 +149,10 @@
 | Heap / Priority Queue | 7 | 0 | **7** | never | — | 🔥 urgent |
 | Backtracking | 8 | 0 | **8** | never | — | 🔥 urgent |
 | Graphs | 10 | 2 | **8** | 2026-06-12 | 0 | 🔥 urgent |
-| Dynamic Programming | 12 | 1 | **11** | 2026-05-27 | 0 | 🔥 urgent |
+| Dynamic Programming | 12 | 1 | **11** | 2026-05-27 | 0 | ⬇️ low (deprioritized) |
 | Greedy | 8 | 0 | **8** | never | — | 🔥 urgent |
 | Intervals | 5 | 0 | **5** | never | — | 🔥 urgent |
-| Bit Manipulation | 5 | 2 | **3** | 2026-06-12 | 0 | 🔥 urgent |
+| Bit Manipulation | 5 | 3 | **2** | 2026-06-20 | 0 | ⬇️ low (deprioritized) |
 | Math | 3 | 0 | **3** | never | — | 🔥 urgent |
 
 ---
@@ -173,7 +175,7 @@
 | Dynamic Programming | 1 | Longest Palindromic Substring ✓ (expand-around-center) |
 | Greedy | 0 | Not started |
 | Intervals | 0 | Not started |
-| Bit Manipulation | 2 | Number of 1 Bits ✓, Missing Number ✓ |
+| Bit Manipulation | 3 | Number of 1 Bits ✓, Missing Number ✓, Counting Bits ✓ |
 | Math | 0 | Not started |
 
 ---
@@ -198,6 +200,7 @@
 - #35 Search Insert Position (conf 2 fail → conf 4 recovered) — Fails cleared. Binary search template clicked on retry: `mid=(l+r)/2`, eliminate half each step, `left` is the insert position when loop exits. User flagged risk of forgetting fast — watch 2026-06-19 review closely.
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
 - #98 Validate Binary Search Tree (conf 3 → conf 4 → conf 4) — recurring friction point: the Integer→Long bounds trick (avoiding Integer.MIN/MAX_VALUE overflow at extreme nodes) is recalled correctly each time but takes deliberate thought to surface — not yet automatic.
+- #338 Counting Bits (conf 1 fail, new) — spent several hours before landing it; first DP-flavored bit manipulation problem. Tight retry tomorrow (06-21) is the real test of whether `dp[i] = dp[i>>1] + (i&1)` actually stuck.
 - #33 Search in Rotated Sorted Array (conf 3 → conf 4) — aha immediate: find sorted half first. Two traps: use `l < r` not `l != r`; use `l = mid + 1` not `l = mid` (infinite loop otherwise). HashSet workaround for -1 case is unnecessary — just `return -1` after the while loop exits.
 - #153 Find Minimum in Rotated Sorted Array (conf 4 stable) — recurring trap: `mid = left + (right - left) / 2` not `mid = left` — the latter causes infinite loop when left and right are adjacent. while(left < right) termination is solid now.
 - #128 Longest Consecutive Sequence — two traps: iterate mySet not nums (duplicates → O(n²)), guard checks start not end of sequence
@@ -219,6 +222,7 @@
 **2026-06-20**
 - #235 LCA of BST: conf 5, Reps 2→3, EF 2.16→2.26, Interval 7→15, next 2026-07-05. One day late (negligible, no decay) — fourth consecutive clean pass, fully consolidated.
 - #191 Number of 1 Bits: conf 5, Reps 1→2, EF 1.82→1.92, Interval 3→7, next 2026-06-27. Retention test passed — second straight conf 5 confirms the bit-masking mechanics genuinely stuck this time.
+- #338 Counting Bits: **new problem** (Bit Manipulation 2→3, Gap 3→2). Conf 1 fail, spent several hours to understand. New SR entry: Reps 0, EF 1.96, Fails 1, tight retry 2026-06-21. User flagged Bit Manipulation and DP as low interview-priority going forward — deprioritized in Pattern Targets despite remaining gap.
 
 **2026-06-19**
 - #226 Invert Binary Tree: conf 5, Reps 2→3, EF 2.26→2.36, Interval 7→16, next 2026-07-05. Two clean conf-5s in a row, no fail on record — recursion fully locked in.
