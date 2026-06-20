@@ -101,7 +101,7 @@
 | 346 | Moving Average from Data Stream | 2026-06-14 | 2 | 2.60 | 7 | 2026-06-21 | 0 | 0 |
 | 15 | 3Sum | 2026-06-15 | 2 | 2.18 | 7 | 2026-06-22 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-06-14 | 2 | 2.70 | 7 | 2026-06-21 | 0 | 0 |
-| 191 | Number of 1 Bits | 2026-06-17 | 1 | 1.82 | 3 | 2026-06-20 | 0 | 0 |
+| 191 | Number of 1 Bits | 2026-06-20 | 2 | 1.92 | 7 | 2026-06-27 | 0 | 0 |
 | 268 | Missing Number | 2026-06-15 | 2 | 2.70 | 7 | 2026-06-22 | 0 | 0 |
 | 133 | Clone Graph | 2026-06-16 | 2 | 2.14 | 7 | 2026-06-23 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
@@ -194,7 +194,7 @@
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
 - #15 3Sum (conf 2 fail → conf 4 → conf 4) — Fails cleared, two clean reviews in a row. Friction narrowed to one specific bug: using `if (l < r && nums[l] == nums[l-1]) l++` instead of `while` for the duplicate-skip steps, so multi-duplicate runs aren't fully consumed. Insight and overall structure are solid; this single while-vs-if detail is the last thing to nail down.
 - #102 Binary Tree Level Order Traversal — conf 2 fail → conf 4 → conf 5; the "easy to forget" worry didn't materialize. `dfs(node, level, map)` signature + LinkedHashMap pattern has consolidated over 3 reviews.
-- #191 Number of 1 Bits (conf 3 → conf 2 fail → conf 2 fail → conf 5) — Fails cleared on third retry. `&`/`>>>` bit-masking finally consolidated. EF recovering at 1.82, next 2026-06-20.
+- #191 Number of 1 Bits (conf 3 → conf 2 fail → conf 2 fail → conf 5 → conf 5) — retention test passed: second consecutive conf 5 confirms the `&`/`>>>` bit-masking actually stuck, not just a one-off. Reps 1→2, EF recovering at 1.92, next 2026-06-27.
 - #35 Search Insert Position (conf 2 fail → conf 4 recovered) — Fails cleared. Binary search template clicked on retry: `mid=(l+r)/2`, eliminate half each step, `left` is the insert position when loop exits. User flagged risk of forgetting fast — watch 2026-06-19 review closely.
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
 - #98 Validate Binary Search Tree (conf 3 → conf 4 → conf 4) — recurring friction point: the Integer→Long bounds trick (avoiding Integer.MIN/MAX_VALUE overflow at extreme nodes) is recalled correctly each time but takes deliberate thought to surface — not yet automatic.
@@ -218,6 +218,7 @@
 
 **2026-06-20**
 - #235 LCA of BST: conf 5, Reps 2→3, EF 2.16→2.26, Interval 7→15, next 2026-07-05. One day late (negligible, no decay) — fourth consecutive clean pass, fully consolidated.
+- #191 Number of 1 Bits: conf 5, Reps 1→2, EF 1.82→1.92, Interval 3→7, next 2026-06-27. Retention test passed — second straight conf 5 confirms the bit-masking mechanics genuinely stuck this time.
 
 **2026-06-19**
 - #226 Invert Binary Tree: conf 5, Reps 2→3, EF 2.26→2.36, Interval 7→16, next 2026-07-05. Two clean conf-5s in a row, no fail on record — recursion fully locked in.
