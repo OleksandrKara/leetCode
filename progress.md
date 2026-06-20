@@ -80,9 +80,9 @@
 | 572 | Subtree of Another Tree | 2026-06-08 | 4 | 2.14 | 29 | 2026-07-07 | 0 | 0 |
 | 100 | Same Tree | 2026-06-07 | 4 | 2.58 | 42 | 2026-07-19 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-06-07 | 4 | 2.42 | 37 | 2026-07-14 | 0 | 0 |
-| 226 | Invert Binary Tree | 2026-06-12 | 2 | 2.26 | 7 | 2026-06-19 | 0 | 0 |
-| 98 | Validate Binary Search Tree | 2026-06-12 | 2 | 2.36 | 7 | 2026-06-19 | 0 | 0 |
-| 102 | Binary Tree Level Order Traversal | 2026-06-12 | 2 | 2.28 | 7 | 2026-06-19 | 0 | 0 |
+| 226 | Invert Binary Tree | 2026-06-19 | 3 | 2.36 | 16 | 2026-07-05 | 0 | 0 |
+| 98 | Validate Binary Search Tree | 2026-06-19 | 3 | 2.36 | 17 | 2026-07-06 | 0 | 0 |
+| 102 | Binary Tree Level Order Traversal | 2026-06-19 | 3 | 2.38 | 16 | 2026-07-05 | 0 | 0 |
 | 141 | Linked List Cycle | 2026-06-18 | 3 | 2.80 | 19 | 2026-07-07 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-06-05 | 3 | 2.46 | 17 | 2026-06-22 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-05 | 3 | 2.48 | 17 | 2026-06-22 | 0 | 0 |
@@ -106,9 +106,9 @@
 | 133 | Clone Graph | 2026-06-16 | 2 | 2.14 | 7 | 2026-06-23 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
 | 155 | Min Stack | 2026-06-18 | 2 | 2.46 | 7 | 2026-06-25 | 0 | 0 |
-| 35 | Search Insert Position | 2026-06-16 | 1 | 2.18 | 3 | 2026-06-19 | 0 | 0 |
-| 876 | Middle of Linked List | 2026-06-16 | 1 | 2.60 | 3 | 2026-06-19 | 0 | 0 |
-| 704 | Binary Search | 2026-06-16 | 1 | 2.50 | 3 | 2026-06-19 | 0 | 0 |
+| 35 | Search Insert Position | 2026-06-19 | 2 | 2.28 | 7 | 2026-06-26 | 0 | 0 |
+| 876 | Middle of Linked List | 2026-06-19 | 2 | 2.70 | 7 | 2026-06-26 | 0 | 0 |
+| 704 | Binary Search | 2026-06-19 | 2 | 2.60 | 7 | 2026-06-26 | 0 | 0 |
 
 ---
 
@@ -197,6 +197,7 @@
 - #191 Number of 1 Bits (conf 3 → conf 2 fail → conf 2 fail → conf 5) — Fails cleared on third retry. `&`/`>>>` bit-masking finally consolidated. EF recovering at 1.82, next 2026-06-20.
 - #35 Search Insert Position (conf 2 fail → conf 4 recovered) — Fails cleared. Binary search template clicked on retry: `mid=(l+r)/2`, eliminate half each step, `left` is the insert position when loop exits. User flagged risk of forgetting fast — watch 2026-06-19 review closely.
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
+- #98 Validate Binary Search Tree (conf 3 → conf 4 → conf 4) — recurring friction point: the Integer→Long bounds trick (avoiding Integer.MIN/MAX_VALUE overflow at extreme nodes) is recalled correctly each time but takes deliberate thought to surface — not yet automatic.
 - #33 Search in Rotated Sorted Array (conf 3 → conf 4) — aha immediate: find sorted half first. Two traps: use `l < r` not `l != r`; use `l = mid + 1` not `l = mid` (infinite loop otherwise). HashSet workaround for -1 case is unnecessary — just `return -1` after the while loop exits.
 - #153 Find Minimum in Rotated Sorted Array (conf 4 stable) — recurring trap: `mid = left + (right - left) / 2` not `mid = left` — the latter causes infinite loop when left and right are adjacent. while(left < right) termination is solid now.
 - #128 Longest Consecutive Sequence — two traps: iterate mySet not nums (duplicates → O(n²)), guard checks start not end of sequence
@@ -214,6 +215,14 @@
 ---
 
 ## Session Notes
+
+**2026-06-19**
+- #226 Invert Binary Tree: conf 5, Reps 2→3, EF 2.26→2.36, Interval 7→16, next 2026-07-05. Two clean conf-5s in a row, no fail on record — recursion fully locked in.
+- #35 Search Insert Position: conf 5, Reps 1→2, EF 2.18→2.28, Interval 3→7, next 2026-06-26. This was the flagged retest after the user worried about forgetting fast post-fail — held up clean.
+- #876 Middle of Linked List: conf 5, Reps 1→2, EF 2.60→2.70, Interval 3→7, next 2026-06-26. This was meant to test the fast/slow two-pointer approach instead of HashSet — approach used not confirmed, follow up next review.
+- #704 Binary Search: conf 5, Reps 1→2, EF 2.50→2.60, Interval 3→7, next 2026-06-26.
+- #98 Validate Binary Search Tree: conf 4, Reps 2→3, EF flat 2.36, Interval 7→17, next 2026-07-06. Took deliberate effort to recall the Integer→Long bounds trick again — correct but not yet automatic.
+- #102 Binary Tree Level Order Traversal: conf 5, Reps 2→3, EF 2.28→2.38, Interval 7→16, next 2026-07-05. Two clean conf-5s in a row — "easy to forget" worry fully resolved.
 
 **2026-06-18**
 - #155 Min Stack: conf 5, Reps 1→2, EF 2.36→2.46, Interval 3→7, next 2026-06-25. First review after needing AI help on the original solve — clean recall this time, pattern is sticking.
