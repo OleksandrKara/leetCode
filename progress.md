@@ -110,7 +110,7 @@
 | 35 | Search Insert Position | 2026-06-19 | 2 | 2.28 | 7 | 2026-06-26 | 0 | 0 |
 | 876 | Middle of Linked List | 2026-06-19 | 2 | 2.70 | 7 | 2026-06-26 | 0 | 0 |
 | 704 | Binary Search | 2026-06-19 | 2 | 2.60 | 7 | 2026-06-26 | 0 | 0 |
-| 338 | Counting Bits | 2026-06-20 | 0 | 1.96 | 1 | 2026-06-21 | 1 | 0 |
+| 338 | Counting Bits | 2026-06-21 | 1 | 2.06 | 3 | 2026-06-24 | 0 | 0 |
 
 ---
 
@@ -200,7 +200,7 @@
 - #35 Search Insert Position (conf 2 fail → conf 4 recovered) — Fails cleared. Binary search template clicked on retry: `mid=(l+r)/2`, eliminate half each step, `left` is the insert position when loop exits. User flagged risk of forgetting fast — watch 2026-06-19 review closely.
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
 - #98 Validate Binary Search Tree (conf 3 → conf 4 → conf 4) — recurring friction point: the Integer→Long bounds trick (avoiding Integer.MIN/MAX_VALUE overflow at extreme nodes) is recalled correctly each time but takes deliberate thought to surface — not yet automatic.
-- #338 Counting Bits (conf 1 fail, new) — spent several hours before landing it; first DP-flavored bit manipulation problem. Tight retry tomorrow (06-21) is the real test of whether `dp[i] = dp[i>>1] + (i&1)` actually stuck.
+- #338 Counting Bits (conf 1 fail → conf 5 quick recall) — Fails cleared in one day. User flagged uncertainty about how long this retention will last; next review (2026-06-24) is the real test, short 3d interval by design since this is still only Reps=1.
 - #33 Search in Rotated Sorted Array (conf 3 → conf 4) — aha immediate: find sorted half first. Two traps: use `l < r` not `l != r`; use `l = mid + 1` not `l = mid` (infinite loop otherwise). HashSet workaround for -1 case is unnecessary — just `return -1` after the while loop exits.
 - #153 Find Minimum in Rotated Sorted Array (conf 4 stable) — recurring trap: `mid = left + (right - left) / 2` not `mid = left` — the latter causes infinite loop when left and right are adjacent. while(left < right) termination is solid now.
 - #128 Longest Consecutive Sequence — two traps: iterate mySet not nums (duplicates → O(n²)), guard checks start not end of sequence
@@ -218,6 +218,9 @@
 ---
 
 ## Session Notes
+
+**2026-06-21**
+- #338 Counting Bits: conf 5, Fails cleared, Reps 0→1, EF 1.96→2.06, Interval 1→3, next 2026-06-24. Quick recall one day after the fail — user flagged uncertainty about how long it'll stick; 06-24 review is the real signal.
 
 **2026-06-20**
 - #235 LCA of BST: conf 5, Reps 2→3, EF 2.16→2.26, Interval 7→15, next 2026-07-05. One day late (negligible, no decay) — fourth consecutive clean pass, fully consolidated.
