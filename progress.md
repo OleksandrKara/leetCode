@@ -99,7 +99,7 @@
 | 235 | Lowest Common Ancestor of a BST | 2026-06-20 | 3 | 2.26 | 15 | 2026-07-05 | 0 | 0 |
 | 5 | Longest Palindromic Substring | 2026-06-15 | 3 | 2.14 | 15 | 2026-06-30 | 0 | 0 |
 | 200 | Number of Islands | 2026-06-09 | 3 | 2.14 | 16 | 2026-06-25 | 0 | 0 |
-| 346 | Moving Average from Data Stream | 2026-06-14 | 2 | 2.60 | 7 | 2026-06-21 | 0 | 0 |
+| 346 | Moving Average from Data Stream | 2026-06-21 | 3 | 2.70 | 18 | 2026-07-09 | 0 | 0 |
 | 15 | 3Sum | 2026-06-15 | 2 | 2.18 | 7 | 2026-06-22 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-06-21 | 3 | 2.80 | 19 | 2026-07-10 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-06-20 | 2 | 1.92 | 7 | 2026-06-27 | 0 | 0 |
@@ -222,6 +222,7 @@
 **2026-06-21**
 - #338 Counting Bits: conf 5, Fails cleared, Reps 0→1, EF 1.96→2.06, Interval 1→3, next 2026-06-24. Quick recall one day after the fail — user flagged uncertainty about how long it'll stick; 06-24 review is the real signal.
 - #217 Contains Duplicate: conf 5, Reps 2→3, EF 2.70→2.80, Interval 7→19, next 2026-07-10. HashSet one-pass, O(n)/O(n) — third clean conf 5, fully locked in.
+- #346 Moving Average from Data Stream: conf 5, Reps 2→3, EF 2.60→2.70, Interval 7→18, next 2026-07-09. Third clean conf 5 — Queue/eviction pattern fully consolidated.
 
 **2026-06-20**
 - #235 LCA of BST: conf 5, Reps 2→3, EF 2.16→2.26, Interval 7→15, next 2026-07-05. One day late (negligible, no decay) — fourth consecutive clean pass, fully consolidated.
