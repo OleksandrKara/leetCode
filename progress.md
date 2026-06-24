@@ -85,7 +85,7 @@
 | 98 | Validate Binary Search Tree | 2026-06-19 | 3 | 2.36 | 17 | 2026-07-06 | 0 | 0 |
 | 102 | Binary Tree Level Order Traversal | 2026-06-19 | 3 | 2.38 | 16 | 2026-07-05 | 0 | 0 |
 | 141 | Linked List Cycle | 2026-06-18 | 3 | 2.80 | 19 | 2026-07-07 | 0 | 0 |
-| 347 | Top K Frequent Elements | 2026-06-05 | 3 | 2.46 | 17 | 2026-06-22 | 0 | 0 |
+| 347 | Top K Frequent Elements | 2026-06-24 | 0 | 2.14 | 1 | 2026-06-25 | 1 | 0 |
 | 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-06-15 | 4 | 2.48 | 42 | 2026-07-27 | 0 | 0 |
 | 206 | Reverse Linked List | 2026-06-07 | 4 | 2.46 | 42 | 2026-07-19 | 0 | 0 |
@@ -184,6 +184,7 @@
 *(use this to prioritize new problems — fills in as you go)*
 
 - #133 Clone Graph (conf 2 fail → conf 5 → conf 3 → conf 5) — recovered well from the 06-16 fragile conf 3. One clean conf 5 isn't quite enough to call this fully stable after a dip, but it's a good sign. Reps 3, Interval jumps to 15d (2026-07-09) — worth a sanity check at that review given the up-and-down history.
+- #347 Top K Frequent Elements (conf 2 fail after 3 stable reps) — tripped up on Java Stream API mechanics for sorting map entries by frequency, not the core concept (freq map + sort by value desc). Reps reset 3→0, Fails→1, tight retry tomorrow 2026-06-25.
 - #200 Number of Islands — aha (fresh sinks, '1'→'0' mutation, OOB guard) arrives quickly but impl bugs persist: `int` vs `char` in the cell check, `grid.length` vs `grid.length-1` in bounds, `i++` mutation inside the call vs passing `i+1`. Three consecutive reviews still conf ≤ 3 on impl. Focus next rep on writing the recursive call signature cleanly before filling in the body.
 - #5 Longest Palindromic Substring (conf 3 → conf 2 fail → conf 4 → conf 4) — third review still conf 4, same friction family: deriving the startPoint formula from (i, len) takes too long, and an `l > 0` vs `l >= 0` off-by-one crept into the expand-around-center loop bound. Reps now 3, Interval jumps to 15d (2026-06-30) — long gap is a real retention risk for this one.
 - #235 Lowest Common Ancestor of BST (conf 2 fail → conf 5 next day) — started with generic recursion on first review, had to look at solution; came back next day conf 5 clean. BST split-point insight: don't recurse generically — compare both p.val and q.val to node.val, walk toward the side where they agree, stop when they straddle. Pattern lodged after one honest fail.
@@ -224,6 +225,7 @@
 - #133 Clone Graph: conf 5, Reps 2→3, EF 2.14→2.24, Interval 7→15, next 2026-07-09. Recovered from the fragile conf 3 on 06-16 — good sign, not yet fully trusted given the up-and-down history.
 - #33 Search in Rotated Sorted Array: conf 5, Reps 3→4, EF 2.46→2.56, Interval 17→42, next 2026-08-05.
 - #49 Group Anagrams: conf 5, Reps 3→4, EF 2.48→2.58, Interval 17→42, next 2026-08-05.
+- #347 Top K Frequent Elements: conf 2, **fail** (Fails 0→1, Reps reset 3→0, EF 2.46→2.14, Interval→1, next 2026-06-25). Stream-syntax mechanics for sorting map entries were the trip-up, not the core freq-map approach. Tight retry tomorrow.
 
 **2026-06-21**
 - #338 Counting Bits: conf 5, Fails cleared, Reps 0→1, EF 1.96→2.06, Interval 1→3, next 2026-06-24. Quick recall one day after the fail — user flagged uncertainty about how long it'll stick; 06-24 review is the real signal.
