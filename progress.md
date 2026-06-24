@@ -103,14 +103,14 @@
 | 15 | 3Sum | 2026-06-24 | 3 | 2.28 | 15 | 2026-07-09 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-06-21 | 3 | 2.80 | 19 | 2026-07-10 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-06-20 | 2 | 1.92 | 7 | 2026-06-27 | 0 | 0 |
-| 268 | Missing Number | 2026-06-15 | 2 | 2.70 | 7 | 2026-06-22 | 0 | 0 |
+| 268 | Missing Number | 2026-06-24 | 3 | 2.80 | 19 | 2026-07-13 | 0 | 0 |
 | 133 | Clone Graph | 2026-06-24 | 3 | 2.24 | 15 | 2026-07-09 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
 | 155 | Min Stack | 2026-06-18 | 2 | 2.46 | 7 | 2026-06-25 | 0 | 0 |
 | 35 | Search Insert Position | 2026-06-19 | 2 | 2.28 | 7 | 2026-06-26 | 0 | 0 |
 | 876 | Middle of Linked List | 2026-06-19 | 2 | 2.70 | 7 | 2026-06-26 | 0 | 0 |
 | 704 | Binary Search | 2026-06-19 | 2 | 2.60 | 7 | 2026-06-26 | 0 | 0 |
-| 338 | Counting Bits | 2026-06-21 | 1 | 2.06 | 3 | 2026-06-24 | 0 | 0 |
+| 338 | Counting Bits | 2026-06-24 | 2 | 2.16 | 7 | 2026-07-01 | 0 | 0 |
 
 ---
 
@@ -201,7 +201,7 @@
 - #35 Search Insert Position (conf 2 fail → conf 4 recovered) — Fails cleared. Binary search template clicked on retry: `mid=(l+r)/2`, eliminate half each step, `left` is the insert position when loop exits. User flagged risk of forgetting fast — watch 2026-06-19 review closely.
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
 - #98 Validate Binary Search Tree (conf 3 → conf 4 → conf 4) — recurring friction point: the Integer→Long bounds trick (avoiding Integer.MIN/MAX_VALUE overflow at extreme nodes) is recalled correctly each time but takes deliberate thought to surface — not yet automatic.
-- #338 Counting Bits (conf 1 fail → conf 5 quick recall) — Fails cleared in one day. User flagged uncertainty about how long this retention will last; next review (2026-06-24) is the real test, short 3d interval by design since this is still only Reps=1.
+- #338 Counting Bits (conf 1 fail → conf 5 → conf 5) — retention test passed. Second conf 5 in a row confirms `dp[i] = dp[i>>1] + (i&1)` genuinely stuck, not just same-week recall. Reps 2, Interval→7, next 2026-07-01.
 - #33 Search in Rotated Sorted Array (conf 3 → conf 4) — aha immediate: find sorted half first. Two traps: use `l < r` not `l != r`; use `l = mid + 1` not `l = mid` (infinite loop otherwise). HashSet workaround for -1 case is unnecessary — just `return -1` after the while loop exits.
 - #153 Find Minimum in Rotated Sorted Array (conf 4 stable) — recurring trap: `mid = left + (right - left) / 2` not `mid = left` — the latter causes infinite loop when left and right are adjacent. while(left < right) termination is solid now.
 - #128 Longest Consecutive Sequence — two traps: iterate mySet not nums (duplicates → O(n²)), guard checks start not end of sequence
@@ -226,6 +226,8 @@
 - #33 Search in Rotated Sorted Array: conf 5, Reps 3→4, EF 2.46→2.56, Interval 17→42, next 2026-08-05.
 - #49 Group Anagrams: conf 5, Reps 3→4, EF 2.48→2.58, Interval 17→42, next 2026-08-05.
 - #347 Top K Frequent Elements: conf 2, **fail** (Fails 0→1, Reps reset 3→0, EF 2.46→2.14, Interval→1, next 2026-06-25). Stream-syntax mechanics for sorting map entries were the trip-up, not the core freq-map approach. Tight retry tomorrow.
+- #338 Counting Bits: conf 5, Reps 1→2, EF 2.06→2.16, Interval 3→7, next 2026-07-01. Retention test passed — the worry from 06-21 is resolved.
+- #268 Missing Number: conf 5, Reps 2→3, EF 2.70→2.80, Interval 7→19, next 2026-07-13. Two days late (negligible). Third independent conf 5 — fully locked in.
 
 **2026-06-21**
 - #338 Counting Bits: conf 5, Fails cleared, Reps 0→1, EF 1.96→2.06, Interval 1→3, next 2026-06-24. Quick recall one day after the fail — user flagged uncertainty about how long it'll stick; 06-24 review is the real signal.
