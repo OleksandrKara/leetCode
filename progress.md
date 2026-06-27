@@ -76,7 +76,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 191 | Number of 1 Bits | 2026-06-20 | 2 | 1.92 | 7 | 2026-06-27 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-06-26 | 1 | 2.24 | 3 | 2026-06-29 | 0 | 0 |
 | 5 | Longest Palindromic Substring | 2026-06-15 | 3 | 2.14 | 15 | 2026-06-30 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-06-18 | 3 | 1.92 | 13 | 2026-07-01 | 0 | 0 |
@@ -93,6 +92,7 @@
 | 121 | Best Time to Buy and Sell Stock | 2026-06-06 | 4 | 2.08 | 33 | 2026-07-09 | 0 | 0 |
 | 133 | Clone Graph | 2026-06-24 | 3 | 2.24 | 15 | 2026-07-09 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-06-21 | 3 | 2.80 | 19 | 2026-07-10 | 0 | 0 |
+| 191 | Number of 1 Bits | 2026-06-27 | 3 | 2.02 | 14 | 2026-07-11 | 0 | 0 |
 | 155 | Min Stack | 2026-06-26 | 3 | 2.32 | 16 | 2026-07-12 | 0 | 0 |
 | 35 | Search Insert Position | 2026-06-26 | 3 | 2.38 | 17 | 2026-07-13 | 0 | 0 |
 | 268 | Missing Number | 2026-06-24 | 3 | 2.80 | 19 | 2026-07-13 | 0 | 0 |
@@ -198,7 +198,7 @@
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
 - #15 3Sum (conf 2 fail → conf 4 → conf 4 → conf 5) — three clean reviews in a row, capped with a conf 5. The while-vs-if duplicate-skip bug that lingered across the last two reviews appears resolved. Reps 3, Interval jumps to 15d (2026-07-09).
 - #102 Binary Tree Level Order Traversal — conf 2 fail → conf 4 → conf 5; the "easy to forget" worry didn't materialize. `dfs(node, level, map)` signature + LinkedHashMap pattern has consolidated over 3 reviews.
-- #191 Number of 1 Bits (conf 3 → conf 2 fail → conf 2 fail → conf 5 → conf 5) — retention test passed: second consecutive conf 5 confirms the `&`/`>>>` bit-masking actually stuck, not just a one-off. Reps 1→2, EF recovering at 1.92, next 2026-06-27.
+- #191 Number of 1 Bits (conf 3 → conf 2 fail → conf 2 fail → conf 5 → conf 5 → conf 5) — third consecutive conf 5, EF recovering 1.92→2.02. `n & 1` / `n >>>= 1` fully locked in. Interval 7→14, next 2026-07-11.
 - #35 Search Insert Position (conf 2 fail → conf 4 recovered) — Fails cleared. Binary search template clicked on retry: `mid=(l+r)/2`, eliminate half each step, `left` is the insert position when loop exits. User flagged risk of forgetting fast — watch 2026-06-19 review closely.
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
 - #98 Validate Binary Search Tree (conf 3 → conf 4 → conf 4) — recurring friction point: the Integer→Long bounds trick (avoiding Integer.MIN/MAX_VALUE overflow at extreme nodes) is recalled correctly each time but takes deliberate thought to surface — not yet automatic.
@@ -220,6 +220,9 @@
 ---
 
 ## Session Notes
+
+**2026-06-27**
+- #191 Number of 1 Bits: conf 5, Reps 2→3, EF 1.92→2.02, Interval 7→14, next 2026-07-11. Third consecutive conf 5 — bit-masking mechanics fully locked in despite the rough early history.
 
 **2026-06-26**
 - #347 Top K Frequent Elements: conf 5, Fails cleared, Reps 0→1, EF 2.14→2.24, Interval→3, next 2026-06-29. Recovered from 06-24 fail — Stream sort mechanics confirmed solid.
