@@ -76,41 +76,41 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 11 | Container With Most Water | 2026-06-06 | 3 | 2.80 | 20 | 2026-06-26 | 0 | 0 |
-| 33 | Search in Rotated Sorted Array | 2026-06-24 | 4 | 2.56 | 42 | 2026-08-05 | 0 | 0 |
-| 572 | Subtree of Another Tree | 2026-06-08 | 4 | 2.14 | 29 | 2026-07-07 | 0 | 0 |
-| 100 | Same Tree | 2026-06-07 | 4 | 2.58 | 42 | 2026-07-19 | 0 | 0 |
-| 104 | Maximum Depth of Binary Tree | 2026-06-07 | 4 | 2.42 | 37 | 2026-07-14 | 0 | 0 |
-| 226 | Invert Binary Tree | 2026-06-19 | 3 | 2.36 | 16 | 2026-07-05 | 0 | 0 |
-| 98 | Validate Binary Search Tree | 2026-06-19 | 3 | 2.36 | 17 | 2026-07-06 | 0 | 0 |
-| 102 | Binary Tree Level Order Traversal | 2026-06-19 | 3 | 2.38 | 16 | 2026-07-05 | 0 | 0 |
-| 141 | Linked List Cycle | 2026-06-18 | 3 | 2.80 | 19 | 2026-07-07 | 0 | 0 |
-| 347 | Top K Frequent Elements | 2026-06-24 | 0 | 2.14 | 1 | 2026-06-25 | 1 | 0 |
-| 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
-| 21 | Merge Two Sorted Lists | 2026-06-15 | 4 | 2.48 | 42 | 2026-07-27 | 0 | 0 |
-| 206 | Reverse Linked List | 2026-06-07 | 4 | 2.46 | 42 | 2026-07-19 | 0 | 0 |
-| 153 | Find Minimum in Rotated Sorted Array | 2026-06-06 | 4 | 2.14 | 30 | 2026-07-06 | 0 | 0 |
-| 121 | Best Time to Buy and Sell Stock | 2026-06-06 | 4 | 2.08 | 33 | 2026-07-09 | 0 | 0 |
-| 128 | Longest Consecutive Sequence | 2026-06-06 | 4 | 2.32 | 39 | 2026-07-15 | 0 | 0 |
-| 3 | Longest Substring Without Repeating Characters | 2026-06-18 | 3 | 1.92 | 13 | 2026-07-01 | 0 | 0 |
-| 242 | Valid Anagram | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
-| 125 | Valid Palindrome | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
-| 1 | Two Sum | 2026-06-04 | 4 | 2.80 | 50 | 2026-07-24 | 0 | 0 |
-| 235 | Lowest Common Ancestor of a BST | 2026-06-20 | 3 | 2.26 | 15 | 2026-07-05 | 0 | 0 |
+| 191 | Number of 1 Bits | 2026-06-20 | 2 | 1.92 | 7 | 2026-06-27 | 0 | 0 |
+| 347 | Top K Frequent Elements | 2026-06-26 | 1 | 2.24 | 3 | 2026-06-29 | 0 | 0 |
 | 5 | Longest Palindromic Substring | 2026-06-15 | 3 | 2.14 | 15 | 2026-06-30 | 0 | 0 |
-| 200 | Number of Islands | 2026-06-09 | 3 | 2.14 | 16 | 2026-06-25 | 0 | 0 |
+| 3 | Longest Substring Without Repeating Characters | 2026-06-18 | 3 | 1.92 | 13 | 2026-07-01 | 0 | 0 |
+| 338 | Counting Bits | 2026-06-24 | 2 | 2.16 | 7 | 2026-07-01 | 0 | 0 |
+| 226 | Invert Binary Tree | 2026-06-19 | 3 | 2.36 | 16 | 2026-07-05 | 0 | 0 |
+| 102 | Binary Tree Level Order Traversal | 2026-06-19 | 3 | 2.38 | 16 | 2026-07-05 | 0 | 0 |
+| 235 | Lowest Common Ancestor of a BST | 2026-06-20 | 3 | 2.26 | 15 | 2026-07-05 | 0 | 0 |
+| 98 | Validate Binary Search Tree | 2026-06-19 | 3 | 2.36 | 17 | 2026-07-06 | 0 | 0 |
+| 153 | Find Minimum in Rotated Sorted Array | 2026-06-06 | 4 | 2.14 | 30 | 2026-07-06 | 0 | 0 |
+| 141 | Linked List Cycle | 2026-06-18 | 3 | 2.80 | 19 | 2026-07-07 | 0 | 0 |
+| 572 | Subtree of Another Tree | 2026-06-08 | 4 | 2.14 | 29 | 2026-07-07 | 0 | 0 |
 | 346 | Moving Average from Data Stream | 2026-06-21 | 3 | 2.70 | 18 | 2026-07-09 | 0 | 0 |
 | 15 | 3Sum | 2026-06-24 | 3 | 2.28 | 15 | 2026-07-09 | 0 | 0 |
-| 217 | Contains Duplicate | 2026-06-21 | 3 | 2.80 | 19 | 2026-07-10 | 0 | 0 |
-| 191 | Number of 1 Bits | 2026-06-20 | 2 | 1.92 | 7 | 2026-06-27 | 0 | 0 |
-| 268 | Missing Number | 2026-06-24 | 3 | 2.80 | 19 | 2026-07-13 | 0 | 0 |
+| 121 | Best Time to Buy and Sell Stock | 2026-06-06 | 4 | 2.08 | 33 | 2026-07-09 | 0 | 0 |
 | 133 | Clone Graph | 2026-06-24 | 3 | 2.24 | 15 | 2026-07-09 | 0 | 0 |
+| 217 | Contains Duplicate | 2026-06-21 | 3 | 2.80 | 19 | 2026-07-10 | 0 | 0 |
+| 155 | Min Stack | 2026-06-26 | 3 | 2.32 | 16 | 2026-07-12 | 0 | 0 |
+| 35 | Search Insert Position | 2026-06-26 | 3 | 2.38 | 17 | 2026-07-13 | 0 | 0 |
+| 268 | Missing Number | 2026-06-24 | 3 | 2.80 | 19 | 2026-07-13 | 0 | 0 |
+| 104 | Maximum Depth of Binary Tree | 2026-06-07 | 4 | 2.42 | 37 | 2026-07-14 | 0 | 0 |
+| 704 | Binary Search | 2026-06-26 | 3 | 2.70 | 19 | 2026-07-15 | 0 | 0 |
+| 128 | Longest Consecutive Sequence | 2026-06-06 | 4 | 2.32 | 39 | 2026-07-15 | 0 | 0 |
+| 876 | Middle of Linked List | 2026-06-26 | 3 | 2.80 | 20 | 2026-07-16 | 0 | 0 |
+| 100 | Same Tree | 2026-06-07 | 4 | 2.58 | 42 | 2026-07-19 | 0 | 0 |
+| 206 | Reverse Linked List | 2026-06-07 | 4 | 2.46 | 42 | 2026-07-19 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
-| 155 | Min Stack | 2026-06-18 | 2 | 2.46 | 7 | 2026-06-25 | 0 | 0 |
-| 35 | Search Insert Position | 2026-06-19 | 2 | 2.28 | 7 | 2026-06-26 | 0 | 0 |
-| 876 | Middle of Linked List | 2026-06-19 | 2 | 2.70 | 7 | 2026-06-26 | 0 | 0 |
-| 704 | Binary Search | 2026-06-19 | 2 | 2.60 | 7 | 2026-06-26 | 0 | 0 |
-| 338 | Counting Bits | 2026-06-24 | 2 | 2.16 | 7 | 2026-07-01 | 0 | 0 |
+| 1 | Two Sum | 2026-06-04 | 4 | 2.80 | 50 | 2026-07-24 | 0 | 0 |
+| 242 | Valid Anagram | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
+| 125 | Valid Palindrome | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
+| 21 | Merge Two Sorted Lists | 2026-06-15 | 4 | 2.48 | 42 | 2026-07-27 | 0 | 0 |
+| 200 | Number of Islands | 2026-06-26 | 4 | 2.14 | 34 | 2026-07-30 | 0 | 0 |
+| 33 | Search in Rotated Sorted Array | 2026-06-24 | 4 | 2.56 | 42 | 2026-08-05 | 0 | 0 |
+| 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
+| 11 | Container With Most Water | 2026-06-26 | 4 | 2.90 | 58 | 2026-08-23 | 0 | 0 |
 
 ---
 
@@ -184,16 +184,17 @@
 *(use this to prioritize new problems — fills in as you go)*
 
 - #133 Clone Graph (conf 2 fail → conf 5 → conf 3 → conf 5) — recovered well from the 06-16 fragile conf 3. One clean conf 5 isn't quite enough to call this fully stable after a dip, but it's a good sign. Reps 3, Interval jumps to 15d (2026-07-09) — worth a sanity check at that review given the up-and-down history.
-- #347 Top K Frequent Elements (conf 2 fail after 3 stable reps) — tripped up on Java Stream API mechanics for sorting map entries by frequency, not the core concept (freq map + sort by value desc). Reps reset 3→0, Fails→1, tight retry tomorrow 2026-06-25.
-- #200 Number of Islands — aha (fresh sinks, '1'→'0' mutation, OOB guard) arrives quickly but impl bugs persist: `int` vs `char` in the cell check, `grid.length` vs `grid.length-1` in bounds, `i++` mutation inside the call vs passing `i+1`. Three consecutive reviews still conf ≤ 3 on impl. Focus next rep on writing the recursive call signature cleanly before filling in the body.
+- #347 Top K Frequent Elements (conf 2 fail → conf 5 recovered) — failed 06-24 on Stream sort mechanics; retried 06-26 conf 5, Fails cleared. Reps 0→1, EF 2.14→2.24, Interval 3, next 2026-06-29. Stream syntax for sorting map entries by value now confirmed solid.
+- #200 Number of Islands — conf 4 pass on 06-26 (Reps 3→4, Interval 16→34, next 2026-07-30). Bounds bug persisting: forgot `grid.length-1` again in the OOB guard — same family as prior reviews. Aha arrives fast; off-by-one in bounds is the recurring impl trap. Write the guard line first before filling in the recursive body.
 - #5 Longest Palindromic Substring (conf 3 → conf 2 fail → conf 4 → conf 4) — third review still conf 4, same friction family: deriving the startPoint formula from (i, len) takes too long, and an `l > 0` vs `l >= 0` off-by-one crept into the expand-around-center loop bound. Reps now 3, Interval jumps to 15d (2026-06-30) — long gap is a real retention risk for this one.
 - #235 Lowest Common Ancestor of BST (conf 2 fail → conf 5 next day) — started with generic recursion on first review, had to look at solution; came back next day conf 5 clean. BST split-point insight: don't recurse generically — compare both p.val and q.val to node.val, walk toward the side where they agree, stop when they straddle. Pattern lodged after one honest fail.
 - #100 Same Tree — clicked on retry (conf 5); null checks first, then val, then recurse
 - #49 Group Anagrams — clicked on retry (conf 5); sorted char key + computeIfAbsent pattern locked in
 - #21 Merge Two Sorted Lists — clicked on retry (conf 5); dummy node pattern locked in
 - #572 Subtree of Another Tree (conf 4) — recurring trap: returned isSameTree instead of isSubtree in recursive call; had to check past submission
-- #155 Min Stack (conf 3, needed AI help → conf 5) — clicked on first review; auxiliary min-stack pattern (push `Math.min(val, minStack.peek())`) locked in after one rep
+- #155 Min Stack (conf 3 → conf 5 → conf 3 borderline) — second review 06-26 slipped back to conf 3; forgot a condition (pattern not yet automatic despite clicking on first review). Reps 2→3, EF 2.46→2.32, Interval→16, next 2026-07-12. Watch whether this stabilizes or keeps sliding.
 - #141 Linked List Cycle (conf 5 ×3) — three clean reviews, but all three used Set-based detection (recursion+set this time, iterative+set before that), never the canonical fast/slow two-pointer (Floyd's). Same gap as #876 Middle of Linked List — comfortable with the O(n)-space workaround, hasn't drilled the O(1) two-pointer technique on either problem yet.
+- #876 Middle of Linked List — three reviews, three O(n)-space approaches: HashSet (solve), unknown (2nd review), ArrayList (3rd review 06-26). Never used fast/slow pointer despite the standing flag. **Next review (2026-07-16) must use fast/slow — constraint: slow moves 1 step, fast moves 2; when fast reaches null, slow is at middle. O(1) space only.**
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
 - #15 3Sum (conf 2 fail → conf 4 → conf 4 → conf 5) — three clean reviews in a row, capped with a conf 5. The while-vs-if duplicate-skip bug that lingered across the last two reviews appears resolved. Reps 3, Interval jumps to 15d (2026-07-09).
 - #102 Binary Tree Level Order Traversal — conf 2 fail → conf 4 → conf 5; the "easy to forget" worry didn't materialize. `dfs(node, level, map)` signature + LinkedHashMap pattern has consolidated over 3 reviews.
@@ -219,6 +220,15 @@
 ---
 
 ## Session Notes
+
+**2026-06-26**
+- #347 Top K Frequent Elements: conf 5, Fails cleared, Reps 0→1, EF 2.14→2.24, Interval→3, next 2026-06-29. Recovered from 06-24 fail — Stream sort mechanics confirmed solid.
+- #200 Number of Islands: conf 4 pass, Reps 3→4, EF flat 2.14, Interval 16→34, next 2026-07-30. Forgot `grid.length-1` in bounds guard — same impl-bug family recurring. Aha arrives fast; bounds arithmetic is the persistent weak point.
+- #155 Min Stack: conf 3 borderline pass, Reps 2→3, EF 2.46→2.32, Interval 7→16, next 2026-07-12. Forgot a condition — pattern not yet fully automatic despite clicking on prior review.
+- #35 Search Insert Position: conf 5, Reps 2→3, EF 2.28→2.38, Interval 7→17, next 2026-07-13. Binary search template solidifying.
+- #876 Middle of Linked List: conf 5, Reps 2→3, EF 2.70→2.80, Interval 7→20, next 2026-07-16. Used ArrayList (O(n) space) — third review, third O(n)-space variant, still hasn't used fast/slow pointer. **Hard constraint for 2026-07-16: O(1) fast/slow pointer only.**
+- #704 Binary Search: conf 5, Reps 2→3, EF 2.60→2.70, Interval 7→19, next 2026-07-15.
+- #11 Container With Most Water: conf 5, Reps 3→4, EF 2.80→2.90, Interval 20→58, next 2026-08-23. Two-pointer fully locked in.
 
 **2026-06-24**
 - #15 3Sum: conf 5, Reps 2→3, EF 2.18→2.28, Interval 7→15, next 2026-07-09. Third clean review in a row — the while-vs-if duplicate-skip bug appears resolved.
