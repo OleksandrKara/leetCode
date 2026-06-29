@@ -76,7 +76,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 347 | Top K Frequent Elements | 2026-06-26 | 1 | 2.24 | 3 | 2026-06-29 | 0 | 0 |
 | 5 | Longest Palindromic Substring | 2026-06-15 | 3 | 2.14 | 15 | 2026-06-30 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-06-18 | 3 | 1.92 | 13 | 2026-07-01 | 0 | 0 |
 | 338 | Counting Bits | 2026-06-24 | 2 | 2.16 | 7 | 2026-07-01 | 0 | 0 |
@@ -84,6 +83,7 @@
 | 102 | Binary Tree Level Order Traversal | 2026-06-19 | 3 | 2.38 | 16 | 2026-07-05 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-06-20 | 3 | 2.26 | 15 | 2026-07-05 | 0 | 0 |
 | 98 | Validate Binary Search Tree | 2026-06-19 | 3 | 2.36 | 17 | 2026-07-06 | 0 | 0 |
+| 347 | Top K Frequent Elements | 2026-06-29 | 2 | 2.34 | 7 | 2026-07-06 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-06-06 | 4 | 2.14 | 30 | 2026-07-06 | 0 | 0 |
 | 141 | Linked List Cycle | 2026-06-18 | 3 | 2.80 | 19 | 2026-07-07 | 0 | 0 |
 | 572 | Subtree of Another Tree | 2026-06-08 | 4 | 2.14 | 29 | 2026-07-07 | 0 | 0 |
@@ -184,7 +184,7 @@
 *(use this to prioritize new problems — fills in as you go)*
 
 - #133 Clone Graph (conf 2 fail → conf 5 → conf 3 → conf 5) — recovered well from the 06-16 fragile conf 3. One clean conf 5 isn't quite enough to call this fully stable after a dip, but it's a good sign. Reps 3, Interval jumps to 15d (2026-07-09) — worth a sanity check at that review given the up-and-down history.
-- #347 Top K Frequent Elements (conf 2 fail → conf 5 recovered) — failed 06-24 on Stream sort mechanics; retried 06-26 conf 5, Fails cleared. Reps 0→1, EF 2.14→2.24, Interval 3, next 2026-06-29. Stream syntax for sorting map entries by value now confirmed solid.
+- #347 Top K Frequent Elements (conf 2 fail → conf 5 → conf 5) — two clean passes post-fail; Stream sort mechanics confirmed solid. Reps 2, EF 2.34, next 2026-07-06.
 - #200 Number of Islands — conf 4 pass on 06-26 (Reps 3→4, Interval 16→34, next 2026-07-30). Bounds bug persisting: forgot `grid.length-1` again in the OOB guard — same family as prior reviews. Aha arrives fast; off-by-one in bounds is the recurring impl trap. Write the guard line first before filling in the recursive body.
 - #5 Longest Palindromic Substring (conf 3 → conf 2 fail → conf 4 → conf 4) — third review still conf 4, same friction family: deriving the startPoint formula from (i, len) takes too long, and an `l > 0` vs `l >= 0` off-by-one crept into the expand-around-center loop bound. Reps now 3, Interval jumps to 15d (2026-06-30) — long gap is a real retention risk for this one.
 - #235 Lowest Common Ancestor of BST (conf 2 fail → conf 5 next day) — started with generic recursion on first review, had to look at solution; came back next day conf 5 clean. BST split-point insight: don't recurse generically — compare both p.val and q.val to node.val, walk toward the side where they agree, stop when they straddle. Pattern lodged after one honest fail.
@@ -220,6 +220,9 @@
 ---
 
 ## Session Notes
+
+**2026-06-29**
+- #347 Top K Frequent Elements: conf 5, Reps 1→2, EF 2.24→2.34, Interval 3→7, next 2026-07-06. Second clean pass post-fail — Stream sort mechanics confirmed solid.
 
 **2026-06-27**
 - #191 Number of 1 Bits: conf 5, Reps 2→3, EF 1.92→2.02, Interval 7→14, next 2026-07-11. Third consecutive conf 5 — bit-masking mechanics fully locked in despite the rough early history.
