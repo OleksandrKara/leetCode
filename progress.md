@@ -10,6 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
+| 2026-06-29 – 2026-07-05 | 1 | 3 | ⏳ in progress |
 | 2026-06-16 – 2026-06-22 | 3 | 3 | ✅ done |
 | 2026-06-09 – 2026-06-15 | 9 | 3 | ✅ done |
 | 2026-06-02 – 2026-06-08 | 2 | 3 | ❌ missed |
@@ -22,8 +23,8 @@
 ---
 
 ## Stats
-- Total solved: 35
-- Easy: 22 | Medium: 12 | Hard: 1
+- Total solved: 36
+- Easy: 23 | Medium: 12 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -33,6 +34,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-07-02 | 703 | Kth Largest Element in a Stream | Easy | Heap / Priority Queue | many | Conf 2 fail; first exposure to `PriorityQueue`. Mixed up `poll()`/`peek()`/`offer()` (Queue API) with `pop()`/`push()` (Deque API) — PriorityQueue only has the former. Core heap-size-k logic not yet confirmed solid. |
 | 2026-06-20 | 338 | Counting Bits | Easy | Bit Manipulation | many | Conf 1 fail; spent several hours to understand. Canonical relation: `dp[i] = dp[i >> 1] + (i & 1)` — popcount(i) builds on popcount(i>>1) plus whether the lowest bit is set. |
 | 2026-06-16 | 704 | Binary Search | Easy | Binary Search | 2 | Conf 4; minor bugs self-fixed. Base template: `while(l<=r)`, `mid=(l+r)/2`, move `l=mid+1` or `r=mid-1`, return mid if found / -1 if not. |
 | 2026-06-16 | 876 | Middle of Linked List | Easy | Linked List | 1 | Conf 5, solved with HashSet (O(n) space). Note: fast/slow pointer (O(1) space) is the canonical approach — slow moves 1 step, fast moves 2; when fast hits end, slow is at middle. |
@@ -76,6 +78,7 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
+| 703 | Kth Largest Element in a Stream | 2026-07-02 | 0 | 2.18 | 1 | 2026-07-03 | 1 | 0 |
 | 226 | Invert Binary Tree | 2026-06-19 | 3 | 2.36 | 16 | 2026-07-05 | 0 | 0 |
 | 102 | Binary Tree Level Order Traversal | 2026-06-19 | 3 | 2.38 | 16 | 2026-07-05 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-06-20 | 3 | 2.26 | 15 | 2026-07-05 | 0 | 0 |
@@ -146,7 +149,7 @@
 | Linked List | 10 | 4 | **6** | 2026-06-16 | 0 | 🔥 urgent |
 | Trees | 12 | 7 | **5** | 2026-06-09 | 0 | 🔥 urgent |
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
-| Heap / Priority Queue | 7 | 0 | **7** | never | — | 🔥 urgent |
+| Heap / Priority Queue | 7 | 1 | **6** | 2026-07-02 | 0 | 🔥 urgent |
 | Backtracking | 8 | 0 | **8** | never | — | 🔥 urgent |
 | Graphs | 10 | 2 | **8** | 2026-06-12 | 0 | 🔥 urgent |
 | Dynamic Programming | 12 | 1 | **11** | 2026-05-27 | 0 | ⬇️ low (deprioritized) |
@@ -169,7 +172,7 @@
 | Linked List | 4 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓, Middle of Linked List ✓ |
 | Trees | 7 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓, Validate Binary Search Tree ✓ |
 | Tries | 0 | Not started |
-| Heap / Priority Queue | 0 | Not started |
+| Heap / Priority Queue | 1 | Kth Largest Element in a Stream ✓ (first heap problem, PriorityQueue Queue-vs-Deque API confusion) |
 | Backtracking | 0 | Not started |
 | Graphs | 2 | Number of Islands ✓ (flood-fill DFS), Clone Graph ✓ |
 | Dynamic Programming | 1 | Longest Palindromic Substring ✓ (expand-around-center) |
@@ -183,6 +186,7 @@
 ## Weak Spots Summary
 *(use this to prioritize new problems — fills in as you go)*
 
+- #703 Kth Largest Element in a Stream (conf 2 fail) — first Heap/Priority Queue problem. Not a heap-logic gap: tripped on Java API surface, confusing `PriorityQueue`'s `poll()`/`peek()`/`offer()` (Queue interface) with `pop()`/`push()` (Deque-only, stack-style). Core cap-at-k-then-peek logic not yet independently confirmed — watch the 2026-07-03 retry for that.
 - #133 Clone Graph (conf 2 fail → conf 5 → conf 3 → conf 5) — recovered well from the 06-16 fragile conf 3. One clean conf 5 isn't quite enough to call this fully stable after a dip, but it's a good sign. Reps 3, Interval jumps to 15d (2026-07-09) — worth a sanity check at that review given the up-and-down history.
 - #347 Top K Frequent Elements (conf 2 fail → conf 5 → conf 5) — two clean passes post-fail; Stream sort mechanics confirmed solid. Reps 2, EF 2.34, next 2026-07-06.
 - #200 Number of Islands — conf 4 pass on 06-26 (Reps 3→4, Interval 16→34, next 2026-07-30). Bounds bug persisting: forgot `grid.length-1` again in the OOB guard — same family as prior reviews. Aha arrives fast; off-by-one in bounds is the recurring impl trap. Write the guard line first before filling in the recursive body.
@@ -220,6 +224,9 @@
 ---
 
 ## Session Notes
+
+**2026-07-02**
+- #703 Kth Largest Element in a Stream: **new problem** (Heap/Priority Queue 0→1, Gap 7→6). Conf 2 fail, first exposure to `PriorityQueue`. Mixed up `poll()`/`peek()`/`offer()` with `pop()`/`push()` (the latter pair is Deque-only). New SR entry: Reps 0, EF 2.18, Fails 1, tight retry 2026-07-03.
 
 **2026-07-01**
 - #3 Longest Substring Without Repeating Characters: conf 5, Reps 3→4, EF 1.92→2.02, Interval 13→25, next 2026-07-26. Fourth consecutive pass, third straight conf 5 — pattern fully consolidated.
