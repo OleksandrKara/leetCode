@@ -76,8 +76,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 3 | Longest Substring Without Repeating Characters | 2026-06-18 | 3 | 1.92 | 13 | 2026-07-01 | 0 | 0 |
-| 338 | Counting Bits | 2026-06-24 | 2 | 2.16 | 7 | 2026-07-01 | 0 | 0 |
 | 226 | Invert Binary Tree | 2026-06-19 | 3 | 2.36 | 16 | 2026-07-05 | 0 | 0 |
 | 102 | Binary Tree Level Order Traversal | 2026-06-19 | 3 | 2.38 | 16 | 2026-07-05 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-06-20 | 3 | 2.26 | 15 | 2026-07-05 | 0 | 0 |
@@ -98,11 +96,13 @@
 | 104 | Maximum Depth of Binary Tree | 2026-06-07 | 4 | 2.42 | 37 | 2026-07-14 | 0 | 0 |
 | 704 | Binary Search | 2026-06-26 | 3 | 2.70 | 19 | 2026-07-15 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-06-06 | 4 | 2.32 | 39 | 2026-07-15 | 0 | 0 |
+| 338 | Counting Bits | 2026-07-01 | 3 | 2.26 | 15 | 2026-07-16 | 0 | 0 |
 | 876 | Middle of Linked List | 2026-06-26 | 3 | 2.80 | 20 | 2026-07-16 | 0 | 0 |
 | 100 | Same Tree | 2026-06-07 | 4 | 2.58 | 42 | 2026-07-19 | 0 | 0 |
 | 206 | Reverse Linked List | 2026-06-07 | 4 | 2.46 | 42 | 2026-07-19 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
 | 1 | Two Sum | 2026-06-04 | 4 | 2.80 | 50 | 2026-07-24 | 0 | 0 |
+| 3 | Longest Substring Without Repeating Characters | 2026-07-01 | 4 | 2.02 | 25 | 2026-07-26 | 0 | 0 |
 | 242 | Valid Anagram | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-06-15 | 4 | 2.48 | 42 | 2026-07-27 | 0 | 0 |
@@ -202,12 +202,12 @@
 - #35 Search Insert Position (conf 2 fail → conf 4 recovered) — Fails cleared. Binary search template clicked on retry: `mid=(l+r)/2`, eliminate half each step, `left` is the insert position when loop exits. User flagged risk of forgetting fast — watch 2026-06-19 review closely.
 - #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
 - #98 Validate Binary Search Tree (conf 3 → conf 4 → conf 4) — recurring friction point: the Integer→Long bounds trick (avoiding Integer.MIN/MAX_VALUE overflow at extreme nodes) is recalled correctly each time but takes deliberate thought to surface — not yet automatic.
-- #338 Counting Bits (conf 1 fail → conf 5 → conf 5) — retention test passed. Second conf 5 in a row confirms `dp[i] = dp[i>>1] + (i&1)` genuinely stuck, not just same-week recall. Reps 2, Interval→7, next 2026-07-01.
+- #338 Counting Bits (conf 1 fail → conf 5 → conf 5 → conf 5) — third conf 5 in a row. `dp[i] = dp[i>>1] + (i&1)` fully consolidated despite the rough conf-1 start. Reps 3, EF 2.26, Interval jumps to 15d, next 2026-07-16.
 - #33 Search in Rotated Sorted Array (conf 3 → conf 4) — aha immediate: find sorted half first. Two traps: use `l < r` not `l != r`; use `l = mid + 1` not `l = mid` (infinite loop otherwise). HashSet workaround for -1 case is unnecessary — just `return -1` after the while loop exits.
 - #153 Find Minimum in Rotated Sorted Array (conf 4 stable) — recurring trap: `mid = left + (right - left) / 2` not `mid = left` — the latter causes infinite loop when left and right are adjacent. while(left < right) termination is solid now.
 - #128 Longest Consecutive Sequence — two traps: iterate mySet not nums (duplicates → O(n²)), guard checks start not end of sequence
 - #121 Best Time to Buy and Sell Stock (conf 3×2 → conf 4) — two-loop solution derived independently; needed hint to recall one-pass optimization. Trap: `r++` must be outside the if/else, not inside one branch. One-pass aha: if prices[r] < prices[l], found cheaper buy → move l; else compute profit. r always advances.
-- #3 Longest Substring Without Repeating Characters (conf 2 fail → conf 4 → conf 5 → conf 5) — three consecutive passes, two clean conf 5s in a row. Sliding window + hashmap bookkeeping no longer fragile — pattern has consolidated. Reps now 3, Interval jumps to 13d (2026-07-01), EF recovering at 1.92.
+- #3 Longest Substring Without Repeating Characters (conf 2 fail → conf 4 → conf 5 → conf 5 → conf 5) — four consecutive passes, three clean conf 5s in a row. Sliding window + hashmap bookkeeping fully consolidated. Reps now 4, Interval jumps to 25d (2026-07-26), EF recovering at 2.02.
 
 ---
 
@@ -220,6 +220,10 @@
 ---
 
 ## Session Notes
+
+**2026-07-01**
+- #3 Longest Substring Without Repeating Characters: conf 5, Reps 3→4, EF 1.92→2.02, Interval 13→25, next 2026-07-26. Fourth consecutive pass, third straight conf 5 — pattern fully consolidated.
+- #338 Counting Bits: conf 5, Reps 2→3, EF 2.16→2.26, Interval 7→15, next 2026-07-16. Third conf 5 in a row — retention fully confirmed.
 
 **2026-06-30**
 - #5 Longest Palindromic Substring: conf 4, Reps 3→4, EF flat 2.14, Interval 15→32, next 2026-08-01. Same friction as prior reviews: `startIndex = i - len/2` written first, needed nudge to see even-length off-by-one and correct to `i - (len-1)/2`. Implementation otherwise solid.
