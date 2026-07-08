@@ -78,10 +78,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 703 | Kth Largest Element in a Stream | 2026-07-02 | 0 | 2.18 | 1 | 2026-07-03 | 1 | 0 |
-| 226 | Invert Binary Tree | 2026-06-19 | 3 | 2.36 | 16 | 2026-07-05 | 0 | 0 |
-| 102 | Binary Tree Level Order Traversal | 2026-06-19 | 3 | 2.38 | 16 | 2026-07-05 | 0 | 0 |
-| 235 | Lowest Common Ancestor of a BST | 2026-06-20 | 3 | 2.26 | 15 | 2026-07-05 | 0 | 0 |
 | 98 | Validate Binary Search Tree | 2026-06-19 | 3 | 2.36 | 17 | 2026-07-06 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-06-29 | 2 | 2.34 | 7 | 2026-07-06 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-06-06 | 4 | 2.14 | 30 | 2026-07-06 | 0 | 0 |
@@ -92,6 +88,7 @@
 | 121 | Best Time to Buy and Sell Stock | 2026-06-06 | 4 | 2.08 | 33 | 2026-07-09 | 0 | 0 |
 | 133 | Clone Graph | 2026-06-24 | 3 | 2.24 | 15 | 2026-07-09 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-06-21 | 3 | 2.80 | 19 | 2026-07-10 | 0 | 0 |
+| 703 | Kth Largest Element in a Stream | 2026-07-08 | 1 | 1.86 | 3 | 2026-07-11 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-06-27 | 3 | 2.02 | 14 | 2026-07-11 | 0 | 0 |
 | 155 | Min Stack | 2026-06-26 | 3 | 2.32 | 16 | 2026-07-12 | 0 | 0 |
 | 35 | Search Insert Position | 2026-06-26 | 3 | 2.38 | 17 | 2026-07-13 | 0 | 0 |
@@ -113,6 +110,9 @@
 | 5 | Longest Palindromic Substring | 2026-06-30 | 4 | 2.14 | 32 | 2026-08-01 | 0 | 0 |
 | 33 | Search in Rotated Sorted Array | 2026-06-24 | 4 | 2.56 | 42 | 2026-08-05 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
+| 235 | Lowest Common Ancestor of a BST | 2026-07-07 | 4 | 2.36 | 34 | 2026-08-10 | 0 | 0 |
+| 226 | Invert Binary Tree | 2026-07-07 | 4 | 2.46 | 38 | 2026-08-14 | 0 | 0 |
+| 102 | Binary Tree Level Order Traversal | 2026-07-07 | 4 | 2.48 | 38 | 2026-08-14 | 0 | 0 |
 | 11 | Container With Most Water | 2026-06-26 | 4 | 2.90 | 58 | 2026-08-23 | 0 | 0 |
 
 ---
@@ -186,12 +186,12 @@
 ## Weak Spots Summary
 *(use this to prioritize new problems — fills in as you go)*
 
-- #703 Kth Largest Element in a Stream (conf 2 fail) — first Heap/Priority Queue problem. Not a heap-logic gap: tripped on Java API surface, confusing `PriorityQueue`'s `poll()`/`peek()`/`offer()` (Queue interface) with `pop()`/`push()` (Deque-only, stack-style). Core cap-at-k-then-peek logic not yet independently confirmed — watch the 2026-07-03 retry for that.
+- #703 Kth Largest Element in a Stream (conf 2 fail → conf 2 fail → conf 4) — recovered right before the park threshold (Fails cleared 2→0). Friction narrowed each round: first fail was full PriorityQueue API confusion, second was just the `add()` return value, third (conf 4) was `pop()` vs `poll()` — reached for `pop()` (Deque-only) out of habit. Reps 0→1, Interval→3, next 2026-07-11 — real test of whether the API is sticking.
 - #133 Clone Graph (conf 2 fail → conf 5 → conf 3 → conf 5) — recovered well from the 06-16 fragile conf 3. One clean conf 5 isn't quite enough to call this fully stable after a dip, but it's a good sign. Reps 3, Interval jumps to 15d (2026-07-09) — worth a sanity check at that review given the up-and-down history.
 - #347 Top K Frequent Elements (conf 2 fail → conf 5 → conf 5) — two clean passes post-fail; Stream sort mechanics confirmed solid. Reps 2, EF 2.34, next 2026-07-06.
 - #200 Number of Islands — conf 4 pass on 06-26 (Reps 3→4, Interval 16→34, next 2026-07-30). Bounds bug persisting: forgot `grid.length-1` again in the OOB guard — same family as prior reviews. Aha arrives fast; off-by-one in bounds is the recurring impl trap. Write the guard line first before filling in the recursive body.
 - #5 Longest Palindromic Substring (conf 3 → conf 2 fail → conf 4 → conf 4 → conf 4) — fourth review, still conf 4, same friction: `startIndex = i - (len-1)/2` needed a nudge to derive. The `len/2` vs `(len-1)/2` distinction (even-length off-by-one) is the one thing that doesn't auto-surface. Reps 3→4, EF flat 2.14, Interval→32, next 2026-08-01. Bank the formula: even-length center falls between indices, so `(len-1)/2` corrects the undershoot.
-- #235 Lowest Common Ancestor of BST (conf 2 fail → conf 5 next day) — started with generic recursion on first review, had to look at solution; came back next day conf 5 clean. BST split-point insight: don't recurse generically — compare both p.val and q.val to node.val, walk toward the side where they agree, stop when they straddle. Pattern lodged after one honest fail.
+- #235 Lowest Common Ancestor of BST (conf 2 fail → conf 5 → conf 5 → conf 5 → conf 5) — fourth consecutive conf 5. BST split-point insight (compare both p.val/q.val to node.val, walk toward the side where they agree) fully consolidated. Reps 4, Interval jumps to 34d, next 2026-08-10.
 - #100 Same Tree — clicked on retry (conf 5); null checks first, then val, then recurse
 - #49 Group Anagrams — clicked on retry (conf 5); sorted char key + computeIfAbsent pattern locked in
 - #21 Merge Two Sorted Lists — clicked on retry (conf 5); dummy node pattern locked in
@@ -201,10 +201,10 @@
 - #876 Middle of Linked List — three reviews, three O(n)-space approaches: HashSet (solve), unknown (2nd review), ArrayList (3rd review 06-26). Never used fast/slow pointer despite the standing flag. **Next review (2026-07-16) must use fast/slow — constraint: slow moves 1 step, fast moves 2; when fast reaches null, slow is at middle. O(1) space only.**
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
 - #15 3Sum (conf 2 fail → conf 4 → conf 4 → conf 5) — three clean reviews in a row, capped with a conf 5. The while-vs-if duplicate-skip bug that lingered across the last two reviews appears resolved. Reps 3, Interval jumps to 15d (2026-07-09).
-- #102 Binary Tree Level Order Traversal — conf 2 fail → conf 4 → conf 5; the "easy to forget" worry didn't materialize. `dfs(node, level, map)` signature + LinkedHashMap pattern has consolidated over 3 reviews.
+- #102 Binary Tree Level Order Traversal (conf 2 fail → conf 4 → conf 5 → conf 5) — third conf 5 in a row. `dfs(node, level, map)` signature + LinkedHashMap pattern fully consolidated. Reps 4, Interval jumps to 38d, next 2026-08-14.
 - #191 Number of 1 Bits (conf 3 → conf 2 fail → conf 2 fail → conf 5 → conf 5 → conf 5) — third consecutive conf 5, EF recovering 1.92→2.02. `n & 1` / `n >>>= 1` fully locked in. Interval 7→14, next 2026-07-11.
 - #35 Search Insert Position (conf 2 fail → conf 4 recovered) — Fails cleared. Binary search template clicked on retry: `mid=(l+r)/2`, eliminate half each step, `left` is the insert position when loop exits. User flagged risk of forgetting fast — watch 2026-06-19 review closely.
-- #226 Invert Binary Tree — recursion clicked on retry; watch for typos in recursive calls
+- #226 Invert Binary Tree (conf 5 ×4 straight) — recursion fully locked in, no typos this round either. Reps 4, Interval jumps to 38d, next 2026-08-14.
 - #98 Validate Binary Search Tree (conf 3 → conf 4 → conf 4) — recurring friction point: the Integer→Long bounds trick (avoiding Integer.MIN/MAX_VALUE overflow at extreme nodes) is recalled correctly each time but takes deliberate thought to surface — not yet automatic.
 - #338 Counting Bits (conf 1 fail → conf 5 → conf 5 → conf 5) — third conf 5 in a row. `dp[i] = dp[i>>1] + (i&1)` fully consolidated despite the rough conf-1 start. Reps 3, EF 2.26, Interval jumps to 15d, next 2026-07-16.
 - #33 Search in Rotated Sorted Array (conf 3 → conf 4) — aha immediate: find sorted half first. Two traps: use `l < r` not `l != r`; use `l = mid + 1` not `l = mid` (infinite loop otherwise). HashSet workaround for -1 case is unnecessary — just `return -1` after the while loop exits.
@@ -224,6 +224,15 @@
 ---
 
 ## Session Notes
+
+**2026-07-08**
+- #703 Kth Largest Element in a Stream: conf 4, Fails cleared (2→0), Reps 0→1, EF flat 1.86, Interval 1→3, next 2026-07-11. Recovered right before park threshold — friction now isolated to `pop()`/`poll()` confusion, not heap logic.
+
+**2026-07-07**
+- #235 Lowest Common Ancestor of a BST: conf 5, Reps 3→4, EF 2.26→2.36, Interval 15→34, next 2026-08-10. Fourth consecutive conf 5 — fully consolidated.
+- #102 Binary Tree Level Order Traversal: conf 5, Reps 3→4, EF 2.38→2.48, Interval 16→38, next 2026-08-14. Third consecutive conf 5 — fully consolidated.
+- #226 Invert Binary Tree: conf 5, Reps 3→4, EF 2.36→2.46, Interval 16→38, next 2026-08-14. Fourth consecutive conf 5 — recursion fully consolidated.
+- #703 Kth Largest Element in a Stream: conf 2, **fail** (Fails 1→2, Reps stays 0, EF 2.18→1.86, Interval stays 1, next 2026-07-08). Heap cap/insert/evict logic held up independently this time; had to check past submission specifically for `add()`'s return value. Fails now 2/3 — next fail auto-parks.
 
 **2026-07-02**
 - #703 Kth Largest Element in a Stream: **new problem** (Heap/Priority Queue 0→1, Gap 7→6). Conf 2 fail, first exposure to `PriorityQueue`. Mixed up `poll()`/`peek()`/`offer()` with `pop()`/`push()` (the latter pair is Deque-only). New SR entry: Reps 0, EF 2.18, Fails 1, tight retry 2026-07-03.
