@@ -79,7 +79,6 @@
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
 | 346 | Moving Average from Data Stream | 2026-06-21 | 3 | 2.70 | 18 | 2026-07-09 | 0 | 0 |
-| 15 | 3Sum | 2026-06-24 | 3 | 2.28 | 15 | 2026-07-09 | 0 | 0 |
 | 133 | Clone Graph | 2026-06-24 | 3 | 2.24 | 15 | 2026-07-09 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-06-21 | 3 | 2.80 | 19 | 2026-07-10 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-07-08 | 1 | 1.86 | 3 | 2026-07-11 | 0 | 0 |
@@ -107,6 +106,7 @@
 | 33 | Search in Rotated Sorted Array | 2026-06-24 | 4 | 2.56 | 42 | 2026-08-05 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-07-07 | 4 | 2.36 | 34 | 2026-08-10 | 0 | 0 |
+| 15 | 3Sum | 2026-07-10 | 4 | 2.38 | 34 | 2026-08-13 | 0 | 0 |
 | 226 | Invert Binary Tree | 2026-07-07 | 4 | 2.46 | 38 | 2026-08-14 | 0 | 0 |
 | 102 | Binary Tree Level Order Traversal | 2026-07-07 | 4 | 2.48 | 38 | 2026-08-14 | 0 | 0 |
 | 11 | Container With Most Water | 2026-06-26 | 4 | 2.90 | 58 | 2026-08-23 | 0 | 0 |
@@ -200,7 +200,7 @@
 - #141 Linked List Cycle (conf 5 ×3) — three clean reviews, but all three used Set-based detection (recursion+set this time, iterative+set before that), never the canonical fast/slow two-pointer (Floyd's). Same gap as #876 Middle of Linked List — comfortable with the O(n)-space workaround, hasn't drilled the O(1) two-pointer technique on either problem yet.
 - #876 Middle of Linked List — three reviews, three O(n)-space approaches: HashSet (solve), unknown (2nd review), ArrayList (3rd review 06-26). Never used fast/slow pointer despite the standing flag. **Next review (2026-07-16) must use fast/slow — constraint: slow moves 1 step, fast moves 2; when fast reaches null, slow is at middle. O(1) space only.**
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
-- #15 3Sum (conf 2 fail → conf 4 → conf 4 → conf 5) — three clean reviews in a row, capped with a conf 5. The while-vs-if duplicate-skip bug that lingered across the last two reviews appears resolved. Reps 3, Interval jumps to 15d (2026-07-09).
+- #15 3Sum (conf 2 fail → conf 4 → conf 4 → conf 5 → conf 5) — four clean reviews in a row, two straight conf 5s. The while-vs-if duplicate-skip bug appears fully resolved. Reps 4, Interval jumps to 34d, next 2026-08-13.
 - #102 Binary Tree Level Order Traversal (conf 2 fail → conf 4 → conf 5 → conf 5) — third conf 5 in a row. `dfs(node, level, map)` signature + LinkedHashMap pattern fully consolidated. Reps 4, Interval jumps to 38d, next 2026-08-14.
 - #191 Number of 1 Bits (conf 3 → conf 2 fail → conf 2 fail → conf 5 → conf 5 → conf 5) — third consecutive conf 5, EF recovering 1.92→2.02. `n & 1` / `n >>>= 1` fully locked in. Interval 7→14, next 2026-07-11.
 - #35 Search Insert Position (conf 2 fail → conf 4 recovered) — Fails cleared. Binary search template clicked on retry: `mid=(l+r)/2`, eliminate half each step, `left` is the insert position when loop exits. User flagged risk of forgetting fast — watch 2026-06-19 review closely.
@@ -226,6 +226,7 @@
 ## Session Notes
 
 **2026-07-10**
+- #15 3Sum: conf 5, Reps 3→4, EF 2.28→2.38, Interval 15→34, next 2026-08-13. Second consecutive conf 5 — duplicate-skip bug appears fully resolved.
 - #98 Validate Binary Search Tree: conf 5 (second consecutive), Reps 4→5, EF 2.46→2.56, Interval 40→98, next 2026-10-16.
 - #153 Find Minimum in Rotated Sorted Array: conf 5 (second consecutive), Reps 5→6, EF 2.24→2.34, Interval 64→143, next 2026-11-30.
 - #121 Best Time to Buy and Sell Stock: conf 2, **fail** (Reps 4→0, EF 2.08→1.76, Interval 33→1, Fails 0→1, next 2026-07-11). Regression after a long stable streak — one-pass optimization didn't surface at all, fell back to O(n²) brute force, needed past submission to recall the one-pass trick.
