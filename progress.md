@@ -78,17 +78,12 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 98 | Validate Binary Search Tree | 2026-06-19 | 3 | 2.36 | 17 | 2026-07-06 | 0 | 0 |
-| 347 | Top K Frequent Elements | 2026-06-29 | 2 | 2.34 | 7 | 2026-07-06 | 0 | 0 |
-| 153 | Find Minimum in Rotated Sorted Array | 2026-06-06 | 4 | 2.14 | 30 | 2026-07-06 | 0 | 0 |
-| 141 | Linked List Cycle | 2026-06-18 | 3 | 2.80 | 19 | 2026-07-07 | 0 | 0 |
-| 572 | Subtree of Another Tree | 2026-06-08 | 4 | 2.14 | 29 | 2026-07-07 | 0 | 0 |
 | 346 | Moving Average from Data Stream | 2026-06-21 | 3 | 2.70 | 18 | 2026-07-09 | 0 | 0 |
 | 15 | 3Sum | 2026-06-24 | 3 | 2.28 | 15 | 2026-07-09 | 0 | 0 |
-| 121 | Best Time to Buy and Sell Stock | 2026-06-06 | 4 | 2.08 | 33 | 2026-07-09 | 0 | 0 |
 | 133 | Clone Graph | 2026-06-24 | 3 | 2.24 | 15 | 2026-07-09 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-06-21 | 3 | 2.80 | 19 | 2026-07-10 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-07-08 | 1 | 1.86 | 3 | 2026-07-11 | 0 | 0 |
+| 121 | Best Time to Buy and Sell Stock | 2026-07-10 | 0 | 1.76 | 1 | 2026-07-11 | 1 | 0 |
 | 191 | Number of 1 Bits | 2026-06-27 | 3 | 2.02 | 14 | 2026-07-11 | 0 | 0 |
 | 155 | Min Stack | 2026-06-26 | 3 | 2.32 | 16 | 2026-07-12 | 0 | 0 |
 | 35 | Search Insert Position | 2026-06-26 | 3 | 2.38 | 17 | 2026-07-13 | 0 | 0 |
@@ -102,6 +97,7 @@
 | 206 | Reverse Linked List | 2026-06-07 | 4 | 2.46 | 42 | 2026-07-19 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
 | 1 | Two Sum | 2026-06-04 | 4 | 2.80 | 50 | 2026-07-24 | 0 | 0 |
+| 347 | Top K Frequent Elements | 2026-07-08 | 3 | 2.44 | 16 | 2026-07-24 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-07-01 | 4 | 2.02 | 25 | 2026-07-26 | 0 | 0 |
 | 242 | Valid Anagram | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
@@ -114,6 +110,10 @@
 | 226 | Invert Binary Tree | 2026-07-07 | 4 | 2.46 | 38 | 2026-08-14 | 0 | 0 |
 | 102 | Binary Tree Level Order Traversal | 2026-07-07 | 4 | 2.48 | 38 | 2026-08-14 | 0 | 0 |
 | 11 | Container With Most Water | 2026-06-26 | 4 | 2.90 | 58 | 2026-08-23 | 0 | 0 |
+| 141 | Linked List Cycle | 2026-07-08 | 4 | 2.90 | 53 | 2026-08-30 | 0 | 0 |
+| 572 | Subtree of Another Tree | 2026-07-08 | 5 | 2.24 | 62 | 2026-09-08 | 0 | 0 |
+| 98 | Validate Binary Search Tree | 2026-07-10 | 5 | 2.56 | 98 | 2026-10-16 | 0 | 0 |
+| 153 | Find Minimum in Rotated Sorted Array | 2026-07-10 | 6 | 2.34 | 143 | 2026-11-30 | 0 | 0 |
 
 ---
 
@@ -188,7 +188,7 @@
 
 - #703 Kth Largest Element in a Stream (conf 2 fail → conf 2 fail → conf 4) — recovered right before the park threshold (Fails cleared 2→0). Friction narrowed each round: first fail was full PriorityQueue API confusion, second was just the `add()` return value, third (conf 4) was `pop()` vs `poll()` — reached for `pop()` (Deque-only) out of habit. Reps 0→1, Interval→3, next 2026-07-11 — real test of whether the API is sticking.
 - #133 Clone Graph (conf 2 fail → conf 5 → conf 3 → conf 5) — recovered well from the 06-16 fragile conf 3. One clean conf 5 isn't quite enough to call this fully stable after a dip, but it's a good sign. Reps 3, Interval jumps to 15d (2026-07-09) — worth a sanity check at that review given the up-and-down history.
-- #347 Top K Frequent Elements (conf 2 fail → conf 5 → conf 5) — two clean passes post-fail; Stream sort mechanics confirmed solid. Reps 2, EF 2.34, next 2026-07-06.
+- #347 Top K Frequent Elements (conf 2 fail → conf 5 → conf 5 → conf 5) — three clean passes post-fail; Stream sort mechanics fully consolidated. Reps 3, EF 2.44, Interval jumps to 16d, next 2026-07-24.
 - #200 Number of Islands — conf 4 pass on 06-26 (Reps 3→4, Interval 16→34, next 2026-07-30). Bounds bug persisting: forgot `grid.length-1` again in the OOB guard — same family as prior reviews. Aha arrives fast; off-by-one in bounds is the recurring impl trap. Write the guard line first before filling in the recursive body.
 - #5 Longest Palindromic Substring (conf 3 → conf 2 fail → conf 4 → conf 4 → conf 4) — fourth review, still conf 4, same friction: `startIndex = i - (len-1)/2` needed a nudge to derive. The `len/2` vs `(len-1)/2` distinction (even-length off-by-one) is the one thing that doesn't auto-surface. Reps 3→4, EF flat 2.14, Interval→32, next 2026-08-01. Bank the formula: even-length center falls between indices, so `(len-1)/2` corrects the undershoot.
 - #235 Lowest Common Ancestor of BST (conf 2 fail → conf 5 → conf 5 → conf 5 → conf 5) — fourth consecutive conf 5. BST split-point insight (compare both p.val/q.val to node.val, walk toward the side where they agree) fully consolidated. Reps 4, Interval jumps to 34d, next 2026-08-10.
@@ -205,12 +205,12 @@
 - #191 Number of 1 Bits (conf 3 → conf 2 fail → conf 2 fail → conf 5 → conf 5 → conf 5) — third consecutive conf 5, EF recovering 1.92→2.02. `n & 1` / `n >>>= 1` fully locked in. Interval 7→14, next 2026-07-11.
 - #35 Search Insert Position (conf 2 fail → conf 4 recovered) — Fails cleared. Binary search template clicked on retry: `mid=(l+r)/2`, eliminate half each step, `left` is the insert position when loop exits. User flagged risk of forgetting fast — watch 2026-06-19 review closely.
 - #226 Invert Binary Tree (conf 5 ×4 straight) — recursion fully locked in, no typos this round either. Reps 4, Interval jumps to 38d, next 2026-08-14.
-- #98 Validate Binary Search Tree (conf 3 → conf 4 → conf 4) — recurring friction point: the Integer→Long bounds trick (avoiding Integer.MIN/MAX_VALUE overflow at extreme nodes) is recalled correctly each time but takes deliberate thought to surface — not yet automatic.
+- #98 Validate Binary Search Tree (conf 3 → conf 4 → conf 4 → conf 5 → conf 5) — two consecutive conf 5s (07-09, 07-10), first time the Integer→Long bounds trick surfaced without deliberate effort, confirmed twice in a row. Reps 5, Interval jumps to 98d, next 2026-10-16.
 - #338 Counting Bits (conf 1 fail → conf 5 → conf 5 → conf 5) — third conf 5 in a row. `dp[i] = dp[i>>1] + (i&1)` fully consolidated despite the rough conf-1 start. Reps 3, EF 2.26, Interval jumps to 15d, next 2026-07-16.
 - #33 Search in Rotated Sorted Array (conf 3 → conf 4) — aha immediate: find sorted half first. Two traps: use `l < r` not `l != r`; use `l = mid + 1` not `l = mid` (infinite loop otherwise). HashSet workaround for -1 case is unnecessary — just `return -1` after the while loop exits.
-- #153 Find Minimum in Rotated Sorted Array (conf 4 stable) — recurring trap: `mid = left + (right - left) / 2` not `mid = left` — the latter causes infinite loop when left and right are adjacent. while(left < right) termination is solid now.
+- #153 Find Minimum in Rotated Sorted Array (conf 4 stable → conf 5 → conf 5) — two consecutive conf 5s (07-09, 07-10). Recurring trap historically: `mid = left + (right - left) / 2` not `mid = left`. Reps 6, Interval jumps to 143d, next 2026-11-30 — very long horizon now, worth a sanity check whether the trap resurfaces at that gap.
 - #128 Longest Consecutive Sequence — two traps: iterate mySet not nums (duplicates → O(n²)), guard checks start not end of sequence
-- #121 Best Time to Buy and Sell Stock (conf 3×2 → conf 4) — two-loop solution derived independently; needed hint to recall one-pass optimization. Trap: `r++` must be outside the if/else, not inside one branch. One-pass aha: if prices[r] < prices[l], found cheaper buy → move l; else compute profit. r always advances.
+- #121 Best Time to Buy and Sell Stock (conf 3×2 → conf 4 → conf 2 fail) — regression after a long stable streak (Reps was 4, Interval 33d). This time the one-pass approach didn't surface at all — fell back to brute-force O(n²), needed to check past submission to recall it. Reps reset 4→0, Fails 0→1, next 2026-07-11 (tight retry). Trap: `r++` must be outside the if/else. One-pass aha: if prices[r] < prices[l], found cheaper buy → move l; else compute profit. r always advances.
 - #3 Longest Substring Without Repeating Characters (conf 2 fail → conf 4 → conf 5 → conf 5 → conf 5) — four consecutive passes, three clean conf 5s in a row. Sliding window + hashmap bookkeeping fully consolidated. Reps now 4, Interval jumps to 25d (2026-07-26), EF recovering at 2.02.
 
 ---
@@ -225,7 +225,17 @@
 
 ## Session Notes
 
+**2026-07-10**
+- #98 Validate Binary Search Tree: conf 5 (second consecutive), Reps 4→5, EF 2.46→2.56, Interval 40→98, next 2026-10-16.
+- #153 Find Minimum in Rotated Sorted Array: conf 5 (second consecutive), Reps 5→6, EF 2.24→2.34, Interval 64→143, next 2026-11-30.
+- #121 Best Time to Buy and Sell Stock: conf 2, **fail** (Reps 4→0, EF 2.08→1.76, Interval 33→1, Fails 0→1, next 2026-07-11). Regression after a long stable streak — one-pass optimization didn't surface at all, fell back to O(n²) brute force, needed past submission to recall the one-pass trick.
+
+**2026-07-09**
+- #98 Validate Binary Search Tree: conf 5, Reps 3→4, EF 2.36→2.46, Interval 17→40, next 2026-08-19 (superseded next day). First conf 5 — the long-flagged Integer→Long bounds trick surfaced without deliberate effort.
+- #153 Find Minimum in Rotated Sorted Array: conf 5, Reps 4→5, EF 2.14→2.24, Interval 30→64, next 2026-09-11 (superseded next day).
+
 **2026-07-08**
+- #347 Top K Frequent Elements: conf 5, Reps 2→3, EF 2.34→2.44, Interval 7→16, next 2026-07-24. Third clean pass post-fail — fully consolidated.
 - #703 Kth Largest Element in a Stream: conf 4, Fails cleared (2→0), Reps 0→1, EF flat 1.86, Interval 1→3, next 2026-07-11. Recovered right before park threshold — friction now isolated to `pop()`/`poll()` confusion, not heap logic.
 
 **2026-07-07**
