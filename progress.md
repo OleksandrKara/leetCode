@@ -79,7 +79,6 @@
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
 | 346 | Moving Average from Data Stream | 2026-06-21 | 3 | 2.70 | 18 | 2026-07-09 | 0 | 0 |
-| 133 | Clone Graph | 2026-06-24 | 3 | 2.24 | 15 | 2026-07-09 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-06-21 | 3 | 2.80 | 19 | 2026-07-10 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-07-08 | 1 | 1.86 | 3 | 2026-07-11 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-07-10 | 0 | 1.76 | 1 | 2026-07-11 | 1 | 0 |
@@ -107,6 +106,7 @@
 | 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-07-07 | 4 | 2.36 | 34 | 2026-08-10 | 0 | 0 |
 | 15 | 3Sum | 2026-07-10 | 4 | 2.38 | 34 | 2026-08-13 | 0 | 0 |
+| 133 | Clone Graph | 2026-07-10 | 4 | 2.34 | 34 | 2026-08-13 | 0 | 0 |
 | 226 | Invert Binary Tree | 2026-07-07 | 4 | 2.46 | 38 | 2026-08-14 | 0 | 0 |
 | 102 | Binary Tree Level Order Traversal | 2026-07-07 | 4 | 2.48 | 38 | 2026-08-14 | 0 | 0 |
 | 11 | Container With Most Water | 2026-06-26 | 4 | 2.90 | 58 | 2026-08-23 | 0 | 0 |
@@ -187,7 +187,7 @@
 *(use this to prioritize new problems — fills in as you go)*
 
 - #703 Kth Largest Element in a Stream (conf 2 fail → conf 2 fail → conf 4) — recovered right before the park threshold (Fails cleared 2→0). Friction narrowed each round: first fail was full PriorityQueue API confusion, second was just the `add()` return value, third (conf 4) was `pop()` vs `poll()` — reached for `pop()` (Deque-only) out of habit. Reps 0→1, Interval→3, next 2026-07-11 — real test of whether the API is sticking.
-- #133 Clone Graph (conf 2 fail → conf 5 → conf 3 → conf 5) — recovered well from the 06-16 fragile conf 3. One clean conf 5 isn't quite enough to call this fully stable after a dip, but it's a good sign. Reps 3, Interval jumps to 15d (2026-07-09) — worth a sanity check at that review given the up-and-down history.
+- #133 Clone Graph (conf 2 fail → conf 5 → conf 3 → conf 5 → conf 5) — two consecutive conf 5s post-dip, the up-and-down history looks resolved. Reps 4, Interval jumps to 34d, next 2026-08-13.
 - #347 Top K Frequent Elements (conf 2 fail → conf 5 → conf 5 → conf 5) — three clean passes post-fail; Stream sort mechanics fully consolidated. Reps 3, EF 2.44, Interval jumps to 16d, next 2026-07-24.
 - #200 Number of Islands — conf 4 pass on 06-26 (Reps 3→4, Interval 16→34, next 2026-07-30). Bounds bug persisting: forgot `grid.length-1` again in the OOB guard — same family as prior reviews. Aha arrives fast; off-by-one in bounds is the recurring impl trap. Write the guard line first before filling in the recursive body.
 - #5 Longest Palindromic Substring (conf 3 → conf 2 fail → conf 4 → conf 4 → conf 4) — fourth review, still conf 4, same friction: `startIndex = i - (len-1)/2` needed a nudge to derive. The `len/2` vs `(len-1)/2` distinction (even-length off-by-one) is the one thing that doesn't auto-surface. Reps 3→4, EF flat 2.14, Interval→32, next 2026-08-01. Bank the formula: even-length center falls between indices, so `(len-1)/2` corrects the undershoot.
@@ -226,6 +226,7 @@
 ## Session Notes
 
 **2026-07-10**
+- #133 Clone Graph: conf 5, Reps 3→4, EF 2.24→2.34, Interval 15→34, next 2026-08-13. Second consecutive conf 5 post-dip — up-and-down history looks resolved.
 - #15 3Sum: conf 5, Reps 3→4, EF 2.28→2.38, Interval 15→34, next 2026-08-13. Second consecutive conf 5 — duplicate-skip bug appears fully resolved.
 - #98 Validate Binary Search Tree: conf 5 (second consecutive), Reps 4→5, EF 2.46→2.56, Interval 40→98, next 2026-10-16.
 - #153 Find Minimum in Rotated Sorted Array: conf 5 (second consecutive), Reps 5→6, EF 2.24→2.34, Interval 64→143, next 2026-11-30.
