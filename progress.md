@@ -79,7 +79,6 @@
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
 | 346 | Moving Average from Data Stream | 2026-06-21 | 3 | 2.70 | 18 | 2026-07-09 | 0 | 0 |
-| 217 | Contains Duplicate | 2026-06-21 | 3 | 2.80 | 19 | 2026-07-10 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-07-08 | 1 | 1.86 | 3 | 2026-07-11 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-07-10 | 0 | 1.76 | 1 | 2026-07-11 | 1 | 0 |
 | 191 | Number of 1 Bits | 2026-06-27 | 3 | 2.02 | 14 | 2026-07-11 | 0 | 0 |
@@ -111,6 +110,7 @@
 | 102 | Binary Tree Level Order Traversal | 2026-07-07 | 4 | 2.48 | 38 | 2026-08-14 | 0 | 0 |
 | 11 | Container With Most Water | 2026-06-26 | 4 | 2.90 | 58 | 2026-08-23 | 0 | 0 |
 | 141 | Linked List Cycle | 2026-07-08 | 4 | 2.90 | 53 | 2026-08-30 | 0 | 0 |
+| 217 | Contains Duplicate | 2026-07-10 | 4 | 2.90 | 53 | 2026-09-01 | 0 | 0 |
 | 572 | Subtree of Another Tree | 2026-07-08 | 5 | 2.24 | 62 | 2026-09-08 | 0 | 0 |
 | 98 | Validate Binary Search Tree | 2026-07-10 | 5 | 2.56 | 98 | 2026-10-16 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-07-10 | 6 | 2.34 | 143 | 2026-11-30 | 0 | 0 |
@@ -226,6 +226,7 @@
 ## Session Notes
 
 **2026-07-10**
+- #217 Contains Duplicate: conf 5, Reps 3→4, EF 2.80→2.90, Interval 19→53, next 2026-09-01. Fourth consecutive conf 5 — HashSet one-pass fully locked in.
 - #133 Clone Graph: conf 5, Reps 3→4, EF 2.24→2.34, Interval 15→34, next 2026-08-13. Second consecutive conf 5 post-dip — up-and-down history looks resolved.
 - #15 3Sum: conf 5, Reps 3→4, EF 2.28→2.38, Interval 15→34, next 2026-08-13. Second consecutive conf 5 — duplicate-skip bug appears fully resolved.
 - #98 Validate Binary Search Tree: conf 5 (second consecutive), Reps 4→5, EF 2.46→2.56, Interval 40→98, next 2026-10-16.
