@@ -78,7 +78,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 191 | Number of 1 Bits | 2026-06-27 | 3 | 2.02 | 14 | 2026-07-11 | 0 | 0 |
 | 155 | Min Stack | 2026-06-26 | 3 | 2.32 | 16 | 2026-07-12 | 0 | 0 |
 | 35 | Search Insert Position | 2026-06-26 | 3 | 2.38 | 17 | 2026-07-13 | 0 | 0 |
 | 268 | Missing Number | 2026-06-24 | 3 | 2.80 | 19 | 2026-07-13 | 0 | 0 |
@@ -102,6 +101,7 @@
 | 5 | Longest Palindromic Substring | 2026-06-30 | 4 | 2.14 | 32 | 2026-08-01 | 0 | 0 |
 | 33 | Search in Rotated Sorted Array | 2026-06-24 | 4 | 2.56 | 42 | 2026-08-05 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
+| 191 | Number of 1 Bits | 2026-07-12 | 4 | 2.12 | 28 | 2026-08-09 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-07-07 | 4 | 2.36 | 34 | 2026-08-10 | 0 | 0 |
 | 15 | 3Sum | 2026-07-10 | 4 | 2.38 | 34 | 2026-08-13 | 0 | 0 |
 | 133 | Clone Graph | 2026-07-10 | 4 | 2.34 | 34 | 2026-08-13 | 0 | 0 |
@@ -202,7 +202,7 @@
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
 - #15 3Sum (conf 2 fail → conf 4 → conf 4 → conf 5 → conf 5) — four clean reviews in a row, two straight conf 5s. The while-vs-if duplicate-skip bug appears fully resolved. Reps 4, Interval jumps to 34d, next 2026-08-13.
 - #102 Binary Tree Level Order Traversal (conf 2 fail → conf 4 → conf 5 → conf 5) — third conf 5 in a row. `dfs(node, level, map)` signature + LinkedHashMap pattern fully consolidated. Reps 4, Interval jumps to 38d, next 2026-08-14.
-- #191 Number of 1 Bits (conf 3 → conf 2 fail → conf 2 fail → conf 5 → conf 5 → conf 5) — third consecutive conf 5, EF recovering 1.92→2.02. `n & 1` / `n >>>= 1` fully locked in. Interval 7→14, next 2026-07-11.
+- #191 Number of 1 Bits (conf 3 → conf 2 fail → conf 2 fail → conf 5 → conf 5 → conf 5 → conf 5) — fourth consecutive conf 5. `n & 1` / `n >>>= 1` fully locked in. Reps 4, Interval jumps to 28d, next 2026-08-09.
 - #35 Search Insert Position (conf 2 fail → conf 4 recovered) — Fails cleared. Binary search template clicked on retry: `mid=(l+r)/2`, eliminate half each step, `left` is the insert position when loop exits. User flagged risk of forgetting fast — watch 2026-06-19 review closely.
 - #226 Invert Binary Tree (conf 5 ×4 straight) — recursion fully locked in, no typos this round either. Reps 4, Interval jumps to 38d, next 2026-08-14.
 - #98 Validate Binary Search Tree (conf 3 → conf 4 → conf 4 → conf 5 → conf 5) — two consecutive conf 5s (07-09, 07-10), first time the Integer→Long bounds trick surfaced without deliberate effort, confirmed twice in a row. Reps 5, Interval jumps to 98d, next 2026-10-16.
@@ -226,6 +226,7 @@
 ## Session Notes
 
 **2026-07-12**
+- #191 Number of 1 Bits: conf 5, Reps 3→4, EF 2.02→2.12, Interval 14→28, next 2026-08-09. Fourth consecutive conf 5 — fully locked in.
 - #121 Best Time to Buy and Sell Stock: conf 5, Fails cleared (1→0), Reps 0→1, EF 1.76→1.86, Interval 1→3, next 2026-07-15. Clean recovery the day after the regression — 07-15 review is the real retention test.
 - #703 Kth Largest Element in a Stream: conf 5, Reps 1→2, EF 1.86→1.96, Interval 3→7, next 2026-07-19. First clean pass — PriorityQueue API friction appears resolved.
 
