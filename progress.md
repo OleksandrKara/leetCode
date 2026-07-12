@@ -78,7 +78,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 703 | Kth Largest Element in a Stream | 2026-07-08 | 1 | 1.86 | 3 | 2026-07-11 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-07-10 | 0 | 1.76 | 1 | 2026-07-11 | 1 | 0 |
 | 191 | Number of 1 Bits | 2026-06-27 | 3 | 2.02 | 14 | 2026-07-11 | 0 | 0 |
 | 155 | Min Stack | 2026-06-26 | 3 | 2.32 | 16 | 2026-07-12 | 0 | 0 |
@@ -89,6 +88,7 @@
 | 128 | Longest Consecutive Sequence | 2026-06-06 | 4 | 2.32 | 39 | 2026-07-15 | 0 | 0 |
 | 338 | Counting Bits | 2026-07-01 | 3 | 2.26 | 15 | 2026-07-16 | 0 | 0 |
 | 876 | Middle of Linked List | 2026-06-26 | 3 | 2.80 | 20 | 2026-07-16 | 0 | 0 |
+| 703 | Kth Largest Element in a Stream | 2026-07-12 | 2 | 1.96 | 7 | 2026-07-19 | 0 | 0 |
 | 100 | Same Tree | 2026-06-07 | 4 | 2.58 | 42 | 2026-07-19 | 0 | 0 |
 | 206 | Reverse Linked List | 2026-06-07 | 4 | 2.46 | 42 | 2026-07-19 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
@@ -186,7 +186,7 @@
 ## Weak Spots Summary
 *(use this to prioritize new problems — fills in as you go)*
 
-- #703 Kth Largest Element in a Stream (conf 2 fail → conf 2 fail → conf 4) — recovered right before the park threshold (Fails cleared 2→0). Friction narrowed each round: first fail was full PriorityQueue API confusion, second was just the `add()` return value, third (conf 4) was `pop()` vs `poll()` — reached for `pop()` (Deque-only) out of habit. Reps 0→1, Interval→3, next 2026-07-11 — real test of whether the API is sticking.
+- #703 Kth Largest Element in a Stream (conf 2 fail → conf 2 fail → conf 4 → conf 5) — first clean conf 5. Friction narrowed each round: full API confusion → `add()` return value → `pop()`/`poll()` mix-up → resolved. Reps 2, Interval→7, next 2026-07-19 — the real retention test given the rocky start.
 - #133 Clone Graph (conf 2 fail → conf 5 → conf 3 → conf 5 → conf 5) — two consecutive conf 5s post-dip, the up-and-down history looks resolved. Reps 4, Interval jumps to 34d, next 2026-08-13.
 - #347 Top K Frequent Elements (conf 2 fail → conf 5 → conf 5 → conf 5) — three clean passes post-fail; Stream sort mechanics fully consolidated. Reps 3, EF 2.44, Interval jumps to 16d, next 2026-07-24.
 - #200 Number of Islands — conf 4 pass on 06-26 (Reps 3→4, Interval 16→34, next 2026-07-30). Bounds bug persisting: forgot `grid.length-1` again in the OOB guard — same family as prior reviews. Aha arrives fast; off-by-one in bounds is the recurring impl trap. Write the guard line first before filling in the recursive body.
@@ -224,6 +224,9 @@
 ---
 
 ## Session Notes
+
+**2026-07-12**
+- #703 Kth Largest Element in a Stream: conf 5, Reps 1→2, EF 1.86→1.96, Interval 3→7, next 2026-07-19. First clean pass — PriorityQueue API friction appears resolved.
 
 **2026-07-10**
 - #346 Moving Average from Data Stream: conf 5, Reps 3→4, EF 2.70→2.80, Interval 18→49, next 2026-08-28. Fourth consecutive conf 5 — Queue/eviction pattern fully locked in.
