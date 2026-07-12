@@ -78,12 +78,12 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 121 | Best Time to Buy and Sell Stock | 2026-07-10 | 0 | 1.76 | 1 | 2026-07-11 | 1 | 0 |
 | 191 | Number of 1 Bits | 2026-06-27 | 3 | 2.02 | 14 | 2026-07-11 | 0 | 0 |
 | 155 | Min Stack | 2026-06-26 | 3 | 2.32 | 16 | 2026-07-12 | 0 | 0 |
 | 35 | Search Insert Position | 2026-06-26 | 3 | 2.38 | 17 | 2026-07-13 | 0 | 0 |
 | 268 | Missing Number | 2026-06-24 | 3 | 2.80 | 19 | 2026-07-13 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-06-07 | 4 | 2.42 | 37 | 2026-07-14 | 0 | 0 |
+| 121 | Best Time to Buy and Sell Stock | 2026-07-12 | 1 | 1.86 | 3 | 2026-07-15 | 0 | 0 |
 | 704 | Binary Search | 2026-06-26 | 3 | 2.70 | 19 | 2026-07-15 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-06-06 | 4 | 2.32 | 39 | 2026-07-15 | 0 | 0 |
 | 338 | Counting Bits | 2026-07-01 | 3 | 2.26 | 15 | 2026-07-16 | 0 | 0 |
@@ -210,7 +210,7 @@
 - #33 Search in Rotated Sorted Array (conf 3 → conf 4) — aha immediate: find sorted half first. Two traps: use `l < r` not `l != r`; use `l = mid + 1` not `l = mid` (infinite loop otherwise). HashSet workaround for -1 case is unnecessary — just `return -1` after the while loop exits.
 - #153 Find Minimum in Rotated Sorted Array (conf 4 stable → conf 5 → conf 5) — two consecutive conf 5s (07-09, 07-10). Recurring trap historically: `mid = left + (right - left) / 2` not `mid = left`. Reps 6, Interval jumps to 143d, next 2026-11-30 — very long horizon now, worth a sanity check whether the trap resurfaces at that gap.
 - #128 Longest Consecutive Sequence — two traps: iterate mySet not nums (duplicates → O(n²)), guard checks start not end of sequence
-- #121 Best Time to Buy and Sell Stock (conf 3×2 → conf 4 → conf 2 fail) — regression after a long stable streak (Reps was 4, Interval 33d). This time the one-pass approach didn't surface at all — fell back to brute-force O(n²), needed to check past submission to recall it. Reps reset 4→0, Fails 0→1, next 2026-07-11 (tight retry). Trap: `r++` must be outside the if/else. One-pass aha: if prices[r] < prices[l], found cheaper buy → move l; else compute profit. r always advances.
+- #121 Best Time to Buy and Sell Stock (conf 3×2 → conf 4 → conf 2 fail → conf 5) — recovered clean the day after the regression. Fails cleared, Reps 0→1, Interval→3, next 2026-07-15 — that review is the real test of whether the one-pass trick actually stuck this time or just came back short-term. Trap: `r++` must be outside the if/else. One-pass aha: if prices[r] < prices[l], found cheaper buy → move l; else compute profit. r always advances.
 - #3 Longest Substring Without Repeating Characters (conf 2 fail → conf 4 → conf 5 → conf 5 → conf 5) — four consecutive passes, three clean conf 5s in a row. Sliding window + hashmap bookkeeping fully consolidated. Reps now 4, Interval jumps to 25d (2026-07-26), EF recovering at 2.02.
 
 ---
@@ -226,6 +226,7 @@
 ## Session Notes
 
 **2026-07-12**
+- #121 Best Time to Buy and Sell Stock: conf 5, Fails cleared (1→0), Reps 0→1, EF 1.76→1.86, Interval 1→3, next 2026-07-15. Clean recovery the day after the regression — 07-15 review is the real retention test.
 - #703 Kth Largest Element in a Stream: conf 5, Reps 1→2, EF 1.86→1.96, Interval 3→7, next 2026-07-19. First clean pass — PriorityQueue API friction appears resolved.
 
 **2026-07-10**
