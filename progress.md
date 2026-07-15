@@ -79,7 +79,6 @@
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
 | 155 | Min Stack | 2026-06-26 | 3 | 2.32 | 16 | 2026-07-12 | 0 | 0 |
-| 104 | Maximum Depth of Binary Tree | 2026-06-07 | 4 | 2.42 | 37 | 2026-07-14 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-07-12 | 1 | 1.86 | 3 | 2026-07-15 | 0 | 0 |
 | 704 | Binary Search | 2026-06-26 | 3 | 2.70 | 19 | 2026-07-15 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-06-06 | 4 | 2.32 | 39 | 2026-07-15 | 0 | 0 |
@@ -112,6 +111,7 @@
 | 217 | Contains Duplicate | 2026-07-10 | 4 | 2.90 | 53 | 2026-09-01 | 0 | 0 |
 | 268 | Missing Number | 2026-07-14 | 4 | 2.90 | 53 | 2026-09-05 | 0 | 0 |
 | 572 | Subtree of Another Tree | 2026-07-08 | 5 | 2.24 | 62 | 2026-09-08 | 0 | 0 |
+| 104 | Maximum Depth of Binary Tree | 2026-07-15 | 5 | 2.52 | 90 | 2026-10-13 | 0 | 0 |
 | 98 | Validate Binary Search Tree | 2026-07-10 | 5 | 2.56 | 98 | 2026-10-16 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-07-10 | 6 | 2.34 | 143 | 2026-11-30 | 0 | 0 |
 
@@ -224,6 +224,9 @@
 ---
 
 ## Session Notes
+
+**2026-07-15**
+- #104 Maximum Depth of Binary Tree: conf 5, Reps 4→5, EF 2.42→2.52, Interval 37→90, next 2026-10-13. Solved with BFS (iterative, level-tracking) this time instead of the original recursive `1 + max(left, right)` — comfortable across both traversal styles now.
 
 **2026-07-14**
 - #35 Search Insert Position: conf 5, Reps 3→4, EF 2.38→2.48, Interval 17→40, next 2026-08-23. Third consecutive conf 5 — binary search template fully consolidated.
