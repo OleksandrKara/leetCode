@@ -198,7 +198,7 @@
 - #572 Subtree of Another Tree (conf 4) — recurring trap: returned isSameTree instead of isSubtree in recursive call; had to check past submission
 - #155 Min Stack (conf 3 → conf 5 → conf 3 borderline) — second review 06-26 slipped back to conf 3; forgot a condition (pattern not yet automatic despite clicking on first review). Reps 2→3, EF 2.46→2.32, Interval→16, next 2026-07-12. Watch whether this stabilizes or keeps sliding.
 - #141 Linked List Cycle (conf 5 ×3) — three clean reviews, but all three used Set-based detection (recursion+set this time, iterative+set before that), never the canonical fast/slow two-pointer (Floyd's). Same gap as #876 Middle of Linked List — comfortable with the O(n)-space workaround, hasn't drilled the O(1) two-pointer technique on either problem yet.
-- #876 Middle of Linked List — three reviews, three O(n)-space approaches: HashSet (solve), unknown (2nd review), ArrayList (3rd review 06-26). Never used fast/slow pointer despite the standing flag. **Next review (2026-07-16) must use fast/slow — constraint: slow moves 1 step, fast moves 2; when fast reaches null, slow is at middle. O(1) space only.**
+- #876 Middle of Linked List — four reviews, four O(n)-space approaches: HashSet (solve), unknown (2nd review), ArrayList (3rd review 06-26), HashMap (4th review 07-20, 4 days late). Fast/slow pointer still never attempted despite three separate flags. This is no longer a one-off gap — it's a consistent avoidance pattern. **Recommend a dedicated bridge rep before the next scheduled review (2026-09-14): re-solve #876 same-day using only fast/slow, no map/set/list allowed, to force the O(1) technique before the long interval makes it easy to skip again.**
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
 - #15 3Sum (conf 2 fail → conf 4 → conf 4 → conf 5 → conf 5) — four clean reviews in a row, two straight conf 5s. The while-vs-if duplicate-skip bug appears fully resolved. Reps 4, Interval jumps to 34d, next 2026-08-13.
 - #102 Binary Tree Level Order Traversal (conf 2 fail → conf 4 → conf 5 → conf 5) — third conf 5 in a row. `dfs(node, level, map)` signature + LinkedHashMap pattern fully consolidated. Reps 4, Interval jumps to 38d, next 2026-08-14.
@@ -230,6 +230,7 @@
 - #704 Binary Search: conf 5, Reps 3→4, EF 2.70→2.80, Interval 19→51, next 2026-09-09. Fourth consecutive conf 5 — template fully consolidated.
 - #128 Longest Consecutive Sequence: conf 5, Reps 4→5, EF 2.32→2.42, Interval 39→90, next 2026-10-18.
 - #338 Counting Bits: conf 5, Reps 3→4, EF 2.26→2.36, Interval 15→34, next 2026-08-23. Fourth consecutive conf 5 — fully locked in.
+- #876 Middle of Linked List: conf 5, Reps 3→4, EF 2.80→2.90, Interval 20→56, next 2026-09-14. Used HashMap this time — fourth review, fourth different O(n)-space approach, fast/slow pointer still never attempted despite repeated flags. Flagging as a real gap, not a fluke — see Weak Spots.
 
 **2026-07-15**
 - #104 Maximum Depth of Binary Tree: conf 5, Reps 4→5, EF 2.42→2.52, Interval 37→90, next 2026-10-13. Solved with BFS (iterative, level-tracking) this time instead of the original recursive `1 + max(left, right)` — comfortable across both traversal styles now.
