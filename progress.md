@@ -79,10 +79,6 @@
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
 | 155 | Min Stack | 2026-06-26 | 3 | 2.32 | 16 | 2026-07-12 | 0 | 0 |
-| 704 | Binary Search | 2026-06-26 | 3 | 2.70 | 19 | 2026-07-15 | 0 | 0 |
-| 128 | Longest Consecutive Sequence | 2026-06-06 | 4 | 2.32 | 39 | 2026-07-15 | 0 | 0 |
-| 338 | Counting Bits | 2026-07-01 | 3 | 2.26 | 15 | 2026-07-16 | 0 | 0 |
-| 876 | Middle of Linked List | 2026-06-26 | 3 | 2.80 | 20 | 2026-07-16 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-07-12 | 2 | 1.96 | 7 | 2026-07-19 | 0 | 0 |
 | 100 | Same Tree | 2026-06-07 | 4 | 2.58 | 42 | 2026-07-19 | 0 | 0 |
 | 206 | Reverse Linked List | 2026-06-07 | 4 | 2.46 | 42 | 2026-07-19 | 0 | 0 |
@@ -106,13 +102,17 @@
 | 102 | Binary Tree Level Order Traversal | 2026-07-07 | 4 | 2.48 | 38 | 2026-08-14 | 0 | 0 |
 | 11 | Container With Most Water | 2026-06-26 | 4 | 2.90 | 58 | 2026-08-23 | 0 | 0 |
 | 35 | Search Insert Position | 2026-07-14 | 4 | 2.48 | 40 | 2026-08-23 | 0 | 0 |
+| 338 | Counting Bits | 2026-07-20 | 4 | 2.36 | 34 | 2026-08-23 | 0 | 0 |
 | 346 | Moving Average from Data Stream | 2026-07-10 | 4 | 2.80 | 49 | 2026-08-28 | 0 | 0 |
 | 141 | Linked List Cycle | 2026-07-08 | 4 | 2.90 | 53 | 2026-08-30 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-07-10 | 4 | 2.90 | 53 | 2026-09-01 | 0 | 0 |
 | 268 | Missing Number | 2026-07-14 | 4 | 2.90 | 53 | 2026-09-05 | 0 | 0 |
 | 572 | Subtree of Another Tree | 2026-07-08 | 5 | 2.24 | 62 | 2026-09-08 | 0 | 0 |
+| 704 | Binary Search | 2026-07-20 | 4 | 2.80 | 51 | 2026-09-09 | 0 | 0 |
+| 876 | Middle of Linked List | 2026-07-20 | 4 | 2.90 | 56 | 2026-09-14 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-07-15 | 5 | 2.52 | 90 | 2026-10-13 | 0 | 0 |
 | 98 | Validate Binary Search Tree | 2026-07-10 | 5 | 2.56 | 98 | 2026-10-16 | 0 | 0 |
+| 128 | Longest Consecutive Sequence | 2026-07-20 | 5 | 2.42 | 90 | 2026-10-18 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-07-10 | 6 | 2.34 | 143 | 2026-11-30 | 0 | 0 |
 
 ---
@@ -206,7 +206,7 @@
 - #35 Search Insert Position (conf 2 fail → conf 4 → conf 5 → conf 5 → conf 5) — three consecutive conf 5s (06-19, 06-26, 07-14). Binary search template (`mid=(l+r)/2`, eliminate half each step, `left` is the insert position when loop exits) fully consolidated — the forgetting-fast worry flagged after the original fail is resolved. Reps 3→4, Interval jumps to 40d, next 2026-08-23.
 - #226 Invert Binary Tree (conf 5 ×4 straight) — recursion fully locked in, no typos this round either. Reps 4, Interval jumps to 38d, next 2026-08-14.
 - #98 Validate Binary Search Tree (conf 3 → conf 4 → conf 4 → conf 5 → conf 5) — two consecutive conf 5s (07-09, 07-10), first time the Integer→Long bounds trick surfaced without deliberate effort, confirmed twice in a row. Reps 5, Interval jumps to 98d, next 2026-10-16.
-- #338 Counting Bits (conf 1 fail → conf 5 → conf 5 → conf 5) — third conf 5 in a row. `dp[i] = dp[i>>1] + (i&1)` fully consolidated despite the rough conf-1 start. Reps 3, EF 2.26, Interval jumps to 15d, next 2026-07-16.
+- #338 Counting Bits (conf 1 fail → conf 5 → conf 5 → conf 5 → conf 5) — fourth conf 5 in a row. `dp[i] = dp[i>>1] + (i&1)` fully consolidated despite the rough conf-1 start. Reps 4, EF 2.36, Interval jumps to 34d, next 2026-08-23.
 - #33 Search in Rotated Sorted Array (conf 3 → conf 4) — aha immediate: find sorted half first. Two traps: use `l < r` not `l != r`; use `l = mid + 1` not `l = mid` (infinite loop otherwise). HashSet workaround for -1 case is unnecessary — just `return -1` after the while loop exits.
 - #153 Find Minimum in Rotated Sorted Array (conf 4 stable → conf 5 → conf 5) — two consecutive conf 5s (07-09, 07-10). Recurring trap historically: `mid = left + (right - left) / 2` not `mid = left`. Reps 6, Interval jumps to 143d, next 2026-11-30 — very long horizon now, worth a sanity check whether the trap resurfaces at that gap.
 - #128 Longest Consecutive Sequence — two traps: iterate mySet not nums (duplicates → O(n²)), guard checks start not end of sequence
@@ -227,6 +227,9 @@
 
 **2026-07-20**
 - #121 Best Time to Buy and Sell Stock: conf 5, but 5 days late against a 3d interval triggered lateness decay (Reps 1→0 pre-grade). Reps 0→1, EF 1.86→1.96, Interval 3→3, next 2026-07-23. One-pass trick survived the gap — real signal despite the decayed rep count.
+- #704 Binary Search: conf 5, Reps 3→4, EF 2.70→2.80, Interval 19→51, next 2026-09-09. Fourth consecutive conf 5 — template fully consolidated.
+- #128 Longest Consecutive Sequence: conf 5, Reps 4→5, EF 2.32→2.42, Interval 39→90, next 2026-10-18.
+- #338 Counting Bits: conf 5, Reps 3→4, EF 2.26→2.36, Interval 15→34, next 2026-08-23. Fourth consecutive conf 5 — fully locked in.
 
 **2026-07-15**
 - #104 Maximum Depth of Binary Tree: conf 5, Reps 4→5, EF 2.42→2.52, Interval 37→90, next 2026-10-13. Solved with BFS (iterative, level-tracking) this time instead of the original recursive `1 + max(left, right)` — comfortable across both traversal styles now.
