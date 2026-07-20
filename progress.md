@@ -79,7 +79,6 @@
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
 | 155 | Min Stack | 2026-06-26 | 3 | 2.32 | 16 | 2026-07-12 | 0 | 0 |
-| 121 | Best Time to Buy and Sell Stock | 2026-07-12 | 1 | 1.86 | 3 | 2026-07-15 | 0 | 0 |
 | 704 | Binary Search | 2026-06-26 | 3 | 2.70 | 19 | 2026-07-15 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-06-06 | 4 | 2.32 | 39 | 2026-07-15 | 0 | 0 |
 | 338 | Counting Bits | 2026-07-01 | 3 | 2.26 | 15 | 2026-07-16 | 0 | 0 |
@@ -88,6 +87,7 @@
 | 100 | Same Tree | 2026-06-07 | 4 | 2.58 | 42 | 2026-07-19 | 0 | 0 |
 | 206 | Reverse Linked List | 2026-06-07 | 4 | 2.46 | 42 | 2026-07-19 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
+| 121 | Best Time to Buy and Sell Stock | 2026-07-20 | 1 | 1.96 | 3 | 2026-07-23 | 0 | 0 |
 | 1 | Two Sum | 2026-06-04 | 4 | 2.80 | 50 | 2026-07-24 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-07-08 | 3 | 2.44 | 16 | 2026-07-24 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-07-01 | 4 | 2.02 | 25 | 2026-07-26 | 0 | 0 |
@@ -210,7 +210,7 @@
 - #33 Search in Rotated Sorted Array (conf 3 → conf 4) — aha immediate: find sorted half first. Two traps: use `l < r` not `l != r`; use `l = mid + 1` not `l = mid` (infinite loop otherwise). HashSet workaround for -1 case is unnecessary — just `return -1` after the while loop exits.
 - #153 Find Minimum in Rotated Sorted Array (conf 4 stable → conf 5 → conf 5) — two consecutive conf 5s (07-09, 07-10). Recurring trap historically: `mid = left + (right - left) / 2` not `mid = left`. Reps 6, Interval jumps to 143d, next 2026-11-30 — very long horizon now, worth a sanity check whether the trap resurfaces at that gap.
 - #128 Longest Consecutive Sequence — two traps: iterate mySet not nums (duplicates → O(n²)), guard checks start not end of sequence
-- #121 Best Time to Buy and Sell Stock (conf 3×2 → conf 4 → conf 2 fail → conf 5) — recovered clean the day after the regression. Fails cleared, Reps 0→1, Interval→3, next 2026-07-15 — that review is the real test of whether the one-pass trick actually stuck this time or just came back short-term. Trap: `r++` must be outside the if/else. One-pass aha: if prices[r] < prices[l], found cheaper buy → move l; else compute profit. r always advances.
+- #121 Best Time to Buy and Sell Stock (conf 3×2 → conf 4 → conf 2 fail → conf 5 → conf 5, decayed) — 07-15 review missed by 5 days; lateness decay (`ratio≈2.67`) reset pre-grade Reps 1→0 before grading, so this conf 5 only advances Reps 0→1 rather than 1→2. Trick held up despite the gap. Trap: `r++` must be outside the if/else. One-pass aha: if prices[r] < prices[l], found cheaper buy → move l; else compute profit. r always advances.
 - #3 Longest Substring Without Repeating Characters (conf 2 fail → conf 4 → conf 5 → conf 5 → conf 5) — four consecutive passes, three clean conf 5s in a row. Sliding window + hashmap bookkeeping fully consolidated. Reps now 4, Interval jumps to 25d (2026-07-26), EF recovering at 2.02.
 
 ---
@@ -224,6 +224,9 @@
 ---
 
 ## Session Notes
+
+**2026-07-20**
+- #121 Best Time to Buy and Sell Stock: conf 5, but 5 days late against a 3d interval triggered lateness decay (Reps 1→0 pre-grade). Reps 0→1, EF 1.86→1.96, Interval 3→3, next 2026-07-23. One-pass trick survived the gap — real signal despite the decayed rep count.
 
 **2026-07-15**
 - #104 Maximum Depth of Binary Tree: conf 5, Reps 4→5, EF 2.42→2.52, Interval 37→90, next 2026-10-13. Solved with BFS (iterative, level-tracking) this time instead of the original recursive `1 + max(left, right)` — comfortable across both traversal styles now.
