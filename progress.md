@@ -80,7 +80,6 @@
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
 | 155 | Min Stack | 2026-06-26 | 3 | 2.32 | 16 | 2026-07-12 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-07-12 | 2 | 1.96 | 7 | 2026-07-19 | 0 | 0 |
-| 206 | Reverse Linked List | 2026-06-07 | 4 | 2.46 | 42 | 2026-07-19 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-07-20 | 1 | 1.96 | 3 | 2026-07-23 | 0 | 0 |
 | 1 | Two Sum | 2026-06-04 | 4 | 2.80 | 50 | 2026-07-24 | 0 | 0 |
@@ -112,6 +111,7 @@
 | 104 | Maximum Depth of Binary Tree | 2026-07-15 | 5 | 2.52 | 90 | 2026-10-13 | 0 | 0 |
 | 98 | Validate Binary Search Tree | 2026-07-10 | 5 | 2.56 | 98 | 2026-10-16 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-07-20 | 5 | 2.42 | 90 | 2026-10-18 | 0 | 0 |
+| 206 | Reverse Linked List | 2026-07-23 | 5 | 2.56 | 103 | 2026-11-03 | 0 | 0 |
 | 100 | Same Tree | 2026-07-23 | 5 | 2.68 | 108 | 2026-11-08 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-07-10 | 6 | 2.34 | 143 | 2026-11-30 | 0 | 0 |
 
@@ -227,6 +227,7 @@
 
 **2026-07-23**
 - #100 Same Tree: conf 5, Reps 4→5, EF 2.58→2.68, Interval 42→108, next 2026-11-08. Null-checks-first-then-val-then-recurse pattern fully consolidated.
+- #206 Reverse Linked List: conf 5, Reps 4→5, EF 2.46→2.56, Interval 42→103, next 2026-11-03. Clean skip-candidate review, no friction — dummy/prev-curr-next mechanics fully locked in.
 
 **2026-07-20**
 - #121 Best Time to Buy and Sell Stock: conf 5, but 5 days late against a 3d interval triggered lateness decay (Reps 1→0 pre-grade). Reps 0→1, EF 1.86→1.96, Interval 3→3, next 2026-07-23. One-pass trick survived the gap — real signal despite the decayed rep count.
