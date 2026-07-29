@@ -82,7 +82,6 @@
 | 703 | Kth Largest Element in a Stream | 2026-07-12 | 2 | 1.96 | 7 | 2026-07-19 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-07-20 | 1 | 1.96 | 3 | 2026-07-23 | 0 | 0 |
-| 1 | Two Sum | 2026-06-04 | 4 | 2.80 | 50 | 2026-07-24 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-07-08 | 3 | 2.44 | 16 | 2026-07-24 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-07-01 | 4 | 2.02 | 25 | 2026-07-26 | 0 | 0 |
 | 242 | Valid Anagram | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
@@ -114,6 +113,7 @@
 | 206 | Reverse Linked List | 2026-07-23 | 5 | 2.56 | 103 | 2026-11-03 | 0 | 0 |
 | 100 | Same Tree | 2026-07-23 | 5 | 2.68 | 108 | 2026-11-08 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-07-10 | 6 | 2.34 | 143 | 2026-11-30 | 0 | 0 |
+| 1 | Two Sum | 2026-07-29 | 5 | 2.90 | 140 | 2026-12-16 | 0 | 0 |
 
 ---
 
@@ -224,6 +224,9 @@
 ---
 
 ## Session Notes
+
+**2026-07-29**
+- #1 Two Sum: conf 5, Reps 4→5, EF 2.80→2.90, Interval 50→140, next 2026-12-16. Fifth solve overall, no fails ever recorded — hash map approach fully consolidated, very long horizon now.
 
 **2026-07-23**
 - #100 Same Tree: conf 5, Reps 4→5, EF 2.58→2.68, Interval 42→108, next 2026-11-08. Null-checks-first-then-val-then-recurse pattern fully consolidated.
