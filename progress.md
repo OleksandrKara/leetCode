@@ -87,7 +87,6 @@
 | 242 | Valid Anagram | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-06-15 | 4 | 2.48 | 42 | 2026-07-27 | 0 | 0 |
-| 200 | Number of Islands | 2026-06-26 | 4 | 2.14 | 34 | 2026-07-30 | 0 | 0 |
 | 5 | Longest Palindromic Substring | 2026-06-30 | 4 | 2.14 | 32 | 2026-08-01 | 0 | 0 |
 | 33 | Search in Rotated Sorted Array | 2026-06-24 | 4 | 2.56 | 42 | 2026-08-05 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
@@ -107,6 +106,7 @@
 | 572 | Subtree of Another Tree | 2026-07-08 | 5 | 2.24 | 62 | 2026-09-08 | 0 | 0 |
 | 704 | Binary Search | 2026-07-20 | 4 | 2.80 | 51 | 2026-09-09 | 0 | 0 |
 | 876 | Middle of Linked List | 2026-07-20 | 4 | 2.90 | 56 | 2026-09-14 | 0 | 0 |
+| 200 | Number of Islands | 2026-07-29 | 5 | 2.24 | 73 | 2026-10-10 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-07-15 | 5 | 2.52 | 90 | 2026-10-13 | 0 | 0 |
 | 98 | Validate Binary Search Tree | 2026-07-10 | 5 | 2.56 | 98 | 2026-10-16 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-07-20 | 5 | 2.42 | 90 | 2026-10-18 | 0 | 0 |
@@ -189,7 +189,7 @@
 - #703 Kth Largest Element in a Stream (conf 2 fail → conf 2 fail → conf 4 → conf 5) — first clean conf 5. Friction narrowed each round: full API confusion → `add()` return value → `pop()`/`poll()` mix-up → resolved. Reps 2, Interval→7, next 2026-07-19 — the real retention test given the rocky start.
 - #133 Clone Graph (conf 2 fail → conf 5 → conf 3 → conf 5 → conf 5) — two consecutive conf 5s post-dip, the up-and-down history looks resolved. Reps 4, Interval jumps to 34d, next 2026-08-13.
 - #347 Top K Frequent Elements (conf 2 fail → conf 5 → conf 5 → conf 5) — three clean passes post-fail; Stream sort mechanics fully consolidated. Reps 3, EF 2.44, Interval jumps to 16d, next 2026-07-24.
-- #200 Number of Islands — conf 4 pass on 06-26 (Reps 3→4, Interval 16→34, next 2026-07-30). Bounds bug persisting: forgot `grid.length-1` again in the OOB guard — same family as prior reviews. Aha arrives fast; off-by-one in bounds is the recurring impl trap. Write the guard line first before filling in the recursive body.
+- #200 Number of Islands — conf 4 pass on 06-26 (Reps 3→4, Interval 16→34). Bounds bug persisting at that point: forgot `grid.length-1` again in the OOB guard — same family as prior reviews. Conf 5 on 07-29 (a day early), Reps 4→5, EF 2.14→2.24, Interval 34→73, next 2026-10-10 — first clean pass with no reported friction, bounds trap looks resolved.
 - #5 Longest Palindromic Substring (conf 3 → conf 2 fail → conf 4 → conf 4 → conf 4) — fourth review, still conf 4, same friction: `startIndex = i - (len-1)/2` needed a nudge to derive. The `len/2` vs `(len-1)/2` distinction (even-length off-by-one) is the one thing that doesn't auto-surface. Reps 3→4, EF flat 2.14, Interval→32, next 2026-08-01. Bank the formula: even-length center falls between indices, so `(len-1)/2` corrects the undershoot.
 - #235 Lowest Common Ancestor of BST (conf 2 fail → conf 5 → conf 5 → conf 5 → conf 5) — fourth consecutive conf 5. BST split-point insight (compare both p.val/q.val to node.val, walk toward the side where they agree) fully consolidated. Reps 4, Interval jumps to 34d, next 2026-08-10.
 - #100 Same Tree — clicked on retry (conf 5); null checks first, then val, then recurse. Conf 5 again on 07-23 review, Reps 4→5, Interval jumps to 108d, next 2026-11-08 — fully consolidated.
@@ -227,6 +227,7 @@
 
 **2026-07-29**
 - #1 Two Sum: conf 5, Reps 4→5, EF 2.80→2.90, Interval 50→140, next 2026-12-16. Fifth solve overall, no fails ever recorded — hash map approach fully consolidated, very long horizon now.
+- #200 Number of Islands: conf 5, reviewed a day early. Reps 4→5, EF 2.14→2.24, Interval 34→73, next 2026-10-10. First clean pass with no bounds-guard friction reported — the recurring `grid.length-1` off-by-one looks resolved.
 
 **2026-07-23**
 - #100 Same Tree: conf 5, Reps 4→5, EF 2.58→2.68, Interval 42→108, next 2026-11-08. Null-checks-first-then-val-then-recurse pattern fully consolidated.
