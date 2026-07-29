@@ -10,6 +10,8 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
+| 2026-07-27 – 2026-08-02 | 1 | 3 | ⏳ in progress |
+| 2026-07-20 – 2026-07-26 | 1 | 3 | ❌ missed |
 | 2026-06-29 – 2026-07-05 | 1 | 3 | ⏳ in progress |
 | 2026-06-16 – 2026-06-22 | 3 | 3 | ✅ done |
 | 2026-06-09 – 2026-06-15 | 9 | 3 | ✅ done |
@@ -23,8 +25,8 @@
 ---
 
 ## Stats
-- Total solved: 36
-- Easy: 23 | Medium: 12 | Hard: 1
+- Total solved: 38
+- Easy: 24 | Medium: 13 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -34,6 +36,8 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-07-29 | 695 | Max Area of Island | Medium | Graphs | 1 | Conf 5, independent, no hints. Near-identical to #200 Number of Islands (flood-fill DFS) — track max area instead of count. Bridge problem flagged back on 2026-05-31, finally done. |
+| 2026-07-26 | 543 | Diameter of Binary Tree | Easy | Trees | many | Conf 2 fail originally; needed a lot of help. Retried independently 3 days later (07-29), conf 5. Aha: post-order DFS — at each node, diameter candidate = leftHeight + rightHeight, tracked via a separate max; return 1+max(left,right) height upward to the caller. |
 | 2026-07-02 | 703 | Kth Largest Element in a Stream | Easy | Heap / Priority Queue | many | Conf 2 fail; first exposure to `PriorityQueue`. Mixed up `poll()`/`peek()`/`offer()` (Queue API) with `pop()`/`push()` (Deque API) — PriorityQueue only has the former. Core heap-size-k logic not yet confirmed solid. |
 | 2026-06-20 | 338 | Counting Bits | Easy | Bit Manipulation | many | Conf 1 fail; spent several hours to understand. Canonical relation: `dp[i] = dp[i >> 1] + (i & 1)` — popcount(i) builds on popcount(i>>1) plus whether the lowest bit is set. |
 | 2026-06-16 | 704 | Binary Search | Easy | Binary Search | 2 | Conf 4; minor bugs self-fixed. Base template: `while(l<=r)`, `mid=(l+r)/2`, move `l=mid+1` or `r=mid-1`, return mid if found / -1 if not. |
@@ -86,6 +90,8 @@
 | 242 | Valid Anagram | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-06-15 | 4 | 2.48 | 42 | 2026-07-27 | 0 | 0 |
+| 543 | Diameter of Binary Tree | 2026-07-29 | 1 | 2.28 | 3 | 2026-08-01 | 0 | 0 |
+| 695 | Max Area of Island | 2026-07-29 | 1 | 2.60 | 3 | 2026-08-01 | 0 | 0 |
 | 5 | Longest Palindromic Substring | 2026-06-30 | 4 | 2.14 | 32 | 2026-08-01 | 0 | 0 |
 | 33 | Search in Rotated Sorted Array | 2026-06-24 | 4 | 2.56 | 42 | 2026-08-05 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
@@ -147,11 +153,11 @@
 | Stack | 7 | 2 | **5** | 2026-06-15 | 0 | 🔥 urgent |
 | Binary Search | 7 | 4 | **3** | 2026-06-16 | 0 | 🔥 urgent |
 | Linked List | 10 | 4 | **6** | 2026-06-16 | 0 | 🔥 urgent |
-| Trees | 12 | 7 | **5** | 2026-06-09 | 0 | 🔥 urgent |
+| Trees | 12 | 8 | **4** | 2026-07-26 | 0 | 🔥 urgent |
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
 | Heap / Priority Queue | 7 | 1 | **6** | 2026-07-02 | 0 | 🔥 urgent |
 | Backtracking | 8 | 0 | **8** | never | — | 🔥 urgent |
-| Graphs | 10 | 2 | **8** | 2026-06-12 | 0 | 🔥 urgent |
+| Graphs | 10 | 3 | **7** | 2026-07-29 | 0 | 🔥 urgent |
 | Dynamic Programming | 12 | 1 | **11** | 2026-05-27 | 0 | ⬇️ low (deprioritized) |
 | Greedy | 8 | 0 | **8** | never | — | 🔥 urgent |
 | Intervals | 5 | 0 | **5** | never | — | 🔥 urgent |
@@ -170,11 +176,11 @@
 | Stack | 2 | Valid Parentheses ✓, Min Stack ✓ |
 | Binary Search | 4 | Find Minimum in Rotated Sorted Array ✓, Search in Rotated Sorted Array ✓, Search Insert Position ✓, Binary Search ✓ |
 | Linked List | 4 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓, Middle of Linked List ✓ |
-| Trees | 7 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓, Validate Binary Search Tree ✓ |
+| Trees | 8 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓, Validate Binary Search Tree ✓, Diameter of Binary Tree ✓ |
 | Tries | 0 | Not started |
 | Heap / Priority Queue | 1 | Kth Largest Element in a Stream ✓ (first heap problem, PriorityQueue Queue-vs-Deque API confusion) |
 | Backtracking | 0 | Not started |
-| Graphs | 2 | Number of Islands ✓ (flood-fill DFS), Clone Graph ✓ |
+| Graphs | 3 | Number of Islands ✓ (flood-fill DFS), Clone Graph ✓, Max Area of Island ✓ |
 | Dynamic Programming | 1 | Longest Palindromic Substring ✓ (expand-around-center) |
 | Greedy | 0 | Not started |
 | Intervals | 0 | Not started |
@@ -229,6 +235,8 @@
 - #1 Two Sum: conf 5, Reps 4→5, EF 2.80→2.90, Interval 50→140, next 2026-12-16. Fifth solve overall, no fails ever recorded — hash map approach fully consolidated, very long horizon now.
 - #200 Number of Islands: conf 5, reviewed a day early. Reps 4→5, EF 2.14→2.24, Interval 34→73, next 2026-10-10. First clean pass with no bounds-guard friction reported — the recurring `grid.length-1` off-by-one looks resolved.
 - #20 Valid Parentheses: conf 4, Reps 4→5, EF flat 2.54, Interval 39→99, next 2026-11-05. Still a pass, but a new trap this round — pushed to the stack in the wrong place in the loop sequence.
+- #543 Diameter of Binary Tree: **new problem** (Trees 7→8, Gap 5→4). Originally attempted 07-26, conf 2 fail needing a lot of help. Retried independently 07-29, conf 5. SR entry: fail then tight-retry pass, Reps 0→1, EF 2.50→2.18→2.28, next 2026-08-01 — this next review is the real retention test given how rocky the start was.
+- #695 Max Area of Island: **new problem** (Graphs 2→3, Gap 8→7). Conf 5, fully independent, no hints — leaned directly on the #200 Number of Islands flood-fill template, just swapped the count increment for a running max of recursive area. Bridge problem flagged back on 2026-05-31 for exactly this purpose. New SR entry: Reps 0→1, EF 2.60, next 2026-08-01.
 
 **2026-07-23**
 - #100 Same Tree: conf 5, Reps 4→5, EF 2.58→2.68, Interval 42→108, next 2026-11-08. Null-checks-first-then-val-then-recurse pattern fully consolidated.
