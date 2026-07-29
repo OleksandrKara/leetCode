@@ -80,7 +80,6 @@
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
 | 155 | Min Stack | 2026-06-26 | 3 | 2.32 | 16 | 2026-07-12 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-07-12 | 2 | 1.96 | 7 | 2026-07-19 | 0 | 0 |
-| 20 | Valid Parentheses | 2026-06-11 | 4 | 2.54 | 39 | 2026-07-20 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-07-20 | 1 | 1.96 | 3 | 2026-07-23 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-07-08 | 3 | 2.44 | 16 | 2026-07-24 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-07-01 | 4 | 2.02 | 25 | 2026-07-26 | 0 | 0 |
@@ -111,6 +110,7 @@
 | 98 | Validate Binary Search Tree | 2026-07-10 | 5 | 2.56 | 98 | 2026-10-16 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-07-20 | 5 | 2.42 | 90 | 2026-10-18 | 0 | 0 |
 | 206 | Reverse Linked List | 2026-07-23 | 5 | 2.56 | 103 | 2026-11-03 | 0 | 0 |
+| 20 | Valid Parentheses | 2026-07-29 | 5 | 2.54 | 99 | 2026-11-05 | 0 | 0 |
 | 100 | Same Tree | 2026-07-23 | 5 | 2.68 | 108 | 2026-11-08 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-07-10 | 6 | 2.34 | 143 | 2026-11-30 | 0 | 0 |
 | 1 | Two Sum | 2026-07-29 | 5 | 2.90 | 140 | 2026-12-16 | 0 | 0 |
@@ -199,7 +199,7 @@
 - #155 Min Stack (conf 3 → conf 5 → conf 3 borderline) — second review 06-26 slipped back to conf 3; forgot a condition (pattern not yet automatic despite clicking on first review). Reps 2→3, EF 2.46→2.32, Interval→16, next 2026-07-12. Watch whether this stabilizes or keeps sliding.
 - #141 Linked List Cycle (conf 5 ×3) — three clean reviews, but all three used Set-based detection (recursion+set this time, iterative+set before that), never the canonical fast/slow two-pointer (Floyd's). Same gap as #876 Middle of Linked List — comfortable with the O(n)-space workaround, hasn't drilled the O(1) two-pointer technique on either problem yet.
 - #876 Middle of Linked List — four reviews, four O(n)-space approaches: HashSet (solve), unknown (2nd review), ArrayList (3rd review 06-26), HashMap (4th review 07-20, 4 days late). Fast/slow pointer still never attempted despite three separate flags. This is no longer a one-off gap — it's a consistent avoidance pattern. **Recommend a dedicated bridge rep before the next scheduled review (2026-09-14): re-solve #876 same-day using only fast/slow, no map/set/list allowed, to force the O(1) technique before the long interval makes it easy to skip again.**
-- #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern
+- #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern. Conf 4 on 07-29 (Reps 4→5, EF flat 2.54, Interval 39→99, next 2026-11-05): new specific trap — pushed to the stack in the wrong spot within the loop (mechanics right, sequencing off). Worth double-checking push-before-check-vs-after ordering next review.
 - #15 3Sum (conf 2 fail → conf 4 → conf 4 → conf 5 → conf 5) — four clean reviews in a row, two straight conf 5s. The while-vs-if duplicate-skip bug appears fully resolved. Reps 4, Interval jumps to 34d, next 2026-08-13.
 - #102 Binary Tree Level Order Traversal (conf 2 fail → conf 4 → conf 5 → conf 5) — third conf 5 in a row. `dfs(node, level, map)` signature + LinkedHashMap pattern fully consolidated. Reps 4, Interval jumps to 38d, next 2026-08-14.
 - #191 Number of 1 Bits (conf 3 → conf 2 fail → conf 2 fail → conf 5 → conf 5 → conf 5 → conf 5) — fourth consecutive conf 5. `n & 1` / `n >>>= 1` fully locked in. Reps 4, Interval jumps to 28d, next 2026-08-09.
@@ -228,6 +228,7 @@
 **2026-07-29**
 - #1 Two Sum: conf 5, Reps 4→5, EF 2.80→2.90, Interval 50→140, next 2026-12-16. Fifth solve overall, no fails ever recorded — hash map approach fully consolidated, very long horizon now.
 - #200 Number of Islands: conf 5, reviewed a day early. Reps 4→5, EF 2.14→2.24, Interval 34→73, next 2026-10-10. First clean pass with no bounds-guard friction reported — the recurring `grid.length-1` off-by-one looks resolved.
+- #20 Valid Parentheses: conf 4, Reps 4→5, EF flat 2.54, Interval 39→99, next 2026-11-05. Still a pass, but a new trap this round — pushed to the stack in the wrong place in the loop sequence.
 
 **2026-07-23**
 - #100 Same Tree: conf 5, Reps 4→5, EF 2.58→2.68, Interval 42→108, next 2026-11-08. Null-checks-first-then-val-then-recurse pattern fully consolidated.
