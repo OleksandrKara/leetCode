@@ -84,7 +84,6 @@
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
 | 155 | Min Stack | 2026-06-26 | 3 | 2.32 | 16 | 2026-07-12 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-07-12 | 2 | 1.96 | 7 | 2026-07-19 | 0 | 0 |
-| 121 | Best Time to Buy and Sell Stock | 2026-07-20 | 1 | 1.96 | 3 | 2026-07-23 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-07-08 | 3 | 2.44 | 16 | 2026-07-24 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-07-01 | 4 | 2.02 | 25 | 2026-07-26 | 0 | 0 |
 | 242 | Valid Anagram | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
@@ -93,6 +92,7 @@
 | 543 | Diameter of Binary Tree | 2026-07-29 | 1 | 2.28 | 3 | 2026-08-01 | 0 | 0 |
 | 695 | Max Area of Island | 2026-07-29 | 1 | 2.60 | 3 | 2026-08-01 | 0 | 0 |
 | 5 | Longest Palindromic Substring | 2026-06-30 | 4 | 2.14 | 32 | 2026-08-01 | 0 | 0 |
+| 121 | Best Time to Buy and Sell Stock | 2026-07-30 | 1 | 2.06 | 3 | 2026-08-02 | 0 | 0 |
 | 33 | Search in Rotated Sorted Array | 2026-06-24 | 4 | 2.56 | 42 | 2026-08-05 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-07-12 | 4 | 2.12 | 28 | 2026-08-09 | 0 | 0 |
@@ -216,7 +216,7 @@
 - #33 Search in Rotated Sorted Array (conf 3 → conf 4) — aha immediate: find sorted half first. Two traps: use `l < r` not `l != r`; use `l = mid + 1` not `l = mid` (infinite loop otherwise). HashSet workaround for -1 case is unnecessary — just `return -1` after the while loop exits.
 - #153 Find Minimum in Rotated Sorted Array (conf 4 stable → conf 5 → conf 5) — two consecutive conf 5s (07-09, 07-10). Recurring trap historically: `mid = left + (right - left) / 2` not `mid = left`. Reps 6, Interval jumps to 143d, next 2026-11-30 — very long horizon now, worth a sanity check whether the trap resurfaces at that gap.
 - #128 Longest Consecutive Sequence — two traps: iterate mySet not nums (duplicates → O(n²)), guard checks start not end of sequence
-- #121 Best Time to Buy and Sell Stock (conf 3×2 → conf 4 → conf 2 fail → conf 5 → conf 5, decayed) — 07-15 review missed by 5 days; lateness decay (`ratio≈2.67`) reset pre-grade Reps 1→0 before grading, so this conf 5 only advances Reps 0→1 rather than 1→2. Trick held up despite the gap. Trap: `r++` must be outside the if/else. One-pass aha: if prices[r] < prices[l], found cheaper buy → move l; else compute profit. r always advances.
+- #121 Best Time to Buy and Sell Stock (conf 3×2 → conf 4 → conf 2 fail → conf 5 → conf 5, decayed → conf 5, decayed again) — this problem keeps passing clean every time it's actually attempted, but keeps slipping past its short interval before that happens: 07-20 review was 5 days late (decay, Reps 1→0), 07-30 review was 7 days late against a 3-day interval (`ratio≈3.33`, decay again Reps 1→0). Two consecutive decayed-but-passing reviews — the trick itself is not the problem, the review cadence is. Trap: `r++` must be outside the if/else. One-pass aha: if prices[r] < prices[l], found cheaper buy → move l; else compute profit. r always advances.
 - #3 Longest Substring Without Repeating Characters (conf 2 fail → conf 4 → conf 5 → conf 5 → conf 5) — four consecutive passes, three clean conf 5s in a row. Sliding window + hashmap bookkeeping fully consolidated. Reps now 4, Interval jumps to 25d (2026-07-26), EF recovering at 2.02.
 
 ---
@@ -230,6 +230,9 @@
 ---
 
 ## Session Notes
+
+**2026-07-30**
+- #121 Best Time to Buy and Sell Stock: conf 5, but 7 days late against a 3d interval triggered lateness decay again (Reps 1→0 pre-grade, second decay in a row). Reps 0→1, EF 1.96→2.06, Interval 3→3, next 2026-08-02. One-pass trick held up again — the recurring issue is review timing, not retention.
 
 **2026-07-29**
 - #1 Two Sum: conf 5, Reps 4→5, EF 2.80→2.90, Interval 50→140, next 2026-12-16. Fifth solve overall, no fails ever recorded — hash map approach fully consolidated, very long horizon now.
