@@ -84,13 +84,13 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 155 | Min Stack | 2026-06-26 | 3 | 2.32 | 16 | 2026-07-12 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-07-12 | 2 | 1.96 | 7 | 2026-07-19 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-07-08 | 3 | 2.44 | 16 | 2026-07-24 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-07-01 | 4 | 2.02 | 25 | 2026-07-26 | 0 | 0 |
 | 242 | Valid Anagram | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-06-15 | 4 | 2.48 | 42 | 2026-07-27 | 0 | 0 |
+| 155 | Min Stack | 2026-07-31 | 0 | 2.00 | 1 | 2026-08-01 | 1 | 0 |
 | 875 | Koko Eating Bananas | 2026-07-30 | 0 | 1.86 | 1 | 2026-07-31 | 2 | 0 |
 | 543 | Diameter of Binary Tree | 2026-07-29 | 1 | 2.28 | 3 | 2026-08-01 | 0 | 0 |
 | 695 | Max Area of Island | 2026-07-29 | 1 | 2.60 | 3 | 2026-08-01 | 0 | 0 |
@@ -206,7 +206,7 @@
 - #49 Group Anagrams — clicked on retry (conf 5); sorted char key + computeIfAbsent pattern locked in
 - #21 Merge Two Sorted Lists — clicked on retry (conf 5); dummy node pattern locked in
 - #572 Subtree of Another Tree (conf 4) — recurring trap: returned isSameTree instead of isSubtree in recursive call; had to check past submission
-- #155 Min Stack (conf 3 → conf 5 → conf 3 borderline) — second review 06-26 slipped back to conf 3; forgot a condition (pattern not yet automatic despite clicking on first review). Reps 2→3, EF 2.46→2.32, Interval→16, next 2026-07-12. Watch whether this stabilizes or keeps sliding.
+- #155 Min Stack (conf 3 → conf 5 → conf 3 borderline → conf 2 fail) — 19 days late (lateness decay dropped pre-grade Reps 3→2), then a clean fail — couldn't find an approach at all, not just a shaky recall. First real regression on this problem after two soft wobbles. Fails 0→1, Reps→0, EF 2.32→2.00, Interval→1, next 2026-08-01 (tight retry — check whether the auxiliary min-stack idea needs a full re-derivation).
 - #141 Linked List Cycle (conf 5 ×3) — three clean reviews, but all three used Set-based detection (recursion+set this time, iterative+set before that), never the canonical fast/slow two-pointer (Floyd's). Same gap as #876 Middle of Linked List — comfortable with the O(n)-space workaround, hasn't drilled the O(1) two-pointer technique on either problem yet.
 - #876 Middle of Linked List — four reviews, four O(n)-space approaches: HashSet (solve), unknown (2nd review), ArrayList (3rd review 06-26), HashMap (4th review 07-20, 4 days late). Fast/slow pointer still never attempted despite three separate flags. This is no longer a one-off gap — it's a consistent avoidance pattern. **Recommend a dedicated bridge rep before the next scheduled review (2026-09-14): re-solve #876 same-day using only fast/slow, no map/set/list allowed, to force the O(1) technique before the long interval makes it easy to skip again.**
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern. Conf 4 on 07-29 (Reps 4→5, EF flat 2.54, Interval 39→99, next 2026-11-05): new specific trap — pushed to the stack in the wrong spot within the loop (mechanics right, sequencing off). Worth double-checking push-before-check-vs-after ordering next review.
@@ -236,6 +236,9 @@
 ---
 
 ## Session Notes
+
+**2026-07-31 (cont.)**
+- #155 Min Stack: conf 2, **fail** (19 days late, lateness decay dropped pre-grade Reps 3→2; then Fails 0→1, Reps→0, EF 2.32→2.00, Interval→1, next 2026-08-01). Couldn't find an approach independently — first hard regression after two soft wobbles (conf 3 borderline on 06-26). Tight retry tomorrow.
 
 **2026-07-31**
 - #415 Add Strings: **new problem** (Math 0→1, Gap 3→2 — first Math problem, pattern unlocked). Originally attempted 07-29, conf 2 fail needing help (first exposure). Retried independently 07-31, conf 5. SR entry: fail then pass, Reps 0→1, EF 2.50→2.18→2.28, next 2026-08-03.
