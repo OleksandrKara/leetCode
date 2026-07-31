@@ -10,7 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-07-27 – 2026-08-02 | 1 | 3 | ⏳ in progress |
+| 2026-07-27 – 2026-08-02 | 4 | 3 | ✅ done |
 | 2026-07-20 – 2026-07-26 | 1 | 3 | ❌ missed |
 | 2026-06-29 – 2026-07-05 | 1 | 3 | ⏳ in progress |
 | 2026-06-16 – 2026-06-22 | 3 | 3 | ✅ done |
@@ -25,8 +25,8 @@
 ---
 
 ## Stats
-- Total solved: 38
-- Easy: 24 | Medium: 13 | Hard: 1
+- Total solved: 40
+- Easy: 25 | Medium: 14 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -36,6 +36,8 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-07-29 | 875 | Koko Eating Bananas | Medium | Binary Search | many | Conf 2 fail; first exposure, needed a lot of help. Binary-search-on-the-answer pattern: search k (bananas/hr) over [1, max(piles)], feasibility check = sum(ceil(pile/k)) <= h, minimize k. Retried 07-30, still conf 2 — needed to check past solution. Two fails in a row; one more auto-parks. |
+| 2026-07-29 | 415 | Add Strings | Easy | Math | many | Conf 2 fail originally, needed help from someone (first exposure). Retried independently 2 days later (07-31), conf 5. Digit-by-digit addition from the end with carry, building the result then reversing (or prepending). |
 | 2026-07-29 | 695 | Max Area of Island | Medium | Graphs | 1 | Conf 5, independent, no hints. Near-identical to #200 Number of Islands (flood-fill DFS) — track max area instead of count. Bridge problem flagged back on 2026-05-31, finally done. |
 | 2026-07-26 | 543 | Diameter of Binary Tree | Easy | Trees | many | Conf 2 fail originally; needed a lot of help. Retried independently 3 days later (07-29), conf 5. Aha: post-order DFS — at each node, diameter candidate = leftHeight + rightHeight, tracked via a separate max; return 1+max(left,right) height upward to the caller. |
 | 2026-07-02 | 703 | Kth Largest Element in a Stream | Easy | Heap / Priority Queue | many | Conf 2 fail; first exposure to `PriorityQueue`. Mixed up `poll()`/`peek()`/`offer()` (Queue API) with `pop()`/`push()` (Deque API) — PriorityQueue only has the former. Core heap-size-k logic not yet confirmed solid. |
@@ -89,10 +91,12 @@
 | 242 | Valid Anagram | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-06-15 | 4 | 2.48 | 42 | 2026-07-27 | 0 | 0 |
+| 875 | Koko Eating Bananas | 2026-07-30 | 0 | 1.86 | 1 | 2026-07-31 | 2 | 0 |
 | 543 | Diameter of Binary Tree | 2026-07-29 | 1 | 2.28 | 3 | 2026-08-01 | 0 | 0 |
 | 695 | Max Area of Island | 2026-07-29 | 1 | 2.60 | 3 | 2026-08-01 | 0 | 0 |
 | 5 | Longest Palindromic Substring | 2026-06-30 | 4 | 2.14 | 32 | 2026-08-01 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-07-30 | 1 | 2.06 | 3 | 2026-08-02 | 0 | 0 |
+| 415 | Add Strings | 2026-07-31 | 1 | 2.28 | 3 | 2026-08-03 | 0 | 0 |
 | 33 | Search in Rotated Sorted Array | 2026-06-24 | 4 | 2.56 | 42 | 2026-08-05 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-07-12 | 4 | 2.12 | 28 | 2026-08-09 | 0 | 0 |
@@ -151,7 +155,7 @@
 | Two Pointers | 5 | 3 | **2** | 2026-06-11 | 0 | 🔥 urgent |
 | Sliding Window | 6 | 3 | **3** | 2026-06-11 | 0 | 🔥 urgent |
 | Stack | 7 | 2 | **5** | 2026-06-15 | 0 | 🔥 urgent |
-| Binary Search | 7 | 4 | **3** | 2026-06-16 | 0 | 🔥 urgent |
+| Binary Search | 7 | 5 | **2** | 2026-07-29 | 0 | 🔥 urgent |
 | Linked List | 10 | 4 | **6** | 2026-06-16 | 0 | 🔥 urgent |
 | Trees | 12 | 8 | **4** | 2026-07-26 | 0 | 🔥 urgent |
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
@@ -162,7 +166,7 @@
 | Greedy | 8 | 0 | **8** | never | — | 🔥 urgent |
 | Intervals | 5 | 0 | **5** | never | — | 🔥 urgent |
 | Bit Manipulation | 5 | 3 | **2** | 2026-06-20 | 0 | ⬇️ low (deprioritized) |
-| Math | 3 | 0 | **3** | never | — | 🔥 urgent |
+| Math | 3 | 1 | **2** | 2026-07-29 | 0 | 🔥 urgent |
 
 ---
 
@@ -174,7 +178,7 @@
 | Two Pointers | 3 | Valid Palindrome ✓, Container With Most Water ✓, 3Sum ✓ |
 | Sliding Window | 3 | Best Time to Buy and Sell Stock ✓, Longest Substring Without Repeating Characters ✓, Moving Average from Data Stream ✓ |
 | Stack | 2 | Valid Parentheses ✓, Min Stack ✓ |
-| Binary Search | 4 | Find Minimum in Rotated Sorted Array ✓, Search in Rotated Sorted Array ✓, Search Insert Position ✓, Binary Search ✓ |
+| Binary Search | 5 | Find Minimum in Rotated Sorted Array ✓, Search in Rotated Sorted Array ✓, Search Insert Position ✓, Binary Search ✓, Koko Eating Bananas ✓ (binary-search-on-answer) |
 | Linked List | 4 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓, Middle of Linked List ✓ |
 | Trees | 8 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓, Validate Binary Search Tree ✓, Diameter of Binary Tree ✓ |
 | Tries | 0 | Not started |
@@ -185,7 +189,7 @@
 | Greedy | 0 | Not started |
 | Intervals | 0 | Not started |
 | Bit Manipulation | 3 | Number of 1 Bits ✓, Missing Number ✓, Counting Bits ✓ |
-| Math | 0 | Not started |
+| Math | 1 | Add Strings ✓ (digit-by-digit addition with carry) |
 
 ---
 
@@ -221,6 +225,8 @@
 
 ---
 
+- #875 Koko Eating Bananas (conf 2 fail → conf 2 fail) — two consecutive fails, one more triggers auto-park. First exposure to binary-search-on-the-answer (search the feasibility space, not the array) — pattern not yet internalized; second attempt needed to check the past submission rather than re-derive. Fails=2, tight retry due 2026-07-31 (today) — this review decides whether it parks.
+
 ## Requested Problems
 *(Problems from interviews or specific areas to practice — prioritize these in upcoming sessions)*
 
@@ -230,6 +236,10 @@
 ---
 
 ## Session Notes
+
+**2026-07-31**
+- #415 Add Strings: **new problem** (Math 0→1, Gap 3→2 — first Math problem, pattern unlocked). Originally attempted 07-29, conf 2 fail needing help (first exposure). Retried independently 07-31, conf 5. SR entry: fail then pass, Reps 0→1, EF 2.50→2.18→2.28, next 2026-08-03.
+- #875 Koko Eating Bananas: **new problem** (Binary Search 4→5, Gap 3→2). Backfilled timeline: original attempt 07-29 conf 2 fail (first exposure to binary-search-on-answer, needed a lot of help); second attempt 07-30 conf 2, still a fail (needed to check past solution). Fails 0→1→2 — one more fail auto-parks. Tight retry due today, 2026-07-31.
 
 **2026-07-30**
 - #121 Best Time to Buy and Sell Stock: conf 5, but 7 days late against a 3d interval triggered lateness decay again (Reps 1→0 pre-grade, second decay in a row). Reps 0→1, EF 1.96→2.06, Interval 3→3, next 2026-08-02. One-pass trick held up again — the recurring issue is review timing, not retention.
