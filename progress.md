@@ -91,12 +91,12 @@
 | 125 | Valid Palindrome | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-06-15 | 4 | 2.48 | 42 | 2026-07-27 | 0 | 0 |
 | 155 | Min Stack | 2026-07-31 | 0 | 2.00 | 1 | 2026-08-01 | 1 | 0 |
-| 875 | Koko Eating Bananas | 2026-07-30 | 0 | 1.86 | 1 | 2026-07-31 | 2 | 0 |
 | 543 | Diameter of Binary Tree | 2026-07-29 | 1 | 2.28 | 3 | 2026-08-01 | 0 | 0 |
 | 695 | Max Area of Island | 2026-07-29 | 1 | 2.60 | 3 | 2026-08-01 | 0 | 0 |
 | 5 | Longest Palindromic Substring | 2026-06-30 | 4 | 2.14 | 32 | 2026-08-01 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-07-30 | 1 | 2.06 | 3 | 2026-08-02 | 0 | 0 |
 | 415 | Add Strings | 2026-07-31 | 1 | 2.28 | 3 | 2026-08-03 | 0 | 0 |
+| 875 | Koko Eating Bananas | 2026-08-04 | 1 | 1.96 | 3 | 2026-08-07 | 0 | 0 |
 | 33 | Search in Rotated Sorted Array | 2026-06-24 | 4 | 2.56 | 42 | 2026-08-05 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-07-12 | 4 | 2.12 | 28 | 2026-08-09 | 0 | 0 |
@@ -225,7 +225,7 @@
 
 ---
 
-- #875 Koko Eating Bananas (conf 2 fail → conf 2 fail) — two consecutive fails, one more triggers auto-park. First exposure to binary-search-on-the-answer (search the feasibility space, not the array) — pattern not yet internalized; second attempt needed to check the past submission rather than re-derive. Fails=2, tight retry due 2026-07-31 (today) — this review decides whether it parks.
+- #875 Koko Eating Bananas (conf 2 fail → conf 2 fail → conf 5) — saved right at the park threshold. Binary-search-on-the-answer (search the feasibility space over k, not the array) finally clicked independently on the third attempt. Fails cleared 2→0, Reps 0→1, EF 1.86→1.96, Interval→3, next 2026-08-07 — that review is the real retention test given how rocky the first two attempts were.
 
 ## Requested Problems
 *(Problems from interviews or specific areas to practice — prioritize these in upcoming sessions)*
@@ -236,6 +236,9 @@
 ---
 
 ## Session Notes
+
+**2026-08-04**
+- #875 Koko Eating Bananas: conf 5, Fails cleared (2→0, saved right at the park threshold). Reps 0→1, EF 1.86→1.96, Interval→3, next 2026-08-07. Binary-search-on-the-answer clicked independently after two rocky attempts — 08-07 is the real retention test.
 
 **2026-07-31 (cont.)**
 - #155 Min Stack: conf 2, **fail** (19 days late, lateness decay dropped pre-grade Reps 3→2; then Fails 0→1, Reps→0, EF 2.32→2.00, Interval→1, next 2026-08-01). Couldn't find an approach independently — first hard regression after two soft wobbles (conf 3 borderline on 06-26). Tight retry tomorrow.
