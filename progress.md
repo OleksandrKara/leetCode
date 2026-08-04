@@ -90,13 +90,13 @@
 | 242 | Valid Anagram | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-06-15 | 4 | 2.48 | 42 | 2026-07-27 | 0 | 0 |
-| 155 | Min Stack | 2026-07-31 | 0 | 2.00 | 1 | 2026-08-01 | 1 | 0 |
 | 543 | Diameter of Binary Tree | 2026-07-29 | 1 | 2.28 | 3 | 2026-08-01 | 0 | 0 |
 | 695 | Max Area of Island | 2026-07-29 | 1 | 2.60 | 3 | 2026-08-01 | 0 | 0 |
 | 5 | Longest Palindromic Substring | 2026-06-30 | 4 | 2.14 | 32 | 2026-08-01 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-07-30 | 1 | 2.06 | 3 | 2026-08-02 | 0 | 0 |
 | 415 | Add Strings | 2026-07-31 | 1 | 2.28 | 3 | 2026-08-03 | 0 | 0 |
 | 875 | Koko Eating Bananas | 2026-08-04 | 1 | 1.96 | 3 | 2026-08-07 | 0 | 0 |
+| 155 | Min Stack | 2026-08-04 | 1 | 2.10 | 3 | 2026-08-07 | 0 | 0 |
 | 33 | Search in Rotated Sorted Array | 2026-06-24 | 4 | 2.56 | 42 | 2026-08-05 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-07-12 | 4 | 2.12 | 28 | 2026-08-09 | 0 | 0 |
@@ -206,7 +206,7 @@
 - #49 Group Anagrams — clicked on retry (conf 5); sorted char key + computeIfAbsent pattern locked in
 - #21 Merge Two Sorted Lists — clicked on retry (conf 5); dummy node pattern locked in
 - #572 Subtree of Another Tree (conf 4) — recurring trap: returned isSameTree instead of isSubtree in recursive call; had to check past submission
-- #155 Min Stack (conf 3 → conf 5 → conf 3 borderline → conf 2 fail) — 19 days late (lateness decay dropped pre-grade Reps 3→2), then a clean fail — couldn't find an approach at all, not just a shaky recall. First real regression on this problem after two soft wobbles. Fails 0→1, Reps→0, EF 2.32→2.00, Interval→1, next 2026-08-01 (tight retry — check whether the auxiliary min-stack idea needs a full re-derivation).
+- #155 Min Stack (conf 3 → conf 5 → conf 3 borderline → conf 2 fail → conf 5) — clean recovery on the tight retry. Fails cleared 1→0, Reps 0→1, EF 2.00→2.10, Interval→3, next 2026-08-07. The auxiliary min-stack idea came back fine once revisited — 08-07 is the real test of whether this sticks or slides again.
 - #141 Linked List Cycle (conf 5 ×3) — three clean reviews, but all three used Set-based detection (recursion+set this time, iterative+set before that), never the canonical fast/slow two-pointer (Floyd's). Same gap as #876 Middle of Linked List — comfortable with the O(n)-space workaround, hasn't drilled the O(1) two-pointer technique on either problem yet.
 - #876 Middle of Linked List — four reviews, four O(n)-space approaches: HashSet (solve), unknown (2nd review), ArrayList (3rd review 06-26), HashMap (4th review 07-20, 4 days late). Fast/slow pointer still never attempted despite three separate flags. This is no longer a one-off gap — it's a consistent avoidance pattern. **Recommend a dedicated bridge rep before the next scheduled review (2026-09-14): re-solve #876 same-day using only fast/slow, no map/set/list allowed, to force the O(1) technique before the long interval makes it easy to skip again.**
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern. Conf 4 on 07-29 (Reps 4→5, EF flat 2.54, Interval 39→99, next 2026-11-05): new specific trap — pushed to the stack in the wrong spot within the loop (mechanics right, sequencing off). Worth double-checking push-before-check-vs-after ordering next review.
@@ -239,6 +239,7 @@
 
 **2026-08-04**
 - #875 Koko Eating Bananas: conf 5, Fails cleared (2→0, saved right at the park threshold). Reps 0→1, EF 1.86→1.96, Interval→3, next 2026-08-07. Binary-search-on-the-answer clicked independently after two rocky attempts — 08-07 is the real retention test.
+- #155 Min Stack: conf 5, Fails cleared (1→0), Reps 0→1, EF 2.00→2.10, Interval→3, next 2026-08-07. Clean recovery on the tight retry after last week's hard fail.
 
 **2026-07-31 (cont.)**
 - #155 Min Stack: conf 2, **fail** (19 days late, lateness decay dropped pre-grade Reps 3→2; then Fails 0→1, Reps→0, EF 2.32→2.00, Interval→1, next 2026-08-01). Couldn't find an approach independently — first hard regression after two soft wobbles (conf 3 borderline on 06-26). Tight retry tomorrow.
