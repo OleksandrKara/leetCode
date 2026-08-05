@@ -10,6 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
+| 2026-08-03 – 2026-08-09 | 1 | 3 | ⏳ in progress |
 | 2026-07-27 – 2026-08-02 | 4 | 3 | ✅ done |
 | 2026-07-20 – 2026-07-26 | 1 | 3 | ❌ missed |
 | 2026-06-29 – 2026-07-05 | 1 | 3 | ⏳ in progress |
@@ -25,8 +26,8 @@
 ---
 
 ## Stats
-- Total solved: 40
-- Easy: 25 | Medium: 14 | Hard: 1
+- Total solved: 41
+- Easy: 25 | Medium: 15 | Hard: 1
 - Tracker active since: 2026-05-01
 
 ---
@@ -36,6 +37,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-08-05 | 146 | LRU Cache | Medium | Design | many | Conf 2; needed mentor help. First Design-category problem — new bucket added to Pattern Targets/Category Coverage. Core structure: doubly linked list (O(1) add/remove at ends) + HashMap<key, node> for O(1) lookup; move-to-front on get/put, evict from the tail when over capacity. |
 | 2026-07-29 | 875 | Koko Eating Bananas | Medium | Binary Search | many | Conf 2 fail; first exposure, needed a lot of help. Binary-search-on-the-answer pattern: search k (bananas/hr) over [1, max(piles)], feasibility check = sum(ceil(pile/k)) <= h, minimize k. Retried 07-30, still conf 2 — needed to check past solution. Two fails in a row; one more auto-parks. |
 | 2026-07-29 | 415 | Add Strings | Easy | Math | many | Conf 2 fail originally, needed help from someone (first exposure). Retried independently 2 days later (07-31), conf 5. Digit-by-digit addition from the end with carry, building the result then reversing (or prepending). |
 | 2026-07-29 | 695 | Max Area of Island | Medium | Graphs | 1 | Conf 5, independent, no hints. Near-identical to #200 Number of Islands (flood-fill DFS) — track max area instead of count. Bridge problem flagged back on 2026-05-31, finally done. |
@@ -95,6 +97,7 @@
 | 5 | Longest Palindromic Substring | 2026-06-30 | 4 | 2.14 | 32 | 2026-08-01 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-07-30 | 1 | 2.06 | 3 | 2026-08-02 | 0 | 0 |
 | 415 | Add Strings | 2026-07-31 | 1 | 2.28 | 3 | 2026-08-03 | 0 | 0 |
+| 146 | LRU Cache | 2026-08-05 | 0 | 2.18 | 1 | 2026-08-06 | 1 | 0 |
 | 875 | Koko Eating Bananas | 2026-08-04 | 1 | 1.96 | 3 | 2026-08-07 | 0 | 0 |
 | 155 | Min Stack | 2026-08-04 | 1 | 2.10 | 3 | 2026-08-07 | 0 | 0 |
 | 33 | Search in Rotated Sorted Array | 2026-06-24 | 4 | 2.56 | 42 | 2026-08-05 | 0 | 0 |
@@ -167,6 +170,7 @@
 | Intervals | 5 | 0 | **5** | never | — | 🔥 urgent |
 | Bit Manipulation | 5 | 3 | **2** | 2026-06-20 | 0 | ⬇️ low (deprioritized) |
 | Math | 3 | 1 | **2** | 2026-07-29 | 0 | 🔥 urgent |
+| Design | 3 | 1 | **2** | 2026-08-05 | 0 | 🔥 urgent |
 
 ---
 
@@ -190,6 +194,7 @@
 | Intervals | 0 | Not started |
 | Bit Manipulation | 3 | Number of 1 Bits ✓, Missing Number ✓, Counting Bits ✓ |
 | Math | 1 | Add Strings ✓ (digit-by-digit addition with carry) |
+| Design | 1 | LRU Cache ✓ (needed mentor help; doubly linked list + hashmap) |
 
 ---
 
@@ -236,6 +241,9 @@
 ---
 
 ## Session Notes
+
+**2026-08-05**
+- #146 LRU Cache: **new problem** — first entry in a newly added **Design** category (Target 3, Solved 0→1, Gap 3→2). Conf 2, needed mentor help. Core structure: doubly linked list (O(1) add/remove at both ends) + HashMap<key,node> for O(1) lookup, move-to-front on get/put, evict from the tail on overflow. SR entry: Fails 0→1, Reps 0, EF 2.50→2.18, Interval→1, tight retry tomorrow 2026-08-06.
 
 **2026-08-04**
 - #875 Koko Eating Bananas: conf 5, Fails cleared (2→0, saved right at the park threshold). Reps 0→1, EF 1.86→1.96, Interval→3, next 2026-08-07. Binary-search-on-the-answer clicked independently after two rocky attempts — 08-07 is the real retention test.
