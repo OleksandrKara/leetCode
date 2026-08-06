@@ -97,11 +97,11 @@
 | 5 | Longest Palindromic Substring | 2026-06-30 | 4 | 2.14 | 32 | 2026-08-01 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-07-30 | 1 | 2.06 | 3 | 2026-08-02 | 0 | 0 |
 | 415 | Add Strings | 2026-07-31 | 1 | 2.28 | 3 | 2026-08-03 | 0 | 0 |
-| 146 | LRU Cache | 2026-08-05 | 0 | 2.18 | 1 | 2026-08-06 | 1 | 0 |
-| 875 | Koko Eating Bananas | 2026-08-04 | 1 | 1.96 | 3 | 2026-08-07 | 0 | 0 |
-| 155 | Min Stack | 2026-08-04 | 1 | 2.10 | 3 | 2026-08-07 | 0 | 0 |
 | 33 | Search in Rotated Sorted Array | 2026-06-24 | 4 | 2.56 | 42 | 2026-08-05 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
+| 875 | Koko Eating Bananas | 2026-08-04 | 1 | 1.96 | 3 | 2026-08-07 | 0 | 0 |
+| 155 | Min Stack | 2026-08-04 | 1 | 2.10 | 3 | 2026-08-07 | 0 | 0 |
+| 146 | LRU Cache | 2026-08-05 | 1 | 2.04 | 3 | 2026-08-08 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-07-12 | 4 | 2.12 | 28 | 2026-08-09 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-07-07 | 4 | 2.36 | 34 | 2026-08-10 | 0 | 0 |
 | 15 | 3Sum | 2026-07-10 | 4 | 2.38 | 34 | 2026-08-13 | 0 | 0 |
@@ -231,6 +231,7 @@
 ---
 
 - #875 Koko Eating Bananas (conf 2 fail → conf 2 fail → conf 5) — saved right at the park threshold. Binary-search-on-the-answer (search the feasibility space over k, not the array) finally clicked independently on the third attempt. Fails cleared 2→0, Reps 0→1, EF 1.86→1.96, Interval→3, next 2026-08-07 — that review is the real retention test given how rocky the first two attempts were.
+- #146 LRU Cache (conf 2 fail → conf 3, needed ChatGPT help) — still not independent after two attempts same day. Two specific bugs on the second try: (1) forgot to link head↔tail in the constructor; (2) in `put`'s eviction branch, called `map.remove(tail.prev.key)` *after* already unlinking `tail.prev`, so the key was already gone — fix is to remove from the map before unlinking the node (read-then-delete, never delete-then-read the same reference). Fails cleared 1→0, Reps 0→1, EF 2.18→2.04, Interval→3, next 2026-08-08 — that review needs to be independent, no outside help, to actually trust the pattern.
 
 ## Requested Problems
 *(Problems from interviews or specific areas to practice — prioritize these in upcoming sessions)*
@@ -244,6 +245,7 @@
 
 **2026-08-05**
 - #146 LRU Cache: **new problem** — first entry in a newly added **Design** category (Target 3, Solved 0→1, Gap 3→2). Conf 2, needed mentor help. Core structure: doubly linked list (O(1) add/remove at both ends) + HashMap<key,node> for O(1) lookup, move-to-front on get/put, evict from the tail on overflow. SR entry: Fails 0→1, Reps 0, EF 2.50→2.18, Interval→1, tight retry tomorrow 2026-08-06.
+- #146 LRU Cache: same-day retry, conf 3 (needed ChatGPT help again). Two bugs: missing head↔tail link in constructor; evicted from the map after already unlinking the tail node instead of before. Fails cleared, Reps 0→1, EF 2.18→2.04, Interval→3, next 2026-08-08.
 
 **2026-08-04**
 - #875 Koko Eating Bananas: conf 5, Fails cleared (2→0, saved right at the park threshold). Reps 0→1, EF 1.86→1.96, Interval→3, next 2026-08-07. Binary-search-on-the-answer clicked independently after two rocky attempts — 08-07 is the real retention test.
