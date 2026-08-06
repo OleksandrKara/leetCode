@@ -86,7 +86,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 703 | Kth Largest Element in a Stream | 2026-07-12 | 2 | 1.96 | 7 | 2026-07-19 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-07-08 | 3 | 2.44 | 16 | 2026-07-24 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-07-01 | 4 | 2.02 | 25 | 2026-07-26 | 0 | 0 |
 | 242 | Valid Anagram | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
@@ -97,6 +96,7 @@
 | 5 | Longest Palindromic Substring | 2026-06-30 | 4 | 2.14 | 32 | 2026-08-01 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-07-30 | 1 | 2.06 | 3 | 2026-08-02 | 0 | 0 |
 | 415 | Add Strings | 2026-07-31 | 1 | 2.28 | 3 | 2026-08-03 | 0 | 0 |
+| 703 | Kth Largest Element in a Stream | 2026-08-05 | 0 | 1.64 | 1 | 2026-08-06 | 1 | 0 |
 | 33 | Search in Rotated Sorted Array | 2026-06-24 | 4 | 2.56 | 42 | 2026-08-05 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
 | 875 | Koko Eating Bananas | 2026-08-04 | 1 | 1.96 | 3 | 2026-08-07 | 0 | 0 |
@@ -201,7 +201,7 @@
 ## Weak Spots Summary
 *(use this to prioritize new problems — fills in as you go)*
 
-- #703 Kth Largest Element in a Stream (conf 2 fail → conf 2 fail → conf 4 → conf 5) — first clean conf 5. Friction narrowed each round: full API confusion → `add()` return value → `pop()`/`poll()` mix-up → resolved. Reps 2, Interval→7, next 2026-07-19 — the real retention test given the rocky start.
+- #703 Kth Largest Element in a Stream (conf 2 fail → conf 2 fail → conf 4 → conf 5 → conf 2 fail) — the 07-19 retention test failed, but 17 days late (lateness decay dropped pre-grade Reps 2→1 before the fail reset it to 0). Needed to check the past submission again — can't yet tell if this is genuine regression or just a long-gap forgetting effect; the tight retry tomorrow (2026-08-06) is the real signal. Fails 0→1, EF 1.96→1.64, Interval→1.
 - #133 Clone Graph (conf 2 fail → conf 5 → conf 3 → conf 5 → conf 5) — two consecutive conf 5s post-dip, the up-and-down history looks resolved. Reps 4, Interval jumps to 34d, next 2026-08-13.
 - #347 Top K Frequent Elements (conf 2 fail → conf 5 → conf 5 → conf 5) — three clean passes post-fail; Stream sort mechanics fully consolidated. Reps 3, EF 2.44, Interval jumps to 16d, next 2026-07-24.
 - #200 Number of Islands — conf 4 pass on 06-26 (Reps 3→4, Interval 16→34). Bounds bug persisting at that point: forgot `grid.length-1` again in the OOB guard — same family as prior reviews. Conf 5 on 07-29 (a day early), Reps 4→5, EF 2.14→2.24, Interval 34→73, next 2026-10-10 — first clean pass with no reported friction, bounds trap looks resolved.
@@ -246,6 +246,7 @@
 **2026-08-05**
 - #146 LRU Cache: **new problem** — first entry in a newly added **Design** category (Target 3, Solved 0→1, Gap 3→2). Conf 2, needed mentor help. Core structure: doubly linked list (O(1) add/remove at both ends) + HashMap<key,node> for O(1) lookup, move-to-front on get/put, evict from the tail on overflow. SR entry: Fails 0→1, Reps 0, EF 2.50→2.18, Interval→1, tight retry tomorrow 2026-08-06.
 - #146 LRU Cache: same-day retry, conf 3 (needed ChatGPT help again). Two bugs: missing head↔tail link in constructor; evicted from the map after already unlinking the tail node instead of before. Fails cleared, Reps 0→1, EF 2.18→2.04, Interval→3, next 2026-08-08.
+- #703 Kth Largest Element in a Stream: conf 2, **fail** (17 days late; lateness decay dropped pre-grade Reps 2→1, then the fail reset it fully). Needed to check the past submission. Fails 0→1, Reps→0, EF 1.96→1.64, Interval→1, next 2026-08-06 — tight retry, real signal on whether this is a genuine regression or just a long-gap effect.
 
 **2026-08-04**
 - #875 Koko Eating Bananas: conf 5, Fails cleared (2→0, saved right at the park threshold). Reps 0→1, EF 1.86→1.96, Interval→3, next 2026-08-07. Binary-search-on-the-answer clicked independently after two rocky attempts — 08-07 is the real retention test.
