@@ -96,12 +96,12 @@
 | 5 | Longest Palindromic Substring | 2026-06-30 | 4 | 2.14 | 32 | 2026-08-01 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-07-30 | 1 | 2.06 | 3 | 2026-08-02 | 0 | 0 |
 | 415 | Add Strings | 2026-07-31 | 1 | 2.28 | 3 | 2026-08-03 | 0 | 0 |
-| 703 | Kth Largest Element in a Stream | 2026-08-05 | 0 | 1.64 | 1 | 2026-08-06 | 1 | 0 |
 | 33 | Search in Rotated Sorted Array | 2026-06-24 | 4 | 2.56 | 42 | 2026-08-05 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
 | 875 | Koko Eating Bananas | 2026-08-04 | 1 | 1.96 | 3 | 2026-08-07 | 0 | 0 |
 | 155 | Min Stack | 2026-08-04 | 1 | 2.10 | 3 | 2026-08-07 | 0 | 0 |
 | 146 | LRU Cache | 2026-08-05 | 1 | 2.04 | 3 | 2026-08-08 | 0 | 0 |
+| 703 | Kth Largest Element in a Stream | 2026-08-07 | 1 | 1.74 | 3 | 2026-08-10 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-07-12 | 4 | 2.12 | 28 | 2026-08-09 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-07-07 | 4 | 2.36 | 34 | 2026-08-10 | 0 | 0 |
 | 15 | 3Sum | 2026-07-10 | 4 | 2.38 | 34 | 2026-08-13 | 0 | 0 |
@@ -201,7 +201,7 @@
 ## Weak Spots Summary
 *(use this to prioritize new problems — fills in as you go)*
 
-- #703 Kth Largest Element in a Stream (conf 2 fail → conf 2 fail → conf 4 → conf 5 → conf 2 fail) — the 07-19 retention test failed, but 17 days late (lateness decay dropped pre-grade Reps 2→1 before the fail reset it to 0). Needed to check the past submission again — can't yet tell if this is genuine regression or just a long-gap forgetting effect; the tight retry tomorrow (2026-08-06) is the real signal. Fails 0→1, EF 1.96→1.64, Interval→1.
+- #703 Kth Largest Element in a Stream (conf 2 fail → conf 2 fail → conf 4 → conf 5 → conf 2 fail → conf 5) — missed the 08-06 tight retry by a day, but the 08-07 retry landed clean. Fails cleared 1→0, Reps 0→1, EF 1.64→1.74, Interval→3, next 2026-08-10. Looks like the 08-05 fail was a long-gap forgetting effect, not a genuine regression — 08-10 confirms either way.
 - #133 Clone Graph (conf 2 fail → conf 5 → conf 3 → conf 5 → conf 5) — two consecutive conf 5s post-dip, the up-and-down history looks resolved. Reps 4, Interval jumps to 34d, next 2026-08-13.
 - #347 Top K Frequent Elements (conf 2 fail → conf 5 → conf 5 → conf 5) — three clean passes post-fail; Stream sort mechanics fully consolidated. Reps 3, EF 2.44, Interval jumps to 16d, next 2026-07-24.
 - #200 Number of Islands — conf 4 pass on 06-26 (Reps 3→4, Interval 16→34). Bounds bug persisting at that point: forgot `grid.length-1` again in the OOB guard — same family as prior reviews. Conf 5 on 07-29 (a day early), Reps 4→5, EF 2.14→2.24, Interval 34→73, next 2026-10-10 — first clean pass with no reported friction, bounds trap looks resolved.
@@ -242,6 +242,9 @@
 ---
 
 ## Session Notes
+
+**2026-08-07**
+- #703 Kth Largest Element in a Stream: conf 5, Fails cleared (1→0). Reps 0→1, EF 1.64→1.74, Interval→3, next 2026-08-10. Bounced back clean after missing the tight retry by a day — the 08-05 fail looks like a long-gap effect rather than a real regression.
 
 **2026-08-05**
 - #146 LRU Cache: **new problem** — first entry in a newly added **Design** category (Target 3, Solved 0→1, Gap 3→2). Conf 2, needed mentor help. Core structure: doubly linked list (O(1) add/remove at both ends) + HashMap<key,node> for O(1) lookup, move-to-front on get/put, evict from the tail on overflow. SR entry: Fails 0→1, Reps 0, EF 2.50→2.18, Interval→1, tight retry tomorrow 2026-08-06.
