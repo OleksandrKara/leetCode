@@ -90,7 +90,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 347 | Top K Frequent Elements | 2026-07-08 | 3 | 2.44 | 16 | 2026-07-24 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-07-01 | 4 | 2.02 | 25 | 2026-07-26 | 0 | 0 |
 | 242 | Valid Anagram | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
@@ -124,6 +123,7 @@
 | 572 | Subtree of Another Tree | 2026-07-08 | 5 | 2.24 | 62 | 2026-09-08 | 0 | 0 |
 | 704 | Binary Search | 2026-07-20 | 4 | 2.80 | 51 | 2026-09-09 | 0 | 0 |
 | 876 | Middle of Linked List | 2026-07-20 | 4 | 2.90 | 56 | 2026-09-14 | 0 | 0 |
+| 347 | Top K Frequent Elements | 2026-08-11 | 3 | 2.54 | 39 | 2026-09-19 | 0 | 0 |
 | 200 | Number of Islands | 2026-07-29 | 5 | 2.24 | 73 | 2026-10-10 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-07-15 | 5 | 2.52 | 90 | 2026-10-13 | 0 | 0 |
 | 98 | Validate Binary Search Tree | 2026-07-10 | 5 | 2.56 | 98 | 2026-10-16 | 0 | 0 |
@@ -210,7 +210,7 @@
 
 - #703 Kth Largest Element in a Stream (conf 2 fail → conf 2 fail → conf 4 → conf 5 → conf 2 fail → conf 5) — missed the 08-06 tight retry by a day, but the 08-07 retry landed clean. Fails cleared 1→0, Reps 0→1, EF 1.64→1.74, Interval→3, next 2026-08-10. Looks like the 08-05 fail was a long-gap forgetting effect, not a genuine regression — 08-10 confirms either way.
 - #133 Clone Graph (conf 2 fail → conf 5 → conf 3 → conf 5 → conf 5) — two consecutive conf 5s post-dip, the up-and-down history looks resolved. Reps 4, Interval jumps to 34d, next 2026-08-13.
-- #347 Top K Frequent Elements (conf 2 fail → conf 5 → conf 5 → conf 5) — three clean passes post-fail; Stream sort mechanics fully consolidated. Reps 3, EF 2.44, Interval jumps to 16d, next 2026-07-24.
+- #347 Top K Frequent Elements (conf 2 fail → conf 5 → conf 5 → conf 5 → conf 5) — 18 days late (lateness decay dropped pre-grade Reps 3→2), then a clean pass anyway. Stream sort mechanics held up despite the long gap. Reps 2→3, EF 2.54, Interval jumps to 39d, next 2026-09-19.
 - #200 Number of Islands — conf 4 pass on 06-26 (Reps 3→4, Interval 16→34). Bounds bug persisting at that point: forgot `grid.length-1` again in the OOB guard — same family as prior reviews. Conf 5 on 07-29 (a day early), Reps 4→5, EF 2.14→2.24, Interval 34→73, next 2026-10-10 — first clean pass with no reported friction, bounds trap looks resolved.
 - #5 Longest Palindromic Substring (conf 3 → conf 2 fail → conf 4 → conf 4 → conf 4) — fourth review, still conf 4, same friction: `startIndex = i - (len-1)/2` needed a nudge to derive. The `len/2` vs `(len-1)/2` distinction (even-length off-by-one) is the one thing that doesn't auto-surface. Reps 3→4, EF flat 2.14, Interval→32, next 2026-08-01. Bank the formula: even-length center falls between indices, so `(len-1)/2` corrects the undershoot.
 - #235 Lowest Common Ancestor of BST (conf 2 fail → conf 5 → conf 5 → conf 5 → conf 5) — fourth consecutive conf 5. BST split-point insight (compare both p.val/q.val to node.val, walk toward the side where they agree) fully consolidated. Reps 4, Interval jumps to 34d, next 2026-08-10.
@@ -253,6 +253,7 @@
 **2026-08-11 (cont.)**
 - #33 Search in Rotated Sorted Array: conf 5, Reps 4→5, EF 2.56→2.66, Interval 42→108, next 2026-11-27. Very long horizon now — fully consolidated.
 - #1669 Merge In Between Linked Lists: **new problem** (Linked List 4→5, Gap 6→5). Conf 3, 1 attempt, minor mentor help. Find node at index a-1 and node at index b+1, splice: `nodeA.next = list2Head`, walk to list2's tail, `tail.next = nodeB`. New SR entry: Reps 0→1, EF 2.36, next 2026-08-14.
+- #347 Top K Frequent Elements: conf 5, 18 days late (lateness decay dropped pre-grade Reps 3→2). Reps 2→3, EF 2.44→2.54, Interval→39, next 2026-09-19. Held up clean despite the long gap.
 
 **2026-08-11**
 - #23 Merge k Sorted Lists: **new problem** (Heap/Priority Queue 1→2, Gap 6→5). Conf 3, 2 attempts, needed mentor help. Min-heap of size k holding each list's current head; pop smallest, append to result, push its `.next` if non-null; repeat until heap empty — O(n log k). New SR entry: Reps 0→1, EF 2.50→2.36, next 2026-08-14.
