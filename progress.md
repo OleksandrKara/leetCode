@@ -99,7 +99,6 @@
 | 5 | Longest Palindromic Substring | 2026-06-30 | 4 | 2.14 | 32 | 2026-08-01 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-07-30 | 1 | 2.06 | 3 | 2026-08-02 | 0 | 0 |
 | 415 | Add Strings | 2026-07-31 | 1 | 2.28 | 3 | 2026-08-03 | 0 | 0 |
-| 33 | Search in Rotated Sorted Array | 2026-06-24 | 4 | 2.56 | 42 | 2026-08-05 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
 | 875 | Koko Eating Bananas | 2026-08-04 | 1 | 1.96 | 3 | 2026-08-07 | 0 | 0 |
 | 155 | Min Stack | 2026-08-04 | 1 | 2.10 | 3 | 2026-08-07 | 0 | 0 |
@@ -130,6 +129,7 @@
 | 206 | Reverse Linked List | 2026-07-23 | 5 | 2.56 | 103 | 2026-11-03 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-07-29 | 5 | 2.54 | 99 | 2026-11-05 | 0 | 0 |
 | 100 | Same Tree | 2026-07-23 | 5 | 2.68 | 108 | 2026-11-08 | 0 | 0 |
+| 33 | Search in Rotated Sorted Array | 2026-08-11 | 5 | 2.66 | 108 | 2026-11-27 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-07-10 | 6 | 2.34 | 143 | 2026-11-30 | 0 | 0 |
 | 1 | Two Sum | 2026-07-29 | 5 | 2.90 | 140 | 2026-12-16 | 0 | 0 |
 
@@ -247,6 +247,9 @@
 ---
 
 ## Session Notes
+
+**2026-08-11 (cont.)**
+- #33 Search in Rotated Sorted Array: conf 5, Reps 4→5, EF 2.56→2.66, Interval 42→108, next 2026-11-27. Very long horizon now — fully consolidated.
 
 **2026-08-11**
 - #23 Merge k Sorted Lists: **new problem** (Heap/Priority Queue 1→2, Gap 6→5). Conf 3, 2 attempts, needed mentor help. Min-heap of size k holding each list's current head; pop smallest, append to result, push its `.next` if non-null; repeat until heap empty — O(n log k). New SR entry: Reps 0→1, EF 2.50→2.36, next 2026-08-14.
