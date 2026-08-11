@@ -10,7 +10,8 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-08-03 – 2026-08-09 | 2 | 3 | ⏳ in progress |
+| 2026-08-10 – 2026-08-16 | 1 | 3 | ⏳ in progress |
+| 2026-08-03 – 2026-08-09 | 2 | 3 | ❌ missed |
 | 2026-07-27 – 2026-08-02 | 4 | 3 | ✅ done |
 | 2026-07-20 – 2026-07-26 | 1 | 3 | ❌ missed |
 | 2026-06-29 – 2026-07-05 | 1 | 3 | ⏳ in progress |
@@ -26,8 +27,8 @@
 ---
 
 ## Stats
-- Total solved: 42
-- Easy: 25 | Medium: 16 | Hard: 1
+- Total solved: 43
+- Easy: 25 | Medium: 16 | Hard: 2
 - Tracker active since: 2026-05-01
 
 ---
@@ -37,6 +38,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-08-11 | 23 | Merge k Sorted Lists | Hard | Heap / Priority Queue | 2 | Conf 3; needed mentor help. Min-heap of size k holding the current head of each list; pop the smallest, append to result, push its `.next` if non-null; repeat until heap empty. O(n log k). |
 | 2026-08-08 | 735 | Asteroid Collision | Medium | Stack | 1 | Conf 4, some hints needed. Monotonic stack: push right-movers; on a left-mover, pop-and-compare while top is a smaller right-mover (collision, smaller explodes), stop if top is a bigger right-mover (current explodes) or equal (both explode), push if stack empty or top is also a left-mover. |
 | 2026-08-05 | 146 | LRU Cache | Medium | Design | many | Conf 2; needed mentor help. First Design-category problem — new bucket added to Pattern Targets/Category Coverage. Core structure: doubly linked list (O(1) add/remove at ends) + HashMap<key, node> for O(1) lookup; move-to-front on get/put, evict from the tail when over capacity. |
 | 2026-07-29 | 875 | Koko Eating Bananas | Medium | Binary Search | many | Conf 2 fail; first exposure, needed a lot of help. Binary-search-on-the-answer pattern: search k (bananas/hr) over [1, max(piles)], feasibility check = sum(ceil(pile/k)) <= h, minimize k. Retried 07-30, still conf 2 — needed to check past solution. Two fails in a row; one more auto-parks. |
@@ -103,6 +105,7 @@
 | 155 | Min Stack | 2026-08-04 | 1 | 2.10 | 3 | 2026-08-07 | 0 | 0 |
 | 146 | LRU Cache | 2026-08-05 | 1 | 2.04 | 3 | 2026-08-08 | 0 | 0 |
 | 735 | Asteroid Collision | 2026-08-08 | 1 | 2.50 | 3 | 2026-08-11 | 0 | 0 |
+| 23 | Merge k Sorted Lists | 2026-08-11 | 1 | 2.36 | 3 | 2026-08-14 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-08-07 | 1 | 1.74 | 3 | 2026-08-10 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-07-12 | 4 | 2.12 | 28 | 2026-08-09 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-07-07 | 4 | 2.36 | 34 | 2026-08-10 | 0 | 0 |
@@ -164,7 +167,7 @@
 | Linked List | 10 | 4 | **6** | 2026-06-16 | 0 | 🔥 urgent |
 | Trees | 12 | 8 | **4** | 2026-07-26 | 0 | 🔥 urgent |
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
-| Heap / Priority Queue | 7 | 1 | **6** | 2026-07-02 | 0 | 🔥 urgent |
+| Heap / Priority Queue | 7 | 2 | **5** | 2026-08-11 | 0 | 🔥 urgent |
 | Backtracking | 8 | 0 | **8** | never | — | 🔥 urgent |
 | Graphs | 10 | 3 | **7** | 2026-07-29 | 0 | 🔥 urgent |
 | Dynamic Programming | 12 | 1 | **11** | 2026-05-27 | 0 | ⬇️ low (deprioritized) |
@@ -188,7 +191,7 @@
 | Linked List | 4 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓, Middle of Linked List ✓ |
 | Trees | 8 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓, Validate Binary Search Tree ✓, Diameter of Binary Tree ✓ |
 | Tries | 0 | Not started |
-| Heap / Priority Queue | 1 | Kth Largest Element in a Stream ✓ (first heap problem, PriorityQueue Queue-vs-Deque API confusion) |
+| Heap / Priority Queue | 2 | Kth Largest Element in a Stream ✓ (first heap problem, PriorityQueue Queue-vs-Deque API confusion), Merge k Sorted Lists ✓ |
 | Backtracking | 0 | Not started |
 | Graphs | 3 | Number of Islands ✓ (flood-fill DFS), Clone Graph ✓, Max Area of Island ✓ |
 | Dynamic Programming | 1 | Longest Palindromic Substring ✓ (expand-around-center) |
@@ -244,6 +247,9 @@
 ---
 
 ## Session Notes
+
+**2026-08-11**
+- #23 Merge k Sorted Lists: **new problem** (Heap/Priority Queue 1→2, Gap 6→5). Conf 3, 2 attempts, needed mentor help. Min-heap of size k holding each list's current head; pop smallest, append to result, push its `.next` if non-null; repeat until heap empty — O(n log k). New SR entry: Reps 0→1, EF 2.50→2.36, next 2026-08-14.
 
 **2026-08-08**
 - #735 Asteroid Collision: **new problem** (Stack 2→3, Gap 5→4). Conf 4, 1 attempt, some hints needed. First monotonic-stack problem — push right-movers, on a left-mover pop-and-compare against smaller right-movers (they explode), stop on a bigger right-mover (current explodes) or equal (both explode), push if stack empty or top is also a left-mover. New SR entry: Reps 0→1, EF 2.50, next 2026-08-11.
