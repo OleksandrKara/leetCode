@@ -10,7 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-08-10 – 2026-08-16 | 1 | 3 | ⏳ in progress |
+| 2026-08-10 – 2026-08-16 | 2 | 3 | ⏳ in progress |
 | 2026-08-03 – 2026-08-09 | 2 | 3 | ❌ missed |
 | 2026-07-27 – 2026-08-02 | 4 | 3 | ✅ done |
 | 2026-07-20 – 2026-07-26 | 1 | 3 | ❌ missed |
@@ -27,8 +27,8 @@
 ---
 
 ## Stats
-- Total solved: 43
-- Easy: 25 | Medium: 16 | Hard: 2
+- Total solved: 44
+- Easy: 25 | Medium: 17 | Hard: 2
 - Tracker active since: 2026-05-01
 
 ---
@@ -38,6 +38,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-08-11 | 1669 | Merge In Between Linked Lists | Medium | Linked List | 1 | Conf 3; minor help from mentor. Find node at index a-1 and node at index b+1 by walking pointers, splice list2 in between: `nodeA.next = list2Head`, walk to list2's tail, `tail.next = nodeB`. |
 | 2026-08-11 | 23 | Merge k Sorted Lists | Hard | Heap / Priority Queue | 2 | Conf 3; needed mentor help. Min-heap of size k holding the current head of each list; pop the smallest, append to result, push its `.next` if non-null; repeat until heap empty. O(n log k). |
 | 2026-08-08 | 735 | Asteroid Collision | Medium | Stack | 1 | Conf 4, some hints needed. Monotonic stack: push right-movers; on a left-mover, pop-and-compare while top is a smaller right-mover (collision, smaller explodes), stop if top is a bigger right-mover (current explodes) or equal (both explode), push if stack empty or top is also a left-mover. |
 | 2026-08-05 | 146 | LRU Cache | Medium | Design | many | Conf 2; needed mentor help. First Design-category problem — new bucket added to Pattern Targets/Category Coverage. Core structure: doubly linked list (O(1) add/remove at ends) + HashMap<key, node> for O(1) lookup; move-to-front on get/put, evict from the tail when over capacity. |
@@ -105,6 +106,7 @@
 | 146 | LRU Cache | 2026-08-05 | 1 | 2.04 | 3 | 2026-08-08 | 0 | 0 |
 | 735 | Asteroid Collision | 2026-08-08 | 1 | 2.50 | 3 | 2026-08-11 | 0 | 0 |
 | 23 | Merge k Sorted Lists | 2026-08-11 | 1 | 2.36 | 3 | 2026-08-14 | 0 | 0 |
+| 1669 | Merge In Between Linked Lists | 2026-08-11 | 1 | 2.36 | 3 | 2026-08-14 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-08-07 | 1 | 1.74 | 3 | 2026-08-10 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-07-12 | 4 | 2.12 | 28 | 2026-08-09 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-07-07 | 4 | 2.36 | 34 | 2026-08-10 | 0 | 0 |
@@ -164,7 +166,7 @@
 | Sliding Window | 6 | 3 | **3** | 2026-06-11 | 0 | 🔥 urgent |
 | Stack | 7 | 3 | **4** | 2026-08-08 | 0 | 🔥 urgent |
 | Binary Search | 7 | 5 | **2** | 2026-07-29 | 0 | 🔥 urgent |
-| Linked List | 10 | 4 | **6** | 2026-06-16 | 0 | 🔥 urgent |
+| Linked List | 10 | 5 | **5** | 2026-08-11 | 0 | 🔥 urgent |
 | Trees | 12 | 8 | **4** | 2026-07-26 | 0 | 🔥 urgent |
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
 | Heap / Priority Queue | 7 | 2 | **5** | 2026-08-11 | 0 | 🔥 urgent |
@@ -188,7 +190,7 @@
 | Sliding Window | 3 | Best Time to Buy and Sell Stock ✓, Longest Substring Without Repeating Characters ✓, Moving Average from Data Stream ✓ |
 | Stack | 3 | Valid Parentheses ✓, Min Stack ✓, Asteroid Collision ✓ (monotonic stack) |
 | Binary Search | 5 | Find Minimum in Rotated Sorted Array ✓, Search in Rotated Sorted Array ✓, Search Insert Position ✓, Binary Search ✓, Koko Eating Bananas ✓ (binary-search-on-answer) |
-| Linked List | 4 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓, Middle of Linked List ✓ |
+| Linked List | 5 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓, Middle of Linked List ✓, Merge In Between Linked Lists ✓ |
 | Trees | 8 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓, Validate Binary Search Tree ✓, Diameter of Binary Tree ✓ |
 | Tries | 0 | Not started |
 | Heap / Priority Queue | 2 | Kth Largest Element in a Stream ✓ (first heap problem, PriorityQueue Queue-vs-Deque API confusion), Merge k Sorted Lists ✓ |
@@ -250,6 +252,7 @@
 
 **2026-08-11 (cont.)**
 - #33 Search in Rotated Sorted Array: conf 5, Reps 4→5, EF 2.56→2.66, Interval 42→108, next 2026-11-27. Very long horizon now — fully consolidated.
+- #1669 Merge In Between Linked Lists: **new problem** (Linked List 4→5, Gap 6→5). Conf 3, 1 attempt, minor mentor help. Find node at index a-1 and node at index b+1, splice: `nodeA.next = list2Head`, walk to list2's tail, `tail.next = nodeB`. New SR entry: Reps 0→1, EF 2.36, next 2026-08-14.
 
 **2026-08-11**
 - #23 Merge k Sorted Lists: **new problem** (Heap/Priority Queue 1→2, Gap 6→5). Conf 3, 2 attempts, needed mentor help. Min-heap of size k holding each list's current head; pop smallest, append to result, push its `.next` if non-null; repeat until heap empty — O(n log k). New SR entry: Reps 0→1, EF 2.50→2.36, next 2026-08-14.
