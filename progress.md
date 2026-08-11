@@ -90,7 +90,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 3 | Longest Substring Without Repeating Characters | 2026-07-01 | 4 | 2.02 | 25 | 2026-07-26 | 0 | 0 |
 | 242 | Valid Anagram | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-06-15 | 4 | 2.48 | 42 | 2026-07-27 | 0 | 0 |
@@ -124,6 +123,7 @@
 | 704 | Binary Search | 2026-07-20 | 4 | 2.80 | 51 | 2026-09-09 | 0 | 0 |
 | 876 | Middle of Linked List | 2026-07-20 | 4 | 2.90 | 56 | 2026-09-14 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-08-11 | 3 | 2.54 | 39 | 2026-09-19 | 0 | 0 |
+| 3 | Longest Substring Without Repeating Characters | 2026-08-11 | 5 | 2.12 | 51 | 2026-10-01 | 0 | 0 |
 | 200 | Number of Islands | 2026-07-29 | 5 | 2.24 | 73 | 2026-10-10 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-07-15 | 5 | 2.52 | 90 | 2026-10-13 | 0 | 0 |
 | 98 | Validate Binary Search Tree | 2026-07-10 | 5 | 2.56 | 98 | 2026-10-16 | 0 | 0 |
@@ -233,7 +233,7 @@
 - #153 Find Minimum in Rotated Sorted Array (conf 4 stable → conf 5 → conf 5) — two consecutive conf 5s (07-09, 07-10). Recurring trap historically: `mid = left + (right - left) / 2` not `mid = left`. Reps 6, Interval jumps to 143d, next 2026-11-30 — very long horizon now, worth a sanity check whether the trap resurfaces at that gap.
 - #128 Longest Consecutive Sequence — two traps: iterate mySet not nums (duplicates → O(n²)), guard checks start not end of sequence
 - #121 Best Time to Buy and Sell Stock (conf 3×2 → conf 4 → conf 2 fail → conf 5 → conf 5, decayed → conf 5, decayed again) — this problem keeps passing clean every time it's actually attempted, but keeps slipping past its short interval before that happens: 07-20 review was 5 days late (decay, Reps 1→0), 07-30 review was 7 days late against a 3-day interval (`ratio≈3.33`, decay again Reps 1→0). Two consecutive decayed-but-passing reviews — the trick itself is not the problem, the review cadence is. Trap: `r++` must be outside the if/else. One-pass aha: if prices[r] < prices[l], found cheaper buy → move l; else compute profit. r always advances.
-- #3 Longest Substring Without Repeating Characters (conf 2 fail → conf 4 → conf 5 → conf 5 → conf 5) — four consecutive passes, three clean conf 5s in a row. Sliding window + hashmap bookkeeping fully consolidated. Reps now 4, Interval jumps to 25d (2026-07-26), EF recovering at 2.02.
+- #3 Longest Substring Without Repeating Characters (conf 2 fail → conf 4 → conf 5 → conf 5 → conf 5 → conf 5) — fifth consecutive pass, fourth straight conf 5. Sliding window + hashmap bookkeeping fully consolidated. Reps 4→5, Interval jumps to 51d, next 2026-10-01, EF 2.12.
 
 ---
 
@@ -254,6 +254,7 @@
 - #33 Search in Rotated Sorted Array: conf 5, Reps 4→5, EF 2.56→2.66, Interval 42→108, next 2026-11-27. Very long horizon now — fully consolidated.
 - #1669 Merge In Between Linked Lists: **new problem** (Linked List 4→5, Gap 6→5). Conf 3, 1 attempt, minor mentor help. Find node at index a-1 and node at index b+1, splice: `nodeA.next = list2Head`, walk to list2's tail, `tail.next = nodeB`. New SR entry: Reps 0→1, EF 2.36, next 2026-08-14.
 - #347 Top K Frequent Elements: conf 5, 18 days late (lateness decay dropped pre-grade Reps 3→2). Reps 2→3, EF 2.44→2.54, Interval→39, next 2026-09-19. Held up clean despite the long gap.
+- #3 Longest Substring Without Repeating Characters: conf 5, Reps 4→5, EF 2.02→2.12, Interval 25→51, next 2026-10-01. Fourth straight conf 5 — fully consolidated.
 
 **2026-08-11**
 - #23 Merge k Sorted Lists: **new problem** (Heap/Priority Queue 1→2, Gap 6→5). Conf 3, 2 attempts, needed mentor help. Min-heap of size k holding each list's current head; pop smallest, append to result, push its `.next` if non-null; repeat until heap empty — O(n log k). New SR entry: Reps 0→1, EF 2.50→2.36, next 2026-08-14.
