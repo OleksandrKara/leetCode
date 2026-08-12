@@ -90,7 +90,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 125 | Valid Palindrome | 2026-06-06 | 4 | 2.80 | 50 | 2026-07-26 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-06-15 | 4 | 2.48 | 42 | 2026-07-27 | 0 | 0 |
 | 543 | Diameter of Binary Tree | 2026-07-29 | 1 | 2.28 | 3 | 2026-08-01 | 0 | 0 |
 | 695 | Max Area of Island | 2026-07-29 | 1 | 2.60 | 3 | 2026-08-01 | 0 | 0 |
@@ -134,6 +133,7 @@
 | 153 | Find Minimum in Rotated Sorted Array | 2026-07-10 | 6 | 2.34 | 143 | 2026-11-30 | 0 | 0 |
 | 1 | Two Sum | 2026-07-29 | 5 | 2.90 | 140 | 2026-12-16 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
+| 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
 
 ---
 
@@ -256,6 +256,7 @@
 - #347 Top K Frequent Elements: conf 5, 18 days late (lateness decay dropped pre-grade Reps 3→2). Reps 2→3, EF 2.44→2.54, Interval→39, next 2026-09-19. Held up clean despite the long gap.
 - #3 Longest Substring Without Repeating Characters: conf 5, Reps 4→5, EF 2.02→2.12, Interval 25→51, next 2026-10-01. Fourth straight conf 5 — fully consolidated.
 - #242 Valid Anagram: conf 5, Reps 4→5, EF 2.80→2.90, Interval 50→140, next 2026-12-29. Very long horizon now — fully consolidated, no fails ever recorded.
+- #125 Valid Palindrome: conf 5, Reps 4→5, EF 2.80→2.90, Interval 50→140, next 2026-12-30. Very long horizon now — fully consolidated, no fails ever recorded.
 
 **2026-08-11**
 - #23 Merge k Sorted Lists: **new problem** (Heap/Priority Queue 1→2, Gap 6→5). Conf 3, 2 attempts, needed mentor help. Min-heap of size k holding each list's current head; pop smallest, append to result, push its `.next` if non-null; repeat until heap empty — O(n log k). New SR entry: Reps 0→1, EF 2.50→2.36, next 2026-08-14.
