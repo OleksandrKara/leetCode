@@ -92,7 +92,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 21 | Merge Two Sorted Lists | 2026-06-15 | 4 | 2.48 | 42 | 2026-07-27 | 0 | 0 |
 | 543 | Diameter of Binary Tree | 2026-07-29 | 1 | 2.28 | 3 | 2026-08-01 | 0 | 0 |
 | 695 | Max Area of Island | 2026-07-29 | 1 | 2.60 | 3 | 2026-08-01 | 0 | 0 |
 | 5 | Longest Palindromic Substring | 2026-06-30 | 4 | 2.14 | 32 | 2026-08-01 | 0 | 0 |
@@ -133,6 +132,7 @@
 | 206 | Reverse Linked List | 2026-07-23 | 5 | 2.56 | 103 | 2026-11-03 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-07-29 | 5 | 2.54 | 99 | 2026-11-05 | 0 | 0 |
 | 100 | Same Tree | 2026-07-23 | 5 | 2.68 | 108 | 2026-11-08 | 0 | 0 |
+| 21 | Merge Two Sorted Lists | 2026-08-12 | 5 | 2.58 | 104 | 2026-11-24 | 0 | 0 |
 | 33 | Search in Rotated Sorted Array | 2026-08-11 | 5 | 2.66 | 108 | 2026-11-27 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-07-10 | 6 | 2.34 | 143 | 2026-11-30 | 0 | 0 |
 | 1 | Two Sum | 2026-07-29 | 5 | 2.90 | 140 | 2026-12-16 | 0 | 0 |
@@ -220,7 +220,7 @@
 - #235 Lowest Common Ancestor of BST (conf 2 fail → conf 5 → conf 5 → conf 5 → conf 5) — fourth consecutive conf 5. BST split-point insight (compare both p.val/q.val to node.val, walk toward the side where they agree) fully consolidated. Reps 4, Interval jumps to 34d, next 2026-08-10.
 - #100 Same Tree — clicked on retry (conf 5); null checks first, then val, then recurse. Conf 5 again on 07-23 review, Reps 4→5, Interval jumps to 108d, next 2026-11-08 — fully consolidated.
 - #49 Group Anagrams — clicked on retry (conf 5); sorted char key + computeIfAbsent pattern locked in
-- #21 Merge Two Sorted Lists — clicked on retry (conf 5); dummy node pattern locked in
+- #21 Merge Two Sorted Lists — clicked on retry (conf 5); dummy node pattern locked in. Conf 5 again on 08-12, Reps 4→5, Interval jumps to 104d, next 2026-11-24 — fully consolidated.
 - #572 Subtree of Another Tree (conf 4) — recurring trap: returned isSameTree instead of isSubtree in recursive call; had to check past submission
 - #155 Min Stack (conf 3 → conf 5 → conf 3 borderline → conf 2 fail → conf 5) — clean recovery on the tight retry. Fails cleared 1→0, Reps 0→1, EF 2.00→2.10, Interval→3, next 2026-08-07. The auxiliary min-stack idea came back fine once revisited — 08-07 is the real test of whether this sticks or slides again.
 - #141 Linked List Cycle (conf 5 ×3) — three clean reviews, but all three used Set-based detection (recursion+set this time, iterative+set before that), never the canonical fast/slow two-pointer (Floyd's). Same gap as #876 Middle of Linked List — comfortable with the O(n)-space workaround, hasn't drilled the O(1) two-pointer technique on either problem yet.
@@ -258,6 +258,7 @@
 - #125 Valid Palindrome: conf 5, Reps 4→5, EF 2.80→2.90, Interval 50→140, next 2026-12-30. Very long horizon now — fully consolidated, no fails ever recorded.
 - #129 Sum Root to Leaf Numbers: **new problem** (Trees 8→9, Gap 4→3). Conf 3, 1 attempt, needed hints — pattern felt unusual (carrying an accumulated running number down through recursion, rather than aggregating a value on the way back up). Aha: pass `curr = curr*10 + node.val` down the call; at a leaf, add `curr` to a running total. New SR entry: Reps 0→1, EF 2.36, next 2026-08-15.
 - #101 Symmetric Tree: **new problem** (Trees 9→10, Gap 3→2). Conf 2 fail, 2 attempts, needed ChatGPT help. Solved with BFS — queue pairs of nodes, compare each pair (both null OK, one null fails, val mismatch fails), enqueue (left.left,right.right) and (left.right,right.left) as the next pairs. New SR entry: Fails 0→1, Reps 0, EF 2.50→2.18, Interval→1, tight retry tomorrow 2026-08-13.
+- #21 Merge Two Sorted Lists: conf 5, Reps 4→5, EF 2.48→2.58, Interval 42→104, next 2026-11-24. Fully consolidated, long horizon now.
 
 **2026-08-11 (cont.)**
 - #33 Search in Rotated Sorted Array: conf 5, Reps 4→5, EF 2.56→2.66, Interval 42→108, next 2026-11-27. Very long horizon now — fully consolidated.
