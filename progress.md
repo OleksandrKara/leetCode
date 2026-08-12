@@ -10,7 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-08-10 – 2026-08-16 | 2 | 3 | ⏳ in progress |
+| 2026-08-10 – 2026-08-16 | 3 | 3 | ✅ done |
 | 2026-08-03 – 2026-08-09 | 2 | 3 | ❌ missed |
 | 2026-07-27 – 2026-08-02 | 4 | 3 | ✅ done |
 | 2026-07-20 – 2026-07-26 | 1 | 3 | ❌ missed |
@@ -27,8 +27,8 @@
 ---
 
 ## Stats
-- Total solved: 44
-- Easy: 25 | Medium: 17 | Hard: 2
+- Total solved: 45
+- Easy: 25 | Medium: 18 | Hard: 2
 - Tracker active since: 2026-05-01
 
 ---
@@ -38,6 +38,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-08-12 | 129 | Sum Root to Leaf Numbers | Medium | Trees | 1 | Conf 3, needed hints — pattern felt unusual (carrying an accumulated number down through recursion rather than just aggregating a value). DFS: pass `curr = curr*10 + node.val` down; at a leaf, add `curr` to a running total; internal nodes just recurse into children with the updated `curr`. |
 | 2026-08-11 | 1669 | Merge In Between Linked Lists | Medium | Linked List | 1 | Conf 3; minor help from mentor. Find node at index a-1 and node at index b+1 by walking pointers, splice list2 in between: `nodeA.next = list2Head`, walk to list2's tail, `tail.next = nodeB`. |
 | 2026-08-11 | 23 | Merge k Sorted Lists | Hard | Heap / Priority Queue | 2 | Conf 3; needed mentor help. Min-heap of size k holding the current head of each list; pop the smallest, append to result, push its `.next` if non-null; repeat until heap empty. O(n log k). |
 | 2026-08-08 | 735 | Asteroid Collision | Medium | Stack | 1 | Conf 4, some hints needed. Monotonic stack: push right-movers; on a left-mover, pop-and-compare while top is a smaller right-mover (collision, smaller explodes), stop if top is a bigger right-mover (current explodes) or equal (both explode), push if stack empty or top is also a left-mover. |
@@ -103,6 +104,7 @@
 | 735 | Asteroid Collision | 2026-08-08 | 1 | 2.50 | 3 | 2026-08-11 | 0 | 0 |
 | 23 | Merge k Sorted Lists | 2026-08-11 | 1 | 2.36 | 3 | 2026-08-14 | 0 | 0 |
 | 1669 | Merge In Between Linked Lists | 2026-08-11 | 1 | 2.36 | 3 | 2026-08-14 | 0 | 0 |
+| 129 | Sum Root to Leaf Numbers | 2026-08-12 | 1 | 2.36 | 3 | 2026-08-15 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-08-07 | 1 | 1.74 | 3 | 2026-08-10 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-07-12 | 4 | 2.12 | 28 | 2026-08-09 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-07-07 | 4 | 2.36 | 34 | 2026-08-10 | 0 | 0 |
@@ -167,7 +169,7 @@
 | Stack | 7 | 3 | **4** | 2026-08-08 | 0 | 🔥 urgent |
 | Binary Search | 7 | 5 | **2** | 2026-07-29 | 0 | 🔥 urgent |
 | Linked List | 10 | 5 | **5** | 2026-08-11 | 0 | 🔥 urgent |
-| Trees | 12 | 8 | **4** | 2026-07-26 | 0 | 🔥 urgent |
+| Trees | 12 | 9 | **3** | 2026-08-12 | 0 | 🔥 urgent |
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
 | Heap / Priority Queue | 7 | 2 | **5** | 2026-08-11 | 0 | 🔥 urgent |
 | Backtracking | 8 | 0 | **8** | never | — | 🔥 urgent |
@@ -191,7 +193,7 @@
 | Stack | 3 | Valid Parentheses ✓, Min Stack ✓, Asteroid Collision ✓ (monotonic stack) |
 | Binary Search | 5 | Find Minimum in Rotated Sorted Array ✓, Search in Rotated Sorted Array ✓, Search Insert Position ✓, Binary Search ✓, Koko Eating Bananas ✓ (binary-search-on-answer) |
 | Linked List | 5 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓, Middle of Linked List ✓, Merge In Between Linked Lists ✓ |
-| Trees | 8 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓, Validate Binary Search Tree ✓, Diameter of Binary Tree ✓ |
+| Trees | 9 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓, Validate Binary Search Tree ✓, Diameter of Binary Tree ✓, Sum Root to Leaf Numbers ✓ |
 | Tries | 0 | Not started |
 | Heap / Priority Queue | 2 | Kth Largest Element in a Stream ✓ (first heap problem, PriorityQueue Queue-vs-Deque API confusion), Merge k Sorted Lists ✓ |
 | Backtracking | 0 | Not started |
@@ -249,6 +251,10 @@
 ---
 
 ## Session Notes
+
+**2026-08-12**
+- #125 Valid Palindrome: conf 5, Reps 4→5, EF 2.80→2.90, Interval 50→140, next 2026-12-30. Very long horizon now — fully consolidated, no fails ever recorded.
+- #129 Sum Root to Leaf Numbers: **new problem** (Trees 8→9, Gap 4→3). Conf 3, 1 attempt, needed hints — pattern felt unusual (carrying an accumulated running number down through recursion, rather than aggregating a value on the way back up). Aha: pass `curr = curr*10 + node.val` down the call; at a leaf, add `curr` to a running total. New SR entry: Reps 0→1, EF 2.36, next 2026-08-15.
 
 **2026-08-11 (cont.)**
 - #33 Search in Rotated Sorted Array: conf 5, Reps 4→5, EF 2.56→2.66, Interval 42→108, next 2026-11-27. Very long horizon now — fully consolidated.
