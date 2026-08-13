@@ -92,7 +92,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 695 | Max Area of Island | 2026-07-29 | 1 | 2.60 | 3 | 2026-08-01 | 0 | 0 |
 | 5 | Longest Palindromic Substring | 2026-06-30 | 4 | 2.14 | 32 | 2026-08-01 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-07-30 | 1 | 2.06 | 3 | 2026-08-02 | 0 | 0 |
 | 415 | Add Strings | 2026-07-31 | 1 | 2.28 | 3 | 2026-08-03 | 0 | 0 |
@@ -106,6 +105,7 @@
 | 1669 | Merge In Between Linked Lists | 2026-08-11 | 1 | 2.36 | 3 | 2026-08-14 | 0 | 0 |
 | 543 | Diameter of Binary Tree | 2026-08-13 | 0 | 1.96 | 1 | 2026-08-14 | 1 | 0 |
 | 129 | Sum Root to Leaf Numbers | 2026-08-12 | 1 | 2.36 | 3 | 2026-08-15 | 0 | 0 |
+| 695 | Max Area of Island | 2026-08-13 | 1 | 2.70 | 3 | 2026-08-16 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-08-07 | 1 | 1.74 | 3 | 2026-08-10 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-07-12 | 4 | 2.12 | 28 | 2026-08-09 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-07-07 | 4 | 2.36 | 34 | 2026-08-10 | 0 | 0 |
@@ -257,6 +257,7 @@
 
 **2026-08-13**
 - #543 Diameter of Binary Tree: conf 2, **fail** (12 days late; lateness decay dropped pre-grade Reps 1→0, then the fail reset EF too). Completely forgot the approach — had to re-derive it by repeating Maximum Depth (#104) first. Fails 0→1, Reps→0, EF 2.28→1.96, Interval→1, next 2026-08-14. First real regression since the original fail.
+- #695 Max Area of Island: conf 5, 12 days late (lateness decay dropped pre-grade Reps 1→0). Reps 0→1, EF 2.60→2.70, Interval→3, next 2026-08-16. Held up clean despite the long gap — flood-fill-with-max-tracking pattern surviving well.
 
 **2026-08-12**
 - #125 Valid Palindrome: conf 5, Reps 4→5, EF 2.80→2.90, Interval 50→140, next 2026-12-30. Very long horizon now — fully consolidated, no fails ever recorded.
