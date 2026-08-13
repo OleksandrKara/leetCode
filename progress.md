@@ -92,7 +92,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 543 | Diameter of Binary Tree | 2026-07-29 | 1 | 2.28 | 3 | 2026-08-01 | 0 | 0 |
 | 695 | Max Area of Island | 2026-07-29 | 1 | 2.60 | 3 | 2026-08-01 | 0 | 0 |
 | 5 | Longest Palindromic Substring | 2026-06-30 | 4 | 2.14 | 32 | 2026-08-01 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-07-30 | 1 | 2.06 | 3 | 2026-08-02 | 0 | 0 |
@@ -105,6 +104,7 @@
 | 735 | Asteroid Collision | 2026-08-08 | 1 | 2.50 | 3 | 2026-08-11 | 0 | 0 |
 | 23 | Merge k Sorted Lists | 2026-08-11 | 1 | 2.36 | 3 | 2026-08-14 | 0 | 0 |
 | 1669 | Merge In Between Linked Lists | 2026-08-11 | 1 | 2.36 | 3 | 2026-08-14 | 0 | 0 |
+| 543 | Diameter of Binary Tree | 2026-08-13 | 0 | 1.96 | 1 | 2026-08-14 | 1 | 0 |
 | 129 | Sum Root to Leaf Numbers | 2026-08-12 | 1 | 2.36 | 3 | 2026-08-15 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-08-07 | 1 | 1.74 | 3 | 2026-08-10 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-07-12 | 4 | 2.12 | 28 | 2026-08-09 | 0 | 0 |
@@ -243,6 +243,7 @@
 
 - #875 Koko Eating Bananas (conf 2 fail → conf 2 fail → conf 5) — saved right at the park threshold. Binary-search-on-the-answer (search the feasibility space over k, not the array) finally clicked independently on the third attempt. Fails cleared 2→0, Reps 0→1, EF 1.86→1.96, Interval→3, next 2026-08-07 — that review is the real retention test given how rocky the first two attempts were.
 - #146 LRU Cache (conf 2 fail → conf 3, needed ChatGPT help) — still not independent after two attempts same day. Two specific bugs on the second try: (1) forgot to link head↔tail in the constructor; (2) in `put`'s eviction branch, called `map.remove(tail.prev.key)` *after* already unlinking `tail.prev`, so the key was already gone — fix is to remove from the map before unlinking the node (read-then-delete, never delete-then-read the same reference). Fails cleared 1→0, Reps 0→1, EF 2.18→2.04, Interval→3, next 2026-08-08 — that review needs to be independent, no outside help, to actually trust the pattern.
+- #543 Diameter of Binary Tree (conf 2 fail → conf 5 → conf 2 fail) — 12 days late (lateness decay dropped pre-grade Reps 1→0), then completely forgot the diameter-tracking approach; had to fall back to re-deriving from Maximum Depth (#104) first before the diameter piece came back. First real regression on this problem since the original fail. Fails 0→1, Reps→0, EF 2.28→1.96, Interval→1, tight retry tomorrow 2026-08-14 — re-derive the leftHeight+rightHeight-as-candidate insight from scratch rather than trying to recall it.
 
 ## Requested Problems
 *(Problems from interviews or specific areas to practice — prioritize these in upcoming sessions)*
@@ -253,6 +254,9 @@
 ---
 
 ## Session Notes
+
+**2026-08-13**
+- #543 Diameter of Binary Tree: conf 2, **fail** (12 days late; lateness decay dropped pre-grade Reps 1→0, then the fail reset EF too). Completely forgot the approach — had to re-derive it by repeating Maximum Depth (#104) first. Fails 0→1, Reps→0, EF 2.28→1.96, Interval→1, next 2026-08-14. First real regression since the original fail.
 
 **2026-08-12**
 - #125 Valid Palindrome: conf 5, Reps 4→5, EF 2.80→2.90, Interval 50→140, next 2026-12-30. Very long horizon now — fully consolidated, no fails ever recorded.
