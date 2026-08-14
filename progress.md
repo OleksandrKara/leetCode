@@ -99,13 +99,13 @@
 | 875 | Koko Eating Bananas | 2026-08-04 | 1 | 1.96 | 3 | 2026-08-07 | 0 | 0 |
 | 155 | Min Stack | 2026-08-04 | 1 | 2.10 | 3 | 2026-08-07 | 0 | 0 |
 | 146 | LRU Cache | 2026-08-05 | 1 | 2.04 | 3 | 2026-08-08 | 0 | 0 |
-| 101 | Symmetric Tree | 2026-08-12 | 0 | 2.18 | 1 | 2026-08-13 | 1 | 0 |
 | 735 | Asteroid Collision | 2026-08-08 | 1 | 2.50 | 3 | 2026-08-11 | 0 | 0 |
 | 23 | Merge k Sorted Lists | 2026-08-11 | 1 | 2.36 | 3 | 2026-08-14 | 0 | 0 |
 | 1669 | Merge In Between Linked Lists | 2026-08-11 | 1 | 2.36 | 3 | 2026-08-14 | 0 | 0 |
 | 543 | Diameter of Binary Tree | 2026-08-13 | 0 | 1.96 | 1 | 2026-08-14 | 1 | 0 |
 | 129 | Sum Root to Leaf Numbers | 2026-08-12 | 1 | 2.36 | 3 | 2026-08-15 | 0 | 0 |
 | 695 | Max Area of Island | 2026-08-13 | 1 | 2.70 | 3 | 2026-08-16 | 0 | 0 |
+| 101 | Symmetric Tree | 2026-08-14 | 1 | 2.04 | 3 | 2026-08-17 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-08-07 | 1 | 1.74 | 3 | 2026-08-10 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-07-12 | 4 | 2.12 | 28 | 2026-08-09 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-07-07 | 4 | 2.36 | 34 | 2026-08-10 | 0 | 0 |
@@ -254,6 +254,9 @@
 ---
 
 ## Session Notes
+
+**2026-08-14**
+- #101 Symmetric Tree: conf 3, Fails cleared (1→0). 1 day late (lateness decay had already zeroed pre-grade Reps, no change). Forgot to wrap `(left, right)` node pairs for the queue at first, but self-recovered — BFS-with-queue structure and comparison conditions came back correctly. Reps 0→1, EF 2.18→2.04, Interval→3, next 2026-08-17.
 
 **2026-08-13**
 - #543 Diameter of Binary Tree: conf 2, **fail** (12 days late; lateness decay dropped pre-grade Reps 1→0, then the fail reset EF too). Completely forgot the approach — had to re-derive it by repeating Maximum Depth (#104) first. Fails 0→1, Reps→0, EF 2.28→1.96, Interval→1, next 2026-08-14. First real regression since the original fail.
