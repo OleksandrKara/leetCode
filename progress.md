@@ -10,6 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
+| 2026-08-17 – 2026-08-23 | 1 | 3 | ⏳ in progress |
 | 2026-08-10 – 2026-08-16 | 4 | 3 | ✅ done |
 | 2026-08-03 – 2026-08-09 | 2 | 3 | ❌ missed |
 | 2026-07-27 – 2026-08-02 | 4 | 3 | ✅ done |
@@ -27,8 +28,8 @@
 ---
 
 ## Stats
-- Total solved: 46
-- Easy: 26 | Medium: 18 | Hard: 2
+- Total solved: 47
+- Easy: 26 | Medium: 19 | Hard: 2
 - Tracker active since: 2026-05-01
 
 ---
@@ -38,6 +39,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-08-18 | 752 | Open the Lock | Medium | Graphs | many | Conf 2 fail; needed both AI and mentor help, hard. BFS over the state graph — each 4-digit combo is a node, neighbors are the 8 combos reachable by turning one wheel ±1; shortest path from "0000" to target, skipping deadends, level = number of turns. |
 | 2026-08-12 | 101 | Symmetric Tree | Easy | Trees | 2 | Conf 2 fail; needed ChatGPT help. Solved with BFS — queue pairs of nodes, compare each pair (both null OK, one null fails, val mismatch fails), enqueue (left.left, right.right) and (left.right, right.left) as the next pairs to check. |
 | 2026-08-12 | 129 | Sum Root to Leaf Numbers | Medium | Trees | 1 | Conf 3, needed hints — pattern felt unusual (carrying an accumulated number down through recursion rather than just aggregating a value). DFS: pass `curr = curr*10 + node.val` down; at a leaf, add `curr` to a running total; internal nodes just recurse into children with the updated `curr`. |
 | 2026-08-11 | 1669 | Merge In Between Linked Lists | Medium | Linked List | 1 | Conf 3; minor help from mentor. Find node at index a-1 and node at index b+1 by walking pointers, splice list2 in between: `nodeA.next = list2Head`, walk to list2's tail, `tail.next = nodeB`. |
@@ -105,6 +107,7 @@
 | 695 | Max Area of Island | 2026-08-13 | 1 | 2.70 | 3 | 2026-08-16 | 0 | 0 |
 | 101 | Symmetric Tree | 2026-08-14 | 1 | 2.04 | 3 | 2026-08-17 | 0 | 0 |
 | 543 | Diameter of Binary Tree | 2026-08-14 | 1 | 2.06 | 3 | 2026-08-17 | 0 | 0 |
+| 752 | Open the Lock | 2026-08-18 | 0 | 2.18 | 1 | 2026-08-19 | 1 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-08-07 | 1 | 1.74 | 3 | 2026-08-10 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-07-12 | 4 | 2.12 | 28 | 2026-08-09 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-07-07 | 4 | 2.36 | 34 | 2026-08-10 | 0 | 0 |
@@ -175,7 +178,7 @@
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
 | Heap / Priority Queue | 7 | 2 | **5** | 2026-08-11 | 0 | 🔥 urgent |
 | Backtracking | 8 | 0 | **8** | never | — | 🔥 urgent |
-| Graphs | 10 | 3 | **7** | 2026-07-29 | 0 | 🔥 urgent |
+| Graphs | 10 | 4 | **6** | 2026-08-18 | 0 | 🔥 urgent |
 | Dynamic Programming | 12 | 1 | **11** | 2026-05-27 | 0 | ⬇️ low (deprioritized) |
 | Greedy | 8 | 0 | **8** | never | — | 🔥 urgent |
 | Intervals | 5 | 0 | **5** | never | — | 🔥 urgent |
@@ -199,7 +202,7 @@
 | Tries | 0 | Not started |
 | Heap / Priority Queue | 2 | Kth Largest Element in a Stream ✓ (first heap problem, PriorityQueue Queue-vs-Deque API confusion), Merge k Sorted Lists ✓ |
 | Backtracking | 0 | Not started |
-| Graphs | 3 | Number of Islands ✓ (flood-fill DFS), Clone Graph ✓, Max Area of Island ✓ |
+| Graphs | 4 | Number of Islands ✓ (flood-fill DFS), Clone Graph ✓, Max Area of Island ✓, Open the Lock ✓ (BFS on state graph) |
 | Dynamic Programming | 1 | Longest Palindromic Substring ✓ (expand-around-center) |
 | Greedy | 0 | Not started |
 | Intervals | 0 | Not started |
@@ -254,6 +257,9 @@
 ---
 
 ## Session Notes
+
+**2026-08-18**
+- #752 Open the Lock: **new problem** (Graphs 3→4, Gap 7→6). Conf 2 fail, hard, needed both AI and mentor help. BFS over the state graph — each 4-digit combo is a node, neighbors are the 8 combos reachable by turning one wheel ±1, shortest path from "0000" to target while skipping deadends, level = number of turns. New SR entry: Fails 0→1, Reps 0, EF 2.50→2.18, Interval→1, tight retry tomorrow 2026-08-19.
 
 **2026-08-17**
 - #5 Longest Palindromic Substring: conf 5, Reps 4→5, EF 2.14→2.24, Interval 32→68, next 2026-10-24. First clean conf 5 — the even-length off-by-one formula finally surfaced without a nudge.
