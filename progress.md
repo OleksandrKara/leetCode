@@ -92,7 +92,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 5 | Longest Palindromic Substring | 2026-06-30 | 4 | 2.14 | 32 | 2026-08-01 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-07-30 | 1 | 2.06 | 3 | 2026-08-02 | 0 | 0 |
 | 415 | Add Strings | 2026-07-31 | 1 | 2.28 | 3 | 2026-08-03 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
@@ -128,6 +127,7 @@
 | 200 | Number of Islands | 2026-07-29 | 5 | 2.24 | 73 | 2026-10-10 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-07-15 | 5 | 2.52 | 90 | 2026-10-13 | 0 | 0 |
 | 98 | Validate Binary Search Tree | 2026-07-10 | 5 | 2.56 | 98 | 2026-10-16 | 0 | 0 |
+| 5 | Longest Palindromic Substring | 2026-08-17 | 5 | 2.24 | 68 | 2026-10-24 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-07-20 | 5 | 2.42 | 90 | 2026-10-18 | 0 | 0 |
 | 206 | Reverse Linked List | 2026-07-23 | 5 | 2.56 | 103 | 2026-11-03 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-07-29 | 5 | 2.54 | 99 | 2026-11-05 | 0 | 0 |
@@ -216,7 +216,7 @@
 - #133 Clone Graph (conf 2 fail → conf 5 → conf 3 → conf 5 → conf 5) — two consecutive conf 5s post-dip, the up-and-down history looks resolved. Reps 4, Interval jumps to 34d, next 2026-08-13.
 - #347 Top K Frequent Elements (conf 2 fail → conf 5 → conf 5 → conf 5 → conf 5) — 18 days late (lateness decay dropped pre-grade Reps 3→2), then a clean pass anyway. Stream sort mechanics held up despite the long gap. Reps 2→3, EF 2.54, Interval jumps to 39d, next 2026-09-19.
 - #200 Number of Islands — conf 4 pass on 06-26 (Reps 3→4, Interval 16→34). Bounds bug persisting at that point: forgot `grid.length-1` again in the OOB guard — same family as prior reviews. Conf 5 on 07-29 (a day early), Reps 4→5, EF 2.14→2.24, Interval 34→73, next 2026-10-10 — first clean pass with no reported friction, bounds trap looks resolved.
-- #5 Longest Palindromic Substring (conf 3 → conf 2 fail → conf 4 → conf 4 → conf 4) — fourth review, still conf 4, same friction: `startIndex = i - (len-1)/2` needed a nudge to derive. The `len/2` vs `(len-1)/2` distinction (even-length off-by-one) is the one thing that doesn't auto-surface. Reps 3→4, EF flat 2.14, Interval→32, next 2026-08-01. Bank the formula: even-length center falls between indices, so `(len-1)/2` corrects the undershoot.
+- #5 Longest Palindromic Substring (conf 3 → conf 2 fail → conf 4 → conf 4 → conf 4 → conf 5) — first clean conf 5, 16 days late with no decay triggered. The `(len-1)/2` even-length off-by-one formula finally surfaced without a nudge. Reps 4→5, EF 2.14→2.24, Interval jumps to 68d, next 2026-10-24.
 - #235 Lowest Common Ancestor of BST (conf 2 fail → conf 5 → conf 5 → conf 5 → conf 5) — fourth consecutive conf 5. BST split-point insight (compare both p.val/q.val to node.val, walk toward the side where they agree) fully consolidated. Reps 4, Interval jumps to 34d, next 2026-08-10.
 - #100 Same Tree — clicked on retry (conf 5); null checks first, then val, then recurse. Conf 5 again on 07-23 review, Reps 4→5, Interval jumps to 108d, next 2026-11-08 — fully consolidated.
 - #49 Group Anagrams — clicked on retry (conf 5); sorted char key + computeIfAbsent pattern locked in
@@ -254,6 +254,9 @@
 ---
 
 ## Session Notes
+
+**2026-08-17**
+- #5 Longest Palindromic Substring: conf 5, Reps 4→5, EF 2.14→2.24, Interval 32→68, next 2026-10-24. First clean conf 5 — the even-length off-by-one formula finally surfaced without a nudge.
 
 **2026-08-14**
 - #101 Symmetric Tree: conf 3, Fails cleared (1→0). 1 day late (lateness decay had already zeroed pre-grade Reps, no change). Forgot to wrap `(left, right)` node pairs for the queue at first, but self-recovered — BFS-with-queue structure and comparison conditions came back correctly. Reps 0→1, EF 2.18→2.04, Interval→3, next 2026-08-17.
