@@ -134,13 +134,13 @@
 | 100 | Same Tree | 2026-07-23 | 5 | 2.68 | 108 | 2026-11-08 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-08-12 | 5 | 2.58 | 104 | 2026-11-24 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-07-10 | 6 | 2.34 | 143 | 2026-11-30 | 0 | 0 |
-| 1 | Two Sum | 2026-07-29 | 5 | 2.90 | 140 | 2026-12-16 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
 | 200 | Number of Islands | 2026-08-21 | 6 | 2.34 | 171 | 2027-02-08 | 0 | 0 |
 | 11 | Container With Most Water | 2026-08-21 | 5 | 3.00 | 174 | 2027-02-11 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-08-21 | 6 | 2.64 | 261 | 2027-05-09 | 0 | 0 |
 | 33 | Search in Rotated Sorted Array | 2026-08-21 | 6 | 2.76 | 298 | 2027-06-15 | 0 | 0 |
+| 1 | Two Sum | 2026-08-21 | 6 | 3.00 | 420 | 2027-10-15 | 0 | 0 |
 
 ---
 
@@ -255,10 +255,11 @@
 - #23 Merge k Sorted Lists — conf 4, 7 days late (lateness decay dropped pre-grade Reps 1→0). Reps 0→1, EF 2.36 (flat), Interval→3, next 2026-08-24.
 - #129 Sum Root to Leaf Numbers — conf 4, 6 days late (decay Reps 1→0). Reps 0→1, EF 2.36 (flat), Interval→3, next 2026-08-24.
 - #146 LRU Cache — conf 4, 13 days late (decay Reps 1→0). Reps 0→1, EF 2.04 (flat), Interval→3, next 2026-08-24. Previously flagged "still not independent" after two mentor-assisted attempts — this pass didn't report needing help, worth confirming at the 08-24 retry whether that holds.
-- #543 Diameter of Binary Tree — conf 3 (borderline pass), 4 days late (decay Reps 1→0). Reps 0→1, EF 2.06→1.92 (dropped), Interval→3, next 2026-08-24. This problem has a forget-then-recover history (fail → conf5 → fail → conf5) — a borderline-3 pass is worth watching closely at the tight retry.
+- #543 Diameter of Binary Tree — conf 3 (borderline pass), 4 days late (decay Reps 1→0). Reps 0→1, EF 2.06→1.92 (dropped), Interval→3, next 2026-08-24. This problem has a forget-then-recover history (fail → conf5 → fail → conf5). New specific trap this round: struggled writing the depth/height helper without an `int` accumulator param — tried to thread a running count through the signature instead of trusting the return value; needed mentor help to recognize that "depth of a node" here means the recursive height contribution (`1 + max(leftHeight, rightHeight)`) computed on the way back up, not something passed down. Same conceptual family as the post-order height pattern from #104/#98 — worth connecting explicitly at the 08-24 retry.
 - #695 Max Area of Island — conf 5, 5 days late (decay Reps 1→0). Reps 0→1, EF 2.70→2.80, Interval→3, next 2026-08-24.
 - #735 Asteroid Collision — conf 5, 10 days late (decay Reps 1→0). Reps 0→1, EF 2.50→2.60, Interval→3, next 2026-08-24.
 - #875 Koko Eating Bananas — conf 4, 14 days late (decay Reps 1→0). Reps 0→1, EF 1.96 (flat), Interval→3, next 2026-08-24. Encouraging — no fail despite the long gap, given the rocky two-fail original history.
+- #1 Two Sum — conf 5, reviewed 117 days early. Reps 5→6, EF 2.90→3.00, Interval 140→420, next 2027-10-15. Sixth clean pass, no fails ever — very long horizon now.
 
 ## Requested Problems
 *(Problems from interviews or specific areas to practice — prioritize these in upcoming sessions)*
@@ -273,8 +274,9 @@
 **2026-08-21**
 - Batch backlog review: 11 confidence-only reviews (approaches recalled/verified, no fresh code run) against the SR queue.
 - #752-adjacent backlog cleared: #23 Merge k Sorted Lists (conf4, 7d late, decay Reps1→0, next 08-24), #129 Sum Root to Leaf Numbers (conf4, 6d late, decay, next 08-24), #146 LRU Cache (conf4, 13d late, decay, next 08-24 — previously flagged "not independent," this pass reported no help needed), #543 Diameter of Binary Tree (conf3 borderline, 4d late, decay, EF dropped 2.06→1.92, next 08-24 — watch closely given its forget/recover history), #695 Max Area of Island (conf5, 5d late, decay, next 08-24), #735 Asteroid Collision (conf5, 10d late, decay, next 08-24), #875 Koko Eating Bananas (conf4, 14d late, decay, next 08-24 — encouraging given rocky original history).
-- Four long-horizon reviews done early/far-early, all conf5 and clean: #11 Container With Most Water (next 2027-02-11), #20 Valid Parentheses (next 2027-05-09), #33 Search in Rotated Sorted Array (next 2027-06-15), #200 Number of Islands (next 2027-02-08).
-- 7 of the 11 now converge on a single retry date, 2026-08-24 — good natural checkpoint for the tight-retry crop, especially #543.
+- Five long-horizon reviews done early/far-early, all conf5 and clean: #11 Container With Most Water (next 2027-02-11), #20 Valid Parentheses (next 2027-05-09), #33 Search in Rotated Sorted Array (next 2027-06-15), #200 Number of Islands (next 2027-02-08), #1 Two Sum (117 days early, next 2027-10-15).
+- 7 of the 12 now converge on a single retry date, 2026-08-24 — good natural checkpoint for the tight-retry crop, especially #543.
+- #543 follow-up detail: the conf-3 friction was a specific trap, not general fuzziness — tried to write the depth/height helper with an `int` accumulator param instead of trusting the return value; needed mentor help to see that "depth" here is the post-order height contribution (`1 + max(leftHeight, rightHeight)`), same family as #104/#98's height pattern.
 
 **2026-08-18**
 - #752 Open the Lock: **new problem** (Graphs 3→4, Gap 7→6). Conf 2 fail, hard, needed both AI and mentor help. BFS over the state graph — each 4-digit combo is a node, neighbors are the 8 combos reachable by turning one wheel ±1, shortest path from "0000" to target while skipping deadends, level = number of turns. New SR entry: Fails 0→1, Reps 0, EF 2.50→2.18, Interval→1, tight retry tomorrow 2026-08-19.
