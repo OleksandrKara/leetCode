@@ -97,27 +97,26 @@
 | 121 | Best Time to Buy and Sell Stock | 2026-07-30 | 1 | 2.06 | 3 | 2026-08-02 | 0 | 0 |
 | 415 | Add Strings | 2026-07-31 | 1 | 2.28 | 3 | 2026-08-03 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
-| 875 | Koko Eating Bananas | 2026-08-04 | 1 | 1.96 | 3 | 2026-08-07 | 0 | 0 |
 | 155 | Min Stack | 2026-08-04 | 1 | 2.10 | 3 | 2026-08-07 | 0 | 0 |
-| 146 | LRU Cache | 2026-08-05 | 1 | 2.04 | 3 | 2026-08-08 | 0 | 0 |
-| 735 | Asteroid Collision | 2026-08-08 | 1 | 2.50 | 3 | 2026-08-11 | 0 | 0 |
-| 23 | Merge k Sorted Lists | 2026-08-11 | 1 | 2.36 | 3 | 2026-08-14 | 0 | 0 |
-| 1669 | Merge In Between Linked Lists | 2026-08-11 | 1 | 2.36 | 3 | 2026-08-14 | 0 | 0 |
-| 129 | Sum Root to Leaf Numbers | 2026-08-12 | 1 | 2.36 | 3 | 2026-08-15 | 0 | 0 |
-| 695 | Max Area of Island | 2026-08-13 | 1 | 2.70 | 3 | 2026-08-16 | 0 | 0 |
-| 101 | Symmetric Tree | 2026-08-14 | 1 | 2.04 | 3 | 2026-08-17 | 0 | 0 |
-| 543 | Diameter of Binary Tree | 2026-08-14 | 1 | 2.06 | 3 | 2026-08-17 | 0 | 0 |
-| 752 | Open the Lock | 2026-08-18 | 0 | 2.18 | 1 | 2026-08-19 | 1 | 0 |
-| 703 | Kth Largest Element in a Stream | 2026-08-07 | 1 | 1.74 | 3 | 2026-08-10 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-07-12 | 4 | 2.12 | 28 | 2026-08-09 | 0 | 0 |
+| 703 | Kth Largest Element in a Stream | 2026-08-07 | 1 | 1.74 | 3 | 2026-08-10 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-07-07 | 4 | 2.36 | 34 | 2026-08-10 | 0 | 0 |
 | 15 | 3Sum | 2026-07-10 | 4 | 2.38 | 34 | 2026-08-13 | 0 | 0 |
 | 133 | Clone Graph | 2026-07-10 | 4 | 2.34 | 34 | 2026-08-13 | 0 | 0 |
 | 226 | Invert Binary Tree | 2026-07-07 | 4 | 2.46 | 38 | 2026-08-14 | 0 | 0 |
 | 102 | Binary Tree Level Order Traversal | 2026-07-07 | 4 | 2.48 | 38 | 2026-08-14 | 0 | 0 |
-| 11 | Container With Most Water | 2026-06-26 | 4 | 2.90 | 58 | 2026-08-23 | 0 | 0 |
+| 1669 | Merge In Between Linked Lists | 2026-08-11 | 1 | 2.36 | 3 | 2026-08-14 | 0 | 0 |
+| 101 | Symmetric Tree | 2026-08-14 | 1 | 2.04 | 3 | 2026-08-17 | 0 | 0 |
+| 752 | Open the Lock | 2026-08-18 | 0 | 2.18 | 1 | 2026-08-19 | 1 | 0 |
 | 35 | Search Insert Position | 2026-07-14 | 4 | 2.48 | 40 | 2026-08-23 | 0 | 0 |
 | 338 | Counting Bits | 2026-07-20 | 4 | 2.36 | 34 | 2026-08-23 | 0 | 0 |
+| 23 | Merge k Sorted Lists | 2026-08-21 | 1 | 2.36 | 3 | 2026-08-24 | 0 | 0 |
+| 129 | Sum Root to Leaf Numbers | 2026-08-21 | 1 | 2.36 | 3 | 2026-08-24 | 0 | 0 |
+| 146 | LRU Cache | 2026-08-21 | 1 | 2.04 | 3 | 2026-08-24 | 0 | 0 |
+| 543 | Diameter of Binary Tree | 2026-08-21 | 1 | 1.92 | 3 | 2026-08-24 | 0 | 0 |
+| 695 | Max Area of Island | 2026-08-21 | 1 | 2.80 | 3 | 2026-08-24 | 0 | 0 |
+| 735 | Asteroid Collision | 2026-08-21 | 1 | 2.60 | 3 | 2026-08-24 | 0 | 0 |
+| 875 | Koko Eating Bananas | 2026-08-21 | 1 | 1.96 | 3 | 2026-08-24 | 0 | 0 |
 | 346 | Moving Average from Data Stream | 2026-07-10 | 4 | 2.80 | 49 | 2026-08-28 | 0 | 0 |
 | 141 | Linked List Cycle | 2026-07-08 | 4 | 2.90 | 53 | 2026-08-30 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-07-10 | 4 | 2.90 | 53 | 2026-09-01 | 0 | 0 |
@@ -127,20 +126,21 @@
 | 876 | Middle of Linked List | 2026-07-20 | 4 | 2.90 | 56 | 2026-09-14 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-08-11 | 3 | 2.54 | 39 | 2026-09-19 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-08-11 | 5 | 2.12 | 51 | 2026-10-01 | 0 | 0 |
-| 200 | Number of Islands | 2026-07-29 | 5 | 2.24 | 73 | 2026-10-10 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-07-15 | 5 | 2.52 | 90 | 2026-10-13 | 0 | 0 |
 | 98 | Validate Binary Search Tree | 2026-07-10 | 5 | 2.56 | 98 | 2026-10-16 | 0 | 0 |
-| 5 | Longest Palindromic Substring | 2026-08-17 | 5 | 2.24 | 68 | 2026-10-24 | 0 | 0 |
 | 128 | Longest Consecutive Sequence | 2026-07-20 | 5 | 2.42 | 90 | 2026-10-18 | 0 | 0 |
+| 5 | Longest Palindromic Substring | 2026-08-17 | 5 | 2.24 | 68 | 2026-10-24 | 0 | 0 |
 | 206 | Reverse Linked List | 2026-07-23 | 5 | 2.56 | 103 | 2026-11-03 | 0 | 0 |
-| 20 | Valid Parentheses | 2026-07-29 | 5 | 2.54 | 99 | 2026-11-05 | 0 | 0 |
 | 100 | Same Tree | 2026-07-23 | 5 | 2.68 | 108 | 2026-11-08 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-08-12 | 5 | 2.58 | 104 | 2026-11-24 | 0 | 0 |
-| 33 | Search in Rotated Sorted Array | 2026-08-11 | 5 | 2.66 | 108 | 2026-11-27 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-07-10 | 6 | 2.34 | 143 | 2026-11-30 | 0 | 0 |
 | 1 | Two Sum | 2026-07-29 | 5 | 2.90 | 140 | 2026-12-16 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
+| 200 | Number of Islands | 2026-08-21 | 6 | 2.34 | 171 | 2027-02-08 | 0 | 0 |
+| 11 | Container With Most Water | 2026-08-21 | 5 | 3.00 | 174 | 2027-02-11 | 0 | 0 |
+| 20 | Valid Parentheses | 2026-08-21 | 6 | 2.64 | 261 | 2027-05-09 | 0 | 0 |
+| 33 | Search in Rotated Sorted Array | 2026-08-21 | 6 | 2.76 | 298 | 2027-06-15 | 0 | 0 |
 
 ---
 
@@ -248,6 +248,18 @@
 - #146 LRU Cache (conf 2 fail → conf 3, needed ChatGPT help) — still not independent after two attempts same day. Two specific bugs on the second try: (1) forgot to link head↔tail in the constructor; (2) in `put`'s eviction branch, called `map.remove(tail.prev.key)` *after* already unlinking `tail.prev`, so the key was already gone — fix is to remove from the map before unlinking the node (read-then-delete, never delete-then-read the same reference). Fails cleared 1→0, Reps 0→1, EF 2.18→2.04, Interval→3, next 2026-08-08 — that review needs to be independent, no outside help, to actually trust the pattern.
 - #543 Diameter of Binary Tree (conf 2 fail → conf 5 → conf 2 fail → conf 5) — clean recovery on the tight retry the very next day. Fails cleared 1→0, Reps 0→1, EF 1.96→2.06, Interval→3, next 2026-08-17. Re-deriving the leftHeight+rightHeight-as-candidate insight (rather than trying to recall it) held up.
 
+- #11 Container With Most Water — conf 5, reviewed 2 days early. Reps 4→5, EF 2.90→3.00, Interval 58→174, next 2027-02-11. Fully consolidated, very long horizon now.
+- #20 Valid Parentheses — conf 5, reviewed far ahead of schedule (76 days early). Reps 5→6, EF 2.54→2.64, Interval 99→261, next 2027-05-09. Still clean at this distance.
+- #33 Search in Rotated Sorted Array — conf 5, reviewed far ahead of schedule (98 days early). Reps 5→6, EF 2.66→2.76, Interval 108→298, next 2027-06-15. Still clean.
+- #200 Number of Islands — conf 5, reviewed 50 days early. Reps 5→6, EF 2.24→2.34, Interval 73→171, next 2027-02-08. Still clean.
+- #23 Merge k Sorted Lists — conf 4, 7 days late (lateness decay dropped pre-grade Reps 1→0). Reps 0→1, EF 2.36 (flat), Interval→3, next 2026-08-24.
+- #129 Sum Root to Leaf Numbers — conf 4, 6 days late (decay Reps 1→0). Reps 0→1, EF 2.36 (flat), Interval→3, next 2026-08-24.
+- #146 LRU Cache — conf 4, 13 days late (decay Reps 1→0). Reps 0→1, EF 2.04 (flat), Interval→3, next 2026-08-24. Previously flagged "still not independent" after two mentor-assisted attempts — this pass didn't report needing help, worth confirming at the 08-24 retry whether that holds.
+- #543 Diameter of Binary Tree — conf 3 (borderline pass), 4 days late (decay Reps 1→0). Reps 0→1, EF 2.06→1.92 (dropped), Interval→3, next 2026-08-24. This problem has a forget-then-recover history (fail → conf5 → fail → conf5) — a borderline-3 pass is worth watching closely at the tight retry.
+- #695 Max Area of Island — conf 5, 5 days late (decay Reps 1→0). Reps 0→1, EF 2.70→2.80, Interval→3, next 2026-08-24.
+- #735 Asteroid Collision — conf 5, 10 days late (decay Reps 1→0). Reps 0→1, EF 2.50→2.60, Interval→3, next 2026-08-24.
+- #875 Koko Eating Bananas — conf 4, 14 days late (decay Reps 1→0). Reps 0→1, EF 1.96 (flat), Interval→3, next 2026-08-24. Encouraging — no fail despite the long gap, given the rocky two-fail original history.
+
 ## Requested Problems
 *(Problems from interviews or specific areas to practice — prioritize these in upcoming sessions)*
 
@@ -257,6 +269,12 @@
 ---
 
 ## Session Notes
+
+**2026-08-21**
+- Batch backlog review: 11 confidence-only reviews (approaches recalled/verified, no fresh code run) against the SR queue.
+- #752-adjacent backlog cleared: #23 Merge k Sorted Lists (conf4, 7d late, decay Reps1→0, next 08-24), #129 Sum Root to Leaf Numbers (conf4, 6d late, decay, next 08-24), #146 LRU Cache (conf4, 13d late, decay, next 08-24 — previously flagged "not independent," this pass reported no help needed), #543 Diameter of Binary Tree (conf3 borderline, 4d late, decay, EF dropped 2.06→1.92, next 08-24 — watch closely given its forget/recover history), #695 Max Area of Island (conf5, 5d late, decay, next 08-24), #735 Asteroid Collision (conf5, 10d late, decay, next 08-24), #875 Koko Eating Bananas (conf4, 14d late, decay, next 08-24 — encouraging given rocky original history).
+- Four long-horizon reviews done early/far-early, all conf5 and clean: #11 Container With Most Water (next 2027-02-11), #20 Valid Parentheses (next 2027-05-09), #33 Search in Rotated Sorted Array (next 2027-06-15), #200 Number of Islands (next 2027-02-08).
+- 7 of the 11 now converge on a single retry date, 2026-08-24 — good natural checkpoint for the tight-retry crop, especially #543.
 
 **2026-08-18**
 - #752 Open the Lock: **new problem** (Graphs 3→4, Gap 7→6). Conf 2 fail, hard, needed both AI and mentor help. BFS over the state graph — each 4-digit combo is a node, neighbors are the 8 combos reachable by turning one wheel ±1, shortest path from "0000" to target while skipping deadends, level = number of turns. New SR entry: Fails 0→1, Reps 0, EF 2.50→2.18, Interval→1, tight retry tomorrow 2026-08-19.
