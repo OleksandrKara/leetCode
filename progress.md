@@ -107,7 +107,6 @@
 | 133 | Clone Graph | 2026-07-10 | 4 | 2.34 | 34 | 2026-08-13 | 0 | 0 |
 | 226 | Invert Binary Tree | 2026-07-07 | 4 | 2.46 | 38 | 2026-08-14 | 0 | 0 |
 | 102 | Binary Tree Level Order Traversal | 2026-07-07 | 4 | 2.48 | 38 | 2026-08-14 | 0 | 0 |
-| 1669 | Merge In Between Linked Lists | 2026-08-11 | 1 | 2.36 | 3 | 2026-08-14 | 0 | 0 |
 | 101 | Symmetric Tree | 2026-08-14 | 1 | 2.04 | 3 | 2026-08-17 | 0 | 0 |
 | 752 | Open the Lock | 2026-08-18 | 0 | 2.18 | 1 | 2026-08-19 | 1 | 0 |
 | 35 | Search Insert Position | 2026-07-14 | 4 | 2.48 | 40 | 2026-08-23 | 0 | 0 |
@@ -120,6 +119,7 @@
 | 735 | Asteroid Collision | 2026-08-21 | 1 | 2.60 | 3 | 2026-08-24 | 0 | 0 |
 | 875 | Koko Eating Bananas | 2026-08-21 | 1 | 1.96 | 3 | 2026-08-24 | 0 | 0 |
 | 498 | Diagonal Traverse | 2026-08-24 | 1 | 2.28 | 3 | 2026-08-27 | 0 | 0 |
+| 1669 | Merge In Between Linked Lists | 2026-08-24 | 1 | 2.46 | 3 | 2026-08-27 | 0 | 0 |
 | 346 | Moving Average from Data Stream | 2026-07-10 | 4 | 2.80 | 49 | 2026-08-28 | 0 | 0 |
 | 141 | Linked List Cycle | 2026-07-08 | 4 | 2.90 | 53 | 2026-08-30 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-07-10 | 4 | 2.90 | 53 | 2026-09-01 | 0 | 0 |
@@ -275,6 +275,9 @@
 ---
 
 ## Session Notes
+
+**2026-08-24 (cont.)**
+- #1669 Merge In Between Linked Lists: conf 5, 10 days late (lateness decay dropped pre-grade Reps 1→0). Reps 0→1, EF 2.36→2.46, Interval→3, next 2026-08-27. Splice mechanics (find a-1 and b+1, relink through list2) held up clean despite the gap.
 
 **2026-08-24**
 - #498 Diagonal Traverse: **new problem** — first entry in a newly added **Matrix** category (Target 4, Solved 0→1, Gap 4→3). Conf 2 fail on first attempt, needed both AI and mentor help. Same-day independent retry: conf 5. Aha: direction-flip simulation — walk "up" (r--, c++) until the right edge (then r++, flip) or top edge (then c++, flip); walk "down" (r++, c--) until the bottom edge (then c++, flip) or left edge (then r++, flip). Same fail→independent-retry shape as #146 LRU Cache. New SR entry: Fails 1→0, Reps 0→1, EF 2.50→2.18→2.28, Interval→3, next 2026-08-27.
