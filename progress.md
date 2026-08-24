@@ -10,7 +10,8 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-08-17 – 2026-08-23 | 1 | 3 | ⏳ in progress |
+| 2026-08-24 – 2026-08-30 | 1 | 3 | ⏳ in progress |
+| 2026-08-17 – 2026-08-23 | 1 | 3 | ❌ missed |
 | 2026-08-10 – 2026-08-16 | 4 | 3 | ✅ done |
 | 2026-08-03 – 2026-08-09 | 2 | 3 | ❌ missed |
 | 2026-07-27 – 2026-08-02 | 4 | 3 | ✅ done |
@@ -28,8 +29,8 @@
 ---
 
 ## Stats
-- Total solved: 47
-- Easy: 26 | Medium: 19 | Hard: 2
+- Total solved: 48
+- Easy: 26 | Medium: 20 | Hard: 2
 - Tracker active since: 2026-05-01
 
 ---
@@ -39,6 +40,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-08-24 | 498 | Diagonal Traverse | Medium | Matrix | 2 | Conf 2 fail on first attempt; needed both AI and mentor help. Same-day independent retry: conf 5. Direction-flip simulation — walk in the "up" direction (r--, c++) until hitting the right edge (then r++, flip direction) or the top edge (then c++, flip); walk in the "down" direction (r++, c--) until hitting the bottom edge (then c++, flip) or the left edge (then r++, flip). First entry in a newly added **Matrix** category. |
 | 2026-08-18 | 752 | Open the Lock | Medium | Graphs | many | Conf 2 fail; needed both AI and mentor help, hard. BFS over the state graph — each 4-digit combo is a node, neighbors are the 8 combos reachable by turning one wheel ±1; shortest path from "0000" to target, skipping deadends, level = number of turns. |
 | 2026-08-12 | 101 | Symmetric Tree | Easy | Trees | 2 | Conf 2 fail; needed ChatGPT help. Solved with BFS — queue pairs of nodes, compare each pair (both null OK, one null fails, val mismatch fails), enqueue (left.left, right.right) and (left.right, right.left) as the next pairs to check. |
 | 2026-08-12 | 129 | Sum Root to Leaf Numbers | Medium | Trees | 1 | Conf 3, needed hints — pattern felt unusual (carrying an accumulated number down through recursion rather than just aggregating a value). DFS: pass `curr = curr*10 + node.val` down; at a leaf, add `curr` to a running total; internal nodes just recurse into children with the updated `curr`. |
@@ -117,6 +119,7 @@
 | 695 | Max Area of Island | 2026-08-21 | 1 | 2.80 | 3 | 2026-08-24 | 0 | 0 |
 | 735 | Asteroid Collision | 2026-08-21 | 1 | 2.60 | 3 | 2026-08-24 | 0 | 0 |
 | 875 | Koko Eating Bananas | 2026-08-21 | 1 | 1.96 | 3 | 2026-08-24 | 0 | 0 |
+| 498 | Diagonal Traverse | 2026-08-24 | 1 | 2.28 | 3 | 2026-08-27 | 0 | 0 |
 | 346 | Moving Average from Data Stream | 2026-07-10 | 4 | 2.80 | 49 | 2026-08-28 | 0 | 0 |
 | 141 | Linked List Cycle | 2026-07-08 | 4 | 2.90 | 53 | 2026-08-30 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-07-10 | 4 | 2.90 | 53 | 2026-09-01 | 0 | 0 |
@@ -185,6 +188,7 @@
 | Bit Manipulation | 5 | 3 | **2** | 2026-06-20 | 0 | ⬇️ low (deprioritized) |
 | Math | 3 | 1 | **2** | 2026-07-29 | 0 | 🔥 urgent |
 | Design | 3 | 1 | **2** | 2026-08-05 | 0 | 🔥 urgent |
+| Matrix | 4 | 1 | **3** | 2026-08-24 | 0 | 🔥 urgent |
 
 ---
 
@@ -209,6 +213,7 @@
 | Bit Manipulation | 3 | Number of 1 Bits ✓, Missing Number ✓, Counting Bits ✓ |
 | Math | 1 | Add Strings ✓ (digit-by-digit addition with carry) |
 | Design | 1 | LRU Cache ✓ (needed mentor help; doubly linked list + hashmap) |
+| Matrix | 1 | Diagonal Traverse ✓ (direction-flip simulation with boundary checks) |
 
 ---
 
@@ -270,6 +275,9 @@
 ---
 
 ## Session Notes
+
+**2026-08-24**
+- #498 Diagonal Traverse: **new problem** — first entry in a newly added **Matrix** category (Target 4, Solved 0→1, Gap 4→3). Conf 2 fail on first attempt, needed both AI and mentor help. Same-day independent retry: conf 5. Aha: direction-flip simulation — walk "up" (r--, c++) until the right edge (then r++, flip) or top edge (then c++, flip); walk "down" (r++, c--) until the bottom edge (then c++, flip) or left edge (then r++, flip). Same fail→independent-retry shape as #146 LRU Cache. New SR entry: Fails 1→0, Reps 0→1, EF 2.50→2.18→2.28, Interval→3, next 2026-08-27.
 
 **2026-08-21**
 - Batch backlog review: 11 confidence-only reviews (approaches recalled/verified, no fresh code run) against the SR queue.
