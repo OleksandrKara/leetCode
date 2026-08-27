@@ -10,7 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-08-24 – 2026-08-30 | 1 | 3 | ⏳ in progress |
+| 2026-08-24 – 2026-08-30 | 3 | 3 | ✅ done |
 | 2026-08-17 – 2026-08-23 | 1 | 3 | ❌ missed |
 | 2026-08-10 – 2026-08-16 | 4 | 3 | ✅ done |
 | 2026-08-03 – 2026-08-09 | 2 | 3 | ❌ missed |
@@ -29,8 +29,8 @@
 ---
 
 ## Stats
-- Total solved: 48
-- Easy: 26 | Medium: 20 | Hard: 2
+- Total solved: 50
+- Easy: 27 | Medium: 21 | Hard: 2
 - Tracker active since: 2026-05-01
 
 ---
@@ -40,6 +40,8 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-08-26 | 252 | Meeting Rooms | Easy | Intervals | 1 | Conf 4; one hint from mentor, then solved on the first attempt. First time sorting a 2D array (`int[][]` intervals) — used a Comparator to sort by start time. Aha: once sorted by start, any conflict shows up as `intervals[i][0] < intervals[i-1][1]` (current start before previous end). |
+| 2026-08-26 | 253 | Meeting Rooms II | Medium | Intervals | many | Conf 3; mentor-assisted. Explored 3 approaches before landing on the final one: (1) modeled Room objects each holding a list of Sessions, (2) brute-force increment across the full min–max value range, (3) edge-only scan tracking Math.max directly. Final (mentor-guided): TreeMap<time, delta> sweep — +1 at each meeting start, -1 at each end, walk the sorted keys accumulating a running sum, track res = Math.max(res, curSum). First exposure to TreeMap as an ordered sweep-line structure. First entry in the **Intervals** category. |
 | 2026-08-24 | 498 | Diagonal Traverse | Medium | Matrix | 2 | Conf 2 fail on first attempt; needed both AI and mentor help. Same-day independent retry: conf 5. Direction-flip simulation — walk in the "up" direction (r--, c++) until hitting the right edge (then r++, flip direction) or the top edge (then c++, flip); walk in the "down" direction (r++, c--) until hitting the bottom edge (then c++, flip) or the left edge (then r++, flip). First entry in a newly added **Matrix** category. |
 | 2026-08-18 | 752 | Open the Lock | Medium | Graphs | many | Conf 2 fail; needed both AI and mentor help, hard. BFS over the state graph — each 4-digit combo is a node, neighbors are the 8 combos reachable by turning one wheel ±1; shortest path from "0000" to target, skipping deadends, level = number of turns. |
 | 2026-08-12 | 101 | Symmetric Tree | Easy | Trees | 2 | Conf 2 fail; needed ChatGPT help. Solved with BFS — queue pairs of nodes, compare each pair (both null OK, one null fails, val mismatch fails), enqueue (left.left, right.right) and (left.right, right.left) as the next pairs to check. |
@@ -121,6 +123,8 @@
 | 498 | Diagonal Traverse | 2026-08-24 | 1 | 2.28 | 3 | 2026-08-27 | 0 | 0 |
 | 1669 | Merge In Between Linked Lists | 2026-08-24 | 1 | 2.46 | 3 | 2026-08-27 | 0 | 0 |
 | 346 | Moving Average from Data Stream | 2026-07-10 | 4 | 2.80 | 49 | 2026-08-28 | 0 | 0 |
+| 252 | Meeting Rooms | 2026-08-26 | 1 | 2.50 | 3 | 2026-08-29 | 0 | 0 |
+| 253 | Meeting Rooms II | 2026-08-26 | 1 | 2.36 | 3 | 2026-08-29 | 0 | 0 |
 | 141 | Linked List Cycle | 2026-07-08 | 4 | 2.90 | 53 | 2026-08-30 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-07-10 | 4 | 2.90 | 53 | 2026-09-01 | 0 | 0 |
 | 268 | Missing Number | 2026-07-14 | 4 | 2.90 | 53 | 2026-09-05 | 0 | 0 |
@@ -184,7 +188,7 @@
 | Graphs | 10 | 4 | **6** | 2026-08-18 | 0 | 🔥 urgent |
 | Dynamic Programming | 12 | 1 | **11** | 2026-05-27 | 0 | ⬇️ low (deprioritized) |
 | Greedy | 8 | 0 | **8** | never | — | 🔥 urgent |
-| Intervals | 5 | 0 | **5** | never | — | 🔥 urgent |
+| Intervals | 5 | 2 | **3** | 2026-08-26 | 0 | 🔥 urgent |
 | Bit Manipulation | 5 | 3 | **2** | 2026-06-20 | 0 | ⬇️ low (deprioritized) |
 | Math | 3 | 1 | **2** | 2026-07-29 | 0 | 🔥 urgent |
 | Design | 3 | 1 | **2** | 2026-08-05 | 0 | 🔥 urgent |
@@ -209,7 +213,7 @@
 | Graphs | 4 | Number of Islands ✓ (flood-fill DFS), Clone Graph ✓, Max Area of Island ✓, Open the Lock ✓ (BFS on state graph) |
 | Dynamic Programming | 1 | Longest Palindromic Substring ✓ (expand-around-center) |
 | Greedy | 0 | Not started |
-| Intervals | 0 | Not started |
+| Intervals | 2 | Meeting Rooms ✓ (sort by start time, check consecutive pairs for overlap — first 2D-array sort via Comparator), Meeting Rooms II ✓ (sweep-line via TreeMap: +1 at start time, -1 at end time, running sum = concurrent meetings, max running sum = rooms needed) |
 | Bit Manipulation | 3 | Number of 1 Bits ✓, Missing Number ✓, Counting Bits ✓ |
 | Math | 1 | Add Strings ✓ (digit-by-digit addition with carry) |
 | Design | 1 | LRU Cache ✓ (needed mentor help; doubly linked list + hashmap) |
@@ -275,6 +279,10 @@
 ---
 
 ## Session Notes
+
+**2026-08-26**
+- #252 Meeting Rooms: **new problem** — second entry in **Intervals** category (Solved 1→2, Gap 4→3). Conf 4, one hint from mentor, solved on the first attempt after that. First time sorting a 2D array (`int[][]`) — used a Comparator to sort by start time; once sorted, a conflict is `intervals[i][0] < intervals[i-1][1]`. New SR entry: Reps 0→1, EF 2.50 (flat), Interval→3, next 2026-08-29.
+- #253 Meeting Rooms II: **new problem** — first entry in **Intervals** category (Target 5, Solved 0→1, Gap 5→4). Conf 3, mentor-assisted. Explored three self-derived approaches first — a Room/Session object model, a brute-force range-increment scan, and an edges-only Math.max scan — before the mentor guided to the final TreeMap sweep-line solution: map each start to +1 and each end to -1, walk the sorted keys accumulating a running sum, track the max running sum as the answer. First time using TreeMap as an ordered sweep-line structure (rather than a hash map). New SR entry: Reps 0→1, EF 2.50→2.36, Interval→3, next 2026-08-29.
 
 **2026-08-24 (cont.)**
 - #1669 Merge In Between Linked Lists: conf 5, 10 days late (lateness decay dropped pre-grade Reps 1→0). Reps 0→1, EF 2.36→2.46, Interval→3, next 2026-08-27. Splice mechanics (find a-1 and b+1, relink through list2) held up clean despite the gap.
