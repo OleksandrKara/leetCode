@@ -10,7 +10,8 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-08-24 – 2026-08-30 | 3 | 3 | ✅ done |
+| 2026-08-31 – 2026-09-06 | 2 | 3 | ⏳ in progress |
+| 2026-08-24 – 2026-08-30 | 4 | 3 | ✅ done |
 | 2026-08-17 – 2026-08-23 | 1 | 3 | ❌ missed |
 | 2026-08-10 – 2026-08-16 | 4 | 3 | ✅ done |
 | 2026-08-03 – 2026-08-09 | 2 | 3 | ❌ missed |
@@ -29,8 +30,8 @@
 ---
 
 ## Stats
-- Total solved: 50
-- Easy: 27 | Medium: 21 | Hard: 2
+- Total solved: 53
+- Easy: 28 | Medium: 23 | Hard: 2
 - Tracker active since: 2026-05-01
 
 ---
@@ -40,6 +41,9 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-09-01 | 981 | Time Based Key-Value Store | Medium | Design | 1 | Conf 4; solved with ideas from mentor. HashMap<String, List<[timestamp,value]>> per key, appended in increasing timestamp order (set is always increasing); `get` binary-searches the key's list for the largest timestamp ≤ the query. Second Design entry. |
+| 2026-08-31 | 199 | Binary Tree Right Side View | Medium | Trees | 1 | Conf 4; solved but the approach came with help from mentor. BFS level-order traversal — for each level, the last node visited (rightmost) is the one visible from the right side; collect one value per level. |
+| 2026-08-28 | 167 | Two Sum II - Input Array Is Sorted | Easy | Two Pointers | 1 | Conf 5, independent. Sorted array lets two pointers converge deterministically: sum too small → move left right, sum too big → move right left, same navigation logic as #15 3Sum but without the dedup complexity. |
 | 2026-08-26 | 252 | Meeting Rooms | Easy | Intervals | 1 | Conf 4; one hint from mentor, then solved on the first attempt. First time sorting a 2D array (`int[][]` intervals) — used a Comparator to sort by start time. Aha: once sorted by start, any conflict shows up as `intervals[i][0] < intervals[i-1][1]` (current start before previous end). |
 | 2026-08-26 | 253 | Meeting Rooms II | Medium | Intervals | many | Conf 3; mentor-assisted. Explored 3 approaches before landing on the final one: (1) modeled Room objects each holding a list of Sessions, (2) brute-force increment across the full min–max value range, (3) edge-only scan tracking Math.max directly. Final (mentor-guided): TreeMap<time, delta> sweep — +1 at each meeting start, -1 at each end, walk the sorted keys accumulating a running sum, track res = Math.max(res, curSum). First exposure to TreeMap as an ordered sweep-line structure. First entry in the **Intervals** category. |
 | 2026-08-24 | 498 | Diagonal Traverse | Medium | Matrix | 2 | Conf 2 fail on first attempt; needed both AI and mentor help. Same-day independent retry: conf 5. Direction-flip simulation — walk in the "up" direction (r--, c++) until hitting the right edge (then r++, flip direction) or the top edge (then c++, flip); walk in the "down" direction (r++, c--) until hitting the bottom edge (then c++, flip) or the left edge (then r++, flip). First entry in a newly added **Matrix** category. |
@@ -126,7 +130,10 @@
 | 252 | Meeting Rooms | 2026-08-26 | 1 | 2.50 | 3 | 2026-08-29 | 0 | 0 |
 | 253 | Meeting Rooms II | 2026-08-26 | 1 | 2.36 | 3 | 2026-08-29 | 0 | 0 |
 | 141 | Linked List Cycle | 2026-07-08 | 4 | 2.90 | 53 | 2026-08-30 | 0 | 0 |
+| 167 | Two Sum II - Input Array Is Sorted | 2026-08-28 | 1 | 2.60 | 3 | 2026-08-31 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-07-10 | 4 | 2.90 | 53 | 2026-09-01 | 0 | 0 |
+| 199 | Binary Tree Right Side View | 2026-08-31 | 1 | 2.50 | 3 | 2026-09-03 | 0 | 0 |
+| 981 | Time Based Key-Value Store | 2026-09-01 | 1 | 2.50 | 3 | 2026-09-04 | 0 | 0 |
 | 268 | Missing Number | 2026-07-14 | 4 | 2.90 | 53 | 2026-09-05 | 0 | 0 |
 | 572 | Subtree of Another Tree | 2026-07-08 | 5 | 2.24 | 62 | 2026-09-08 | 0 | 0 |
 | 704 | Binary Search | 2026-07-20 | 4 | 2.80 | 51 | 2026-09-09 | 0 | 0 |
@@ -176,12 +183,12 @@
 | Pattern | Target | Solved | Gap | Last New | Days Stale | Priority |
 |---------|--------|--------|-----|----------|------------|----------|
 | Arrays & Hashing | 10 | 6 | **4** | 2026-06-11 | 0 | 🔥 urgent |
-| Two Pointers | 5 | 3 | **2** | 2026-06-11 | 0 | 🔥 urgent |
+| Two Pointers | 5 | 4 | **1** | 2026-08-28 | 0 | 🔥 urgent |
 | Sliding Window | 6 | 3 | **3** | 2026-06-11 | 0 | 🔥 urgent |
 | Stack | 7 | 3 | **4** | 2026-08-08 | 0 | 🔥 urgent |
 | Binary Search | 7 | 5 | **2** | 2026-07-29 | 0 | 🔥 urgent |
 | Linked List | 10 | 5 | **5** | 2026-08-11 | 0 | 🔥 urgent |
-| Trees | 12 | 10 | **2** | 2026-08-12 | 0 | 🔥 urgent |
+| Trees | 12 | 11 | **1** | 2026-08-31 | 0 | 🔥 urgent |
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
 | Heap / Priority Queue | 7 | 2 | **5** | 2026-08-11 | 0 | 🔥 urgent |
 | Backtracking | 8 | 0 | **8** | never | — | 🔥 urgent |
@@ -191,7 +198,7 @@
 | Intervals | 5 | 2 | **3** | 2026-08-26 | 0 | 🔥 urgent |
 | Bit Manipulation | 5 | 3 | **2** | 2026-06-20 | 0 | ⬇️ low (deprioritized) |
 | Math | 3 | 1 | **2** | 2026-07-29 | 0 | 🔥 urgent |
-| Design | 3 | 1 | **2** | 2026-08-05 | 0 | 🔥 urgent |
+| Design | 3 | 2 | **1** | 2026-09-01 | 0 | 🔥 urgent |
 | Matrix | 4 | 1 | **3** | 2026-08-24 | 0 | 🔥 urgent |
 
 ---
@@ -201,12 +208,12 @@
 | Category | Problems Solved | Coverage Notes |
 |----------|----------------|----------------|
 | Arrays & Hashing | 6 | Two Sum ✓, Valid Anagram ✓, Longest Consecutive Sequence ✓, Group Anagrams ✓, Top K Frequent Elements ✓, Contains Duplicate ✓ |
-| Two Pointers | 3 | Valid Palindrome ✓, Container With Most Water ✓, 3Sum ✓ |
+| Two Pointers | 4 | Valid Palindrome ✓, Container With Most Water ✓, 3Sum ✓, Two Sum II - Input Array Is Sorted ✓ |
 | Sliding Window | 3 | Best Time to Buy and Sell Stock ✓, Longest Substring Without Repeating Characters ✓, Moving Average from Data Stream ✓ |
 | Stack | 3 | Valid Parentheses ✓, Min Stack ✓, Asteroid Collision ✓ (monotonic stack) |
 | Binary Search | 5 | Find Minimum in Rotated Sorted Array ✓, Search in Rotated Sorted Array ✓, Search Insert Position ✓, Binary Search ✓, Koko Eating Bananas ✓ (binary-search-on-answer) |
 | Linked List | 5 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓, Middle of Linked List ✓, Merge In Between Linked Lists ✓ |
-| Trees | 10 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓, Validate Binary Search Tree ✓, Diameter of Binary Tree ✓, Sum Root to Leaf Numbers ✓, Symmetric Tree ✓ |
+| Trees | 11 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓, Validate Binary Search Tree ✓, Diameter of Binary Tree ✓, Sum Root to Leaf Numbers ✓, Symmetric Tree ✓, Binary Tree Right Side View ✓ |
 | Tries | 0 | Not started |
 | Heap / Priority Queue | 2 | Kth Largest Element in a Stream ✓ (first heap problem, PriorityQueue Queue-vs-Deque API confusion), Merge k Sorted Lists ✓ |
 | Backtracking | 0 | Not started |
@@ -216,7 +223,7 @@
 | Intervals | 2 | Meeting Rooms ✓ (sort by start time, check consecutive pairs for overlap — first 2D-array sort via Comparator), Meeting Rooms II ✓ (sweep-line via TreeMap: +1 at start time, -1 at end time, running sum = concurrent meetings, max running sum = rooms needed) |
 | Bit Manipulation | 3 | Number of 1 Bits ✓, Missing Number ✓, Counting Bits ✓ |
 | Math | 1 | Add Strings ✓ (digit-by-digit addition with carry) |
-| Design | 1 | LRU Cache ✓ (needed mentor help; doubly linked list + hashmap) |
+| Design | 2 | LRU Cache ✓ (needed mentor help; doubly linked list + hashmap), Time Based Key-Value Store ✓ (hashmap of lists + binary search on timestamp) |
 | Matrix | 1 | Diagonal Traverse ✓ (direction-flip simulation with boundary checks) |
 
 ---
@@ -279,6 +286,15 @@
 ---
 
 ## Session Notes
+
+**2026-09-01**
+- #981 Time Based Key-Value Store: **new problem** (Design 1→2, Gap 2→1). Conf 4, solved with ideas from mentor. HashMap<String, List<[timestamp,value]>> per key (list stays timestamp-increasing since sets are always increasing); `get` binary-searches the key's list for the largest timestamp ≤ the query, falling back to "" if none. New SR entry: Reps 0→1, EF 2.50, Interval→3, next 2026-09-04.
+
+**2026-08-31**
+- #199 Binary Tree Right Side View: **new problem** (Trees 10→11, Gap 2→1). Conf 4, approach came with mentor help. BFS level-order — the last node visited at each level is the rightmost (visible) one; collect one value per level. New SR entry: Reps 0→1, EF 2.50, Interval→3, next 2026-09-03.
+
+**2026-08-28**
+- #167 Two Sum II - Input Array Is Sorted: **new problem** (Two Pointers 3→4, Gap 2→1). Conf 5, independent. Sorted-array two pointers converge deterministically toward the target — same navigational logic as #15 3Sum, without the dedup complexity. New SR entry: Reps 0→1, EF 2.60, Interval→3, next 2026-08-31.
 
 **2026-08-26**
 - #252 Meeting Rooms: **new problem** — second entry in **Intervals** category (Solved 1→2, Gap 4→3). Conf 4, one hint from mentor, solved on the first attempt after that. First time sorting a 2D array (`int[][]`) — used a Comparator to sort by start time; once sorted, a conflict is `intervals[i][0] < intervals[i-1][1]`. New SR entry: Reps 0→1, EF 2.50 (flat), Interval→3, next 2026-08-29.
