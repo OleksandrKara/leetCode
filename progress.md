@@ -10,7 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-08-31 – 2026-09-06 | 2 | 3 | ⏳ in progress |
+| 2026-08-31 – 2026-09-06 | 3 | 3 | ✅ done |
 | 2026-08-24 – 2026-08-30 | 4 | 3 | ✅ done |
 | 2026-08-17 – 2026-08-23 | 1 | 3 | ❌ missed |
 | 2026-08-10 – 2026-08-16 | 4 | 3 | ✅ done |
@@ -30,8 +30,8 @@
 ---
 
 ## Stats
-- Total solved: 53
-- Easy: 28 | Medium: 23 | Hard: 2
+- Total solved: 54
+- Easy: 28 | Medium: 24 | Hard: 2
 - Tracker active since: 2026-05-01
 
 ---
@@ -41,6 +41,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-09-05 | 207 | Course Schedule | Medium | Graphs | 1 | Conf 3; mentor-assisted. Model courses as a directed graph (prerequisite → course); the courses can all be finished iff the graph has no cycle — detect via DFS with a visiting/visited coloring (or Kahn's topological sort). |
 | 2026-09-01 | 981 | Time Based Key-Value Store | Medium | Design | 1 | Conf 4; solved with ideas from mentor. HashMap<String, List<[timestamp,value]>> per key, appended in increasing timestamp order (set is always increasing); `get` binary-searches the key's list for the largest timestamp ≤ the query. Second Design entry. |
 | 2026-08-31 | 199 | Binary Tree Right Side View | Medium | Trees | 1 | Conf 4; solved but the approach came with help from mentor. BFS level-order traversal — for each level, the last node visited (rightmost) is the one visible from the right side; collect one value per level. |
 | 2026-08-28 | 167 | Two Sum II - Input Array Is Sorted | Easy | Two Pointers | 1 | Conf 5, independent. Sorted array lets two pointers converge deterministically: sum too small → move left right, sum too big → move right left, same navigation logic as #15 3Sum but without the dedup complexity. |
@@ -135,6 +136,7 @@
 | 199 | Binary Tree Right Side View | 2026-08-31 | 1 | 2.50 | 3 | 2026-09-03 | 0 | 0 |
 | 981 | Time Based Key-Value Store | 2026-09-01 | 1 | 2.50 | 3 | 2026-09-04 | 0 | 0 |
 | 268 | Missing Number | 2026-07-14 | 4 | 2.90 | 53 | 2026-09-05 | 0 | 0 |
+| 207 | Course Schedule | 2026-09-05 | 1 | 2.36 | 3 | 2026-09-08 | 0 | 0 |
 | 572 | Subtree of Another Tree | 2026-07-08 | 5 | 2.24 | 62 | 2026-09-08 | 0 | 0 |
 | 704 | Binary Search | 2026-07-20 | 4 | 2.80 | 51 | 2026-09-09 | 0 | 0 |
 | 876 | Middle of Linked List | 2026-07-20 | 4 | 2.90 | 56 | 2026-09-14 | 0 | 0 |
@@ -192,7 +194,7 @@
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
 | Heap / Priority Queue | 7 | 2 | **5** | 2026-08-11 | 0 | 🔥 urgent |
 | Backtracking | 8 | 0 | **8** | never | — | 🔥 urgent |
-| Graphs | 10 | 4 | **6** | 2026-08-18 | 0 | 🔥 urgent |
+| Graphs | 10 | 5 | **5** | 2026-09-05 | 0 | 🔥 urgent |
 | Dynamic Programming | 12 | 1 | **11** | 2026-05-27 | 0 | ⬇️ low (deprioritized) |
 | Greedy | 8 | 0 | **8** | never | — | 🔥 urgent |
 | Intervals | 5 | 2 | **3** | 2026-08-26 | 0 | 🔥 urgent |
@@ -217,7 +219,7 @@
 | Tries | 0 | Not started |
 | Heap / Priority Queue | 2 | Kth Largest Element in a Stream ✓ (first heap problem, PriorityQueue Queue-vs-Deque API confusion), Merge k Sorted Lists ✓ |
 | Backtracking | 0 | Not started |
-| Graphs | 4 | Number of Islands ✓ (flood-fill DFS), Clone Graph ✓, Max Area of Island ✓, Open the Lock ✓ (BFS on state graph) |
+| Graphs | 5 | Number of Islands ✓ (flood-fill DFS), Clone Graph ✓, Max Area of Island ✓, Open the Lock ✓ (BFS on state graph), Course Schedule ✓ (cycle detection via DFS coloring / topological sort) |
 | Dynamic Programming | 1 | Longest Palindromic Substring ✓ (expand-around-center) |
 | Greedy | 0 | Not started |
 | Intervals | 2 | Meeting Rooms ✓ (sort by start time, check consecutive pairs for overlap — first 2D-array sort via Comparator), Meeting Rooms II ✓ (sweep-line via TreeMap: +1 at start time, -1 at end time, running sum = concurrent meetings, max running sum = rooms needed) |
@@ -286,6 +288,9 @@
 ---
 
 ## Session Notes
+
+**2026-09-05**
+- #207 Course Schedule: **new problem** (Graphs 4→5, Gap 6→5). Conf 3, mentor-assisted. Modeled courses as a directed graph, detected whether the prerequisite graph has a cycle (DFS coloring / topological sort) — if it does, not all courses can be finished. New SR entry: Reps 0→1, EF 2.50→2.36, Interval→3, next 2026-09-08.
 
 **2026-09-01**
 - #981 Time Based Key-Value Store: **new problem** (Design 1→2, Gap 2→1). Conf 4, solved with ideas from mentor. HashMap<String, List<[timestamp,value]>> per key (list stays timestamp-increasing since sets are always increasing); `get` binary-searches the key's list for the largest timestamp ≤ the query, falling back to "" if none. New SR entry: Reps 0→1, EF 2.50, Interval→3, next 2026-09-04.
