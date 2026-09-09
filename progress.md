@@ -135,11 +135,11 @@
 | 217 | Contains Duplicate | 2026-07-10 | 4 | 2.90 | 53 | 2026-09-01 | 0 | 0 |
 | 981 | Time Based Key-Value Store | 2026-09-01 | 1 | 2.50 | 3 | 2026-09-04 | 0 | 0 |
 | 268 | Missing Number | 2026-07-14 | 4 | 2.90 | 53 | 2026-09-05 | 0 | 0 |
-| 207 | Course Schedule | 2026-09-05 | 1 | 2.36 | 3 | 2026-09-08 | 0 | 0 |
 | 572 | Subtree of Another Tree | 2026-07-08 | 5 | 2.24 | 62 | 2026-09-08 | 0 | 0 |
 | 704 | Binary Search | 2026-07-20 | 4 | 2.80 | 51 | 2026-09-09 | 0 | 0 |
 | 199 | Binary Tree Right Side View | 2026-09-09 | 1 | 2.60 | 3 | 2026-09-12 | 0 | 0 |
 | 876 | Middle of Linked List | 2026-07-20 | 4 | 2.90 | 56 | 2026-09-14 | 0 | 0 |
+| 207 | Course Schedule | 2026-09-09 | 2 | 2.22 | 7 | 2026-09-16 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-08-11 | 3 | 2.54 | 39 | 2026-09-19 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-08-11 | 5 | 2.12 | 51 | 2026-10-01 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-07-15 | 5 | 2.52 | 90 | 2026-10-13 | 0 | 0 |
@@ -288,6 +288,9 @@
 ---
 
 ## Session Notes
+
+**2026-09-09 (cont.)**
+- #207 Course Schedule: conf 3 (borderline pass, approach-only recall), 1 day late (no decay, ratio≈1.33). Reps 1→2, EF 2.36→2.22, Interval→7, next 2026-09-16.
 
 **2026-09-09**
 - #199 Binary Tree Right Side View: conf 5, 6 days late against a 3-day interval (lateness decay dropped pre-grade Reps 1→0). Reps 0→1, EF 2.50→2.60, Interval→3, next 2026-09-12. BFS level-order (last node per level) held up clean despite the gap.
