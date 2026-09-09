@@ -137,8 +137,8 @@
 | 704 | Binary Search | 2026-07-20 | 4 | 2.80 | 51 | 2026-09-09 | 0 | 0 |
 | 199 | Binary Tree Right Side View | 2026-09-09 | 1 | 2.60 | 3 | 2026-09-12 | 0 | 0 |
 | 981 | Time Based Key-Value Store | 2026-09-09 | 1 | 2.60 | 3 | 2026-09-12 | 0 | 0 |
-| 752 | Open the Lock | 2026-09-09 | 1 | 2.04 | 3 | 2026-09-12 | 0 | 0 |
 | 876 | Middle of Linked List | 2026-07-20 | 4 | 2.90 | 56 | 2026-09-14 | 0 | 0 |
+| 752 | Open the Lock | 2026-09-09 | 2 | 2.04 | 7 | 2026-09-16 | 0 | 0 |
 | 207 | Course Schedule | 2026-09-09 | 2 | 2.22 | 7 | 2026-09-16 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-08-11 | 3 | 2.54 | 39 | 2026-09-19 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-08-11 | 5 | 2.12 | 51 | 2026-10-01 | 0 | 0 |
@@ -288,6 +288,9 @@
 ---
 
 ## Session Notes
+
+**2026-09-09 (cont. 4)**
+- #752 Open the Lock: same-day second pass, conf 4 (up from conf 3 earlier today). Reps 1→2, EF 2.04 (flat), Interval→7, next 2026-09-16. Second consecutive pass in one day — good sign the recovery from the earlier fail streak is real, not a fluke.
 
 **2026-09-09 (cont. 3)**
 - #752 Open the Lock: conf 3 (borderline pass, approach-only recall), 21 days late against a 1-day interval (`lateness_ratio=22`, decay 4 — Reps was already 0, no further drop). **Fails cleared 1→0 — pulled back from park risk** (one more fail would have parked it). Reps 0→1, EF 2.18→2.04, Interval→3, next 2026-09-12 — tight retry, real test of whether the BFS state-graph approach actually stuck or this was a close call.
