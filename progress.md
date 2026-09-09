@@ -133,12 +133,12 @@
 | 141 | Linked List Cycle | 2026-07-08 | 4 | 2.90 | 53 | 2026-08-30 | 0 | 0 |
 | 167 | Two Sum II - Input Array Is Sorted | 2026-08-28 | 1 | 2.60 | 3 | 2026-08-31 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-07-10 | 4 | 2.90 | 53 | 2026-09-01 | 0 | 0 |
-| 199 | Binary Tree Right Side View | 2026-08-31 | 1 | 2.50 | 3 | 2026-09-03 | 0 | 0 |
 | 981 | Time Based Key-Value Store | 2026-09-01 | 1 | 2.50 | 3 | 2026-09-04 | 0 | 0 |
 | 268 | Missing Number | 2026-07-14 | 4 | 2.90 | 53 | 2026-09-05 | 0 | 0 |
 | 207 | Course Schedule | 2026-09-05 | 1 | 2.36 | 3 | 2026-09-08 | 0 | 0 |
 | 572 | Subtree of Another Tree | 2026-07-08 | 5 | 2.24 | 62 | 2026-09-08 | 0 | 0 |
 | 704 | Binary Search | 2026-07-20 | 4 | 2.80 | 51 | 2026-09-09 | 0 | 0 |
+| 199 | Binary Tree Right Side View | 2026-09-09 | 1 | 2.60 | 3 | 2026-09-12 | 0 | 0 |
 | 876 | Middle of Linked List | 2026-07-20 | 4 | 2.90 | 56 | 2026-09-14 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-08-11 | 3 | 2.54 | 39 | 2026-09-19 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-08-11 | 5 | 2.12 | 51 | 2026-10-01 | 0 | 0 |
@@ -288,6 +288,9 @@
 ---
 
 ## Session Notes
+
+**2026-09-09**
+- #199 Binary Tree Right Side View: conf 5, 6 days late against a 3-day interval (lateness decay dropped pre-grade Reps 1→0). Reps 0→1, EF 2.50→2.60, Interval→3, next 2026-09-12. BFS level-order (last node per level) held up clean despite the gap.
 
 **2026-09-05**
 - #207 Course Schedule: **new problem** (Graphs 4→5, Gap 6→5). Conf 3, mentor-assisted. Modeled courses as a directed graph, detected whether the prerequisite graph has a cycle (DFS coloring / topological sort) — if it does, not all courses can be finished. New SR entry: Reps 0→1, EF 2.50→2.36, Interval→3, next 2026-09-08.
