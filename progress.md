@@ -103,7 +103,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 155 | Min Stack | 2026-08-04 | 1 | 2.10 | 3 | 2026-08-07 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-07-12 | 4 | 2.12 | 28 | 2026-08-09 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-08-07 | 1 | 1.74 | 3 | 2026-08-10 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-07-07 | 4 | 2.36 | 34 | 2026-08-10 | 0 | 0 |
@@ -136,6 +135,7 @@
 | 981 | Time Based Key-Value Store | 2026-09-09 | 1 | 2.60 | 3 | 2026-09-12 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-09-11 | 1 | 2.16 | 3 | 2026-09-14 | 0 | 0 |
 | 415 | Add Strings | 2026-09-11 | 1 | 2.28 | 3 | 2026-09-14 | 0 | 0 |
+| 155 | Min Stack | 2026-09-11 | 1 | 2.20 | 3 | 2026-09-14 | 0 | 0 |
 | 876 | Middle of Linked List | 2026-07-20 | 4 | 2.90 | 56 | 2026-09-14 | 0 | 0 |
 | 752 | Open the Lock | 2026-09-09 | 2 | 2.04 | 7 | 2026-09-16 | 0 | 0 |
 | 207 | Course Schedule | 2026-09-09 | 2 | 2.22 | 7 | 2026-09-16 | 0 | 0 |
@@ -289,6 +289,9 @@
 ---
 
 ## Session Notes
+
+**2026-09-11 (cont. 3)**
+- #155 Min Stack: conf 5 (approach-only recall), 35 days late against a 3-day interval (`lateness_ratio≈12.67`, decay 3 — Reps 1→0). Reps 0→1, EF 2.10→2.20, Interval→3, next 2026-09-14. This one has a wobbly history (conf3→conf5→conf3 borderline→conf2 fail→conf5) — another clean pass is a good sign, but it's still only Reps=1 post-decay, so treat as fragile until a couple more clean reviews land.
 
 **2026-09-11 (cont. 2)**
 - #49 Group Anagrams: conf 5 (approach-only recall), 37 days late against a 42-day interval (`lateness_ratio≈1.88`, no decay). Reps 4→5, EF 2.58→2.68, Interval 42→108, next 2026-12-28. Very long horizon now — fully consolidated.
