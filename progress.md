@@ -103,7 +103,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 415 | Add Strings | 2026-07-31 | 1 | 2.28 | 3 | 2026-08-03 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
 | 155 | Min Stack | 2026-08-04 | 1 | 2.10 | 3 | 2026-08-07 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-07-12 | 4 | 2.12 | 28 | 2026-08-09 | 0 | 0 |
@@ -137,6 +136,7 @@
 | 199 | Binary Tree Right Side View | 2026-09-09 | 1 | 2.60 | 3 | 2026-09-12 | 0 | 0 |
 | 981 | Time Based Key-Value Store | 2026-09-09 | 1 | 2.60 | 3 | 2026-09-12 | 0 | 0 |
 | 121 | Best Time to Buy and Sell Stock | 2026-09-11 | 1 | 2.16 | 3 | 2026-09-14 | 0 | 0 |
+| 415 | Add Strings | 2026-09-11 | 1 | 2.28 | 3 | 2026-09-14 | 0 | 0 |
 | 876 | Middle of Linked List | 2026-07-20 | 4 | 2.90 | 56 | 2026-09-14 | 0 | 0 |
 | 752 | Open the Lock | 2026-09-09 | 2 | 2.04 | 7 | 2026-09-16 | 0 | 0 |
 | 207 | Course Schedule | 2026-09-09 | 2 | 2.22 | 7 | 2026-09-16 | 0 | 0 |
@@ -233,6 +233,7 @@
 ## Weak Spots Summary
 *(use this to prioritize new problems — fills in as you go)*
 
+- #415 Add Strings (conf 2 fail → conf 5 → conf 4) — new specific trap on the 09-11 review, 39 days late (decay Reps 1→0): forgot to flush the leftover carry after the digit loop ends — if `carry==1` once both strings are exhausted, it must be prepended to the result. Core digit-by-digit + carry mechanics otherwise solid. Reps 0→1, EF 2.28 (flat), Interval→3, next 2026-09-14 — worth confirming the carry-flush trap doesn't resurface.
 - #703 Kth Largest Element in a Stream (conf 2 fail → conf 2 fail → conf 4 → conf 5 → conf 2 fail → conf 5) — missed the 08-06 tight retry by a day, but the 08-07 retry landed clean. Fails cleared 1→0, Reps 0→1, EF 1.64→1.74, Interval→3, next 2026-08-10. Looks like the 08-05 fail was a long-gap forgetting effect, not a genuine regression — 08-10 confirms either way.
 - #133 Clone Graph (conf 2 fail → conf 5 → conf 3 → conf 5 → conf 5) — two consecutive conf 5s post-dip, the up-and-down history looks resolved. Reps 4, Interval jumps to 34d, next 2026-08-13.
 - #347 Top K Frequent Elements (conf 2 fail → conf 5 → conf 5 → conf 5 → conf 5) — 18 days late (lateness decay dropped pre-grade Reps 3→2), then a clean pass anyway. Stream sort mechanics held up despite the long gap. Reps 2→3, EF 2.54, Interval jumps to 39d, next 2026-09-19.
@@ -288,6 +289,9 @@
 ---
 
 ## Session Notes
+
+**2026-09-11 (cont.)**
+- #415 Add Strings: conf 4, 39 days late against a 3-day interval (`lateness_ratio=14`, decay 3 — Reps 1→0). Reps 0→1, EF 2.28 (flat), Interval→3, next 2026-09-14. New specific trap: forgot to flush the leftover carry after the digit loop ends — if `carry==1` once both strings are exhausted, it needs to be prepended to the result; mechanics of the digit-by-digit addition itself were fine.
 
 **2026-09-11**
 - #121 Best Time to Buy and Sell Stock: conf 5 (approach-only recall), 40 days late against a 3-day interval (`lateness_ratio≈14.33`, decay 3 — Reps 1→0). Reps 0→1, EF 2.06→2.16, Interval→3, next 2026-09-14. Same recurring pattern as before — the one-pass trick itself never fails when attempted, the review cadence is what keeps slipping (this is at least the third time this problem decays before being reviewed).
