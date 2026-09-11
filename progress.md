@@ -103,7 +103,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
 | 155 | Min Stack | 2026-08-04 | 1 | 2.10 | 3 | 2026-08-07 | 0 | 0 |
 | 191 | Number of 1 Bits | 2026-07-12 | 4 | 2.12 | 28 | 2026-08-09 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-08-07 | 1 | 1.74 | 3 | 2026-08-10 | 0 | 0 |
@@ -150,6 +149,7 @@
 | 100 | Same Tree | 2026-07-23 | 5 | 2.68 | 108 | 2026-11-08 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-08-12 | 5 | 2.58 | 104 | 2026-11-24 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-07-10 | 6 | 2.34 | 143 | 2026-11-30 | 0 | 0 |
+| 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
 | 200 | Number of Islands | 2026-08-21 | 6 | 2.34 | 171 | 2027-02-08 | 0 | 0 |
@@ -289,6 +289,9 @@
 ---
 
 ## Session Notes
+
+**2026-09-11 (cont. 2)**
+- #49 Group Anagrams: conf 5 (approach-only recall), 37 days late against a 42-day interval (`lateness_ratio≈1.88`, no decay). Reps 4→5, EF 2.58→2.68, Interval 42→108, next 2026-12-28. Very long horizon now — fully consolidated.
 
 **2026-09-11 (cont.)**
 - #415 Add Strings: conf 4, 39 days late against a 3-day interval (`lateness_ratio=14`, decay 3 — Reps 1→0). Reps 0→1, EF 2.28 (flat), Interval→3, next 2026-09-14. New specific trap: forgot to flush the leftover carry after the digit loop ends — if `carry==1` once both strings are exhausted, it needs to be prepended to the result; mechanics of the digit-by-digit addition itself were fine.
