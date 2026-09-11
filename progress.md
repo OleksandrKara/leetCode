@@ -103,7 +103,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 121 | Best Time to Buy and Sell Stock | 2026-07-30 | 1 | 2.06 | 3 | 2026-08-02 | 0 | 0 |
 | 415 | Add Strings | 2026-07-31 | 1 | 2.28 | 3 | 2026-08-03 | 0 | 0 |
 | 49 | Group Anagrams | 2026-06-24 | 4 | 2.58 | 42 | 2026-08-05 | 0 | 0 |
 | 155 | Min Stack | 2026-08-04 | 1 | 2.10 | 3 | 2026-08-07 | 0 | 0 |
@@ -137,6 +136,7 @@
 | 704 | Binary Search | 2026-07-20 | 4 | 2.80 | 51 | 2026-09-09 | 0 | 0 |
 | 199 | Binary Tree Right Side View | 2026-09-09 | 1 | 2.60 | 3 | 2026-09-12 | 0 | 0 |
 | 981 | Time Based Key-Value Store | 2026-09-09 | 1 | 2.60 | 3 | 2026-09-12 | 0 | 0 |
+| 121 | Best Time to Buy and Sell Stock | 2026-09-11 | 1 | 2.16 | 3 | 2026-09-14 | 0 | 0 |
 | 876 | Middle of Linked List | 2026-07-20 | 4 | 2.90 | 56 | 2026-09-14 | 0 | 0 |
 | 752 | Open the Lock | 2026-09-09 | 2 | 2.04 | 7 | 2026-09-16 | 0 | 0 |
 | 207 | Course Schedule | 2026-09-09 | 2 | 2.22 | 7 | 2026-09-16 | 0 | 0 |
@@ -288,6 +288,9 @@
 ---
 
 ## Session Notes
+
+**2026-09-11**
+- #121 Best Time to Buy and Sell Stock: conf 5 (approach-only recall), 40 days late against a 3-day interval (`lateness_ratio≈14.33`, decay 3 — Reps 1→0). Reps 0→1, EF 2.06→2.16, Interval→3, next 2026-09-14. Same recurring pattern as before — the one-pass trick itself never fails when attempted, the review cadence is what keeps slipping (this is at least the third time this problem decays before being reviewed).
 
 **2026-09-09 (cont. 4)**
 - #752 Open the Lock: same-day second pass, conf 4 (up from conf 3 earlier today). Reps 1→2, EF 2.04 (flat), Interval→7, next 2026-09-16. Second consecutive pass in one day — good sign the recovery from the earlier fail streak is real, not a fluke.
