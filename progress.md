@@ -103,7 +103,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 191 | Number of 1 Bits | 2026-07-12 | 4 | 2.12 | 28 | 2026-08-09 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-08-07 | 1 | 1.74 | 3 | 2026-08-10 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-07-07 | 4 | 2.36 | 34 | 2026-08-10 | 0 | 0 |
 | 15 | 3Sum | 2026-07-10 | 4 | 2.38 | 34 | 2026-08-13 | 0 | 0 |
@@ -147,6 +146,7 @@
 | 5 | Longest Palindromic Substring | 2026-08-17 | 5 | 2.24 | 68 | 2026-10-24 | 0 | 0 |
 | 206 | Reverse Linked List | 2026-07-23 | 5 | 2.56 | 103 | 2026-11-03 | 0 | 0 |
 | 100 | Same Tree | 2026-07-23 | 5 | 2.68 | 108 | 2026-11-08 | 0 | 0 |
+| 191 | Number of 1 Bits | 2026-09-11 | 4 | 2.12 | 59 | 2026-11-09 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-08-12 | 5 | 2.58 | 104 | 2026-11-24 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-07-10 | 6 | 2.34 | 143 | 2026-11-30 | 0 | 0 |
 | 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
@@ -250,7 +250,7 @@
 - #20 Valid Parentheses — cleared on retry (conf 5); trap was two loops; one loop + closing→opening map is the pattern. Conf 4 on 07-29 (Reps 4→5, EF flat 2.54, Interval 39→99, next 2026-11-05): new specific trap — pushed to the stack in the wrong spot within the loop (mechanics right, sequencing off). Worth double-checking push-before-check-vs-after ordering next review.
 - #15 3Sum (conf 2 fail → conf 4 → conf 4 → conf 5 → conf 5) — four clean reviews in a row, two straight conf 5s. The while-vs-if duplicate-skip bug appears fully resolved. Reps 4, Interval jumps to 34d, next 2026-08-13.
 - #102 Binary Tree Level Order Traversal (conf 2 fail → conf 4 → conf 5 → conf 5) — third conf 5 in a row. `dfs(node, level, map)` signature + LinkedHashMap pattern fully consolidated. Reps 4, Interval jumps to 38d, next 2026-08-14.
-- #191 Number of 1 Bits (conf 3 → conf 2 fail → conf 2 fail → conf 5 → conf 5 → conf 5 → conf 5) — fourth consecutive conf 5. `n & 1` / `n >>>= 1` fully locked in. Reps 4, Interval jumps to 28d, next 2026-08-09.
+- #191 Number of 1 Bits (conf 3 → conf 2 fail → conf 2 fail → conf 5 → conf 5 → conf 5 → conf 5 → conf 4) — first slip since the streak of four straight conf 5s. 33 days late (decay Reps 4→3), conf 4: momentarily forgot the exact `n & 1` (get last bit) / `n >>>= 1` (shift right) mechanics, recovered before finishing. Not a fail, but the "fully locked in" call from the streak looks slightly premature — worth watching at the next review. Reps 3→4, EF 2.12 (flat), Interval 28→59, next 2026-11-09.
 - #35 Search Insert Position (conf 2 fail → conf 4 → conf 5 → conf 5 → conf 5) — three consecutive conf 5s (06-19, 06-26, 07-14). Binary search template (`mid=(l+r)/2`, eliminate half each step, `left` is the insert position when loop exits) fully consolidated — the forgetting-fast worry flagged after the original fail is resolved. Reps 3→4, Interval jumps to 40d, next 2026-08-23.
 - #226 Invert Binary Tree (conf 5 ×4 straight) — recursion fully locked in, no typos this round either. Reps 4, Interval jumps to 38d, next 2026-08-14.
 - #98 Validate Binary Search Tree (conf 3 → conf 4 → conf 4 → conf 5 → conf 5) — two consecutive conf 5s (07-09, 07-10), first time the Integer→Long bounds trick surfaced without deliberate effort, confirmed twice in a row. Reps 5, Interval jumps to 98d, next 2026-10-16.
@@ -289,6 +289,9 @@
 ---
 
 ## Session Notes
+
+**2026-09-11 (cont. 4)**
+- #191 Number of 1 Bits: conf 4, 33 days late against a 28-day interval (`lateness_ratio≈2.18`, decay 1 — Reps 4→3). Momentarily forgot the exact bit-masking mechanics (`n & 1` to read the last bit, `n >>>= 1` to shift right) — first slip since a streak of four straight conf-5s had this flagged as "fully locked in." Reps 3→4, EF 2.12 (flat), Interval 28→59, next 2026-11-09.
 
 **2026-09-11 (cont. 3)**
 - #155 Min Stack: conf 5 (approach-only recall), 35 days late against a 3-day interval (`lateness_ratio≈12.67`, decay 3 — Reps 1→0). Reps 0→1, EF 2.10→2.20, Interval→3, next 2026-09-14. This one has a wobbly history (conf3→conf5→conf3 borderline→conf2 fail→conf5) — another clean pass is a good sign, but it's still only Reps=1 post-decay, so treat as fragile until a couple more clean reviews land.
