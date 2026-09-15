@@ -103,7 +103,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 235 | Lowest Common Ancestor of a BST | 2026-07-07 | 4 | 2.36 | 34 | 2026-08-10 | 0 | 0 |
 | 15 | 3Sum | 2026-07-10 | 4 | 2.38 | 34 | 2026-08-13 | 0 | 0 |
 | 133 | Clone Graph | 2026-07-10 | 4 | 2.34 | 34 | 2026-08-13 | 0 | 0 |
 | 226 | Invert Binary Tree | 2026-07-07 | 4 | 2.46 | 38 | 2026-08-14 | 0 | 0 |
@@ -149,6 +148,7 @@
 | 191 | Number of 1 Bits | 2026-09-11 | 4 | 2.12 | 59 | 2026-11-09 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-08-12 | 5 | 2.58 | 104 | 2026-11-24 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-07-10 | 6 | 2.34 | 143 | 2026-11-30 | 0 | 0 |
+| 235 | Lowest Common Ancestor of a BST | 2026-09-15 | 4 | 2.36 | 80 | 2026-12-04 | 0 | 0 |
 | 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
@@ -289,6 +289,9 @@
 ---
 
 ## Session Notes
+
+**2026-09-15 (cont.)**
+- #235 Lowest Common Ancestor of a BST: conf 4 (approach-only recall), 36 days late against a 34-day interval (`lateness_ratio≈2.06`, decay 1 — Reps 4→3). Reps 3→4, EF 2.36 (flat), Interval 34→80, next 2026-12-04.
 
 **2026-09-15**
 - #703 Kth Largest Element in a Stream: conf 5, 36 days late against a 3-day interval (`lateness_ratio≈13`, decay 3 — Reps 1→0). Reps 0→1, EF 1.74→1.84, Interval→3, next 2026-09-18. Another clean pass on a problem with genuine fail history — heap-size-k logic and PriorityQueue API holding up.
