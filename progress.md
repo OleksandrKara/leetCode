@@ -103,7 +103,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 703 | Kth Largest Element in a Stream | 2026-08-07 | 1 | 1.74 | 3 | 2026-08-10 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-07-07 | 4 | 2.36 | 34 | 2026-08-10 | 0 | 0 |
 | 15 | 3Sum | 2026-07-10 | 4 | 2.38 | 34 | 2026-08-13 | 0 | 0 |
 | 133 | Clone Graph | 2026-07-10 | 4 | 2.34 | 34 | 2026-08-13 | 0 | 0 |
@@ -138,6 +137,7 @@
 | 876 | Middle of Linked List | 2026-07-20 | 4 | 2.90 | 56 | 2026-09-14 | 0 | 0 |
 | 752 | Open the Lock | 2026-09-09 | 2 | 2.04 | 7 | 2026-09-16 | 0 | 0 |
 | 207 | Course Schedule | 2026-09-09 | 2 | 2.22 | 7 | 2026-09-16 | 0 | 0 |
+| 703 | Kth Largest Element in a Stream | 2026-09-15 | 1 | 1.84 | 3 | 2026-09-18 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-08-11 | 3 | 2.54 | 39 | 2026-09-19 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-08-11 | 5 | 2.12 | 51 | 2026-10-01 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-07-15 | 5 | 2.52 | 90 | 2026-10-13 | 0 | 0 |
@@ -289,6 +289,9 @@
 ---
 
 ## Session Notes
+
+**2026-09-15**
+- #703 Kth Largest Element in a Stream: conf 5, 36 days late against a 3-day interval (`lateness_ratio≈13`, decay 3 — Reps 1→0). Reps 0→1, EF 1.74→1.84, Interval→3, next 2026-09-18. Another clean pass on a problem with genuine fail history — heap-size-k logic and PriorityQueue API holding up.
 
 **2026-09-11 (cont. 4)**
 - #191 Number of 1 Bits: conf 4, 33 days late against a 28-day interval (`lateness_ratio≈2.18`, decay 1 — Reps 4→3). Momentarily forgot the exact bit-masking mechanics (`n & 1` to read the last bit, `n >>>= 1` to shift right) — first slip since a streak of four straight conf-5s had this flagged as "fully locked in." Reps 3→4, EF 2.12 (flat), Interval 28→59, next 2026-11-09.
