@@ -10,6 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
+| 2026-11-30 – 2026-12-06 | 2 | 3 | ⏳ in progress |
 | 2026-08-31 – 2026-09-06 | 3 | 3 | ✅ done |
 | 2026-08-24 – 2026-08-30 | 4 | 3 | ✅ done |
 | 2026-08-17 – 2026-08-23 | 1 | 3 | ❌ missed |
@@ -30,8 +31,8 @@
 ---
 
 ## Stats
-- Total solved: 54
-- Easy: 28 | Medium: 24 | Hard: 2
+- Total solved: 56
+- Easy: 28 | Medium: 26 | Hard: 2
 - Tracker active since: 2026-05-01
 
 ---
@@ -41,6 +42,8 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-11-30 | 57 | Insert Interval | Medium | Intervals | 1 | Conf 5, independent. Merge the new interval into the sorted non-overlapping list in three passes: copy intervals ending before the new one starts untouched, merge all intervals that overlap the new one into a single widened interval (min of starts, max of ends), then copy the remaining intervals that start after the new one ends. |
+| 2026-11-30 | 739 | Daily Temperatures | Medium | Stack | 1 | Conf 5, independent. Monotonic decreasing stack of indices — for each day, pop while the stack's top index has a cooler temperature than today, and for each popped index the answer is `i - poppedIndex`; push today's index last. |
 | 2026-09-05 | 207 | Course Schedule | Medium | Graphs | 1 | Conf 3; mentor-assisted. Model courses as a directed graph (prerequisite → course); the courses can all be finished iff the graph has no cycle — detect via DFS with a visiting/visited coloring (or Kahn's topological sort). |
 | 2026-09-01 | 981 | Time Based Key-Value Store | Medium | Design | 1 | Conf 4; solved with ideas from mentor. HashMap<String, List<[timestamp,value]>> per key, appended in increasing timestamp order (set is always increasing); `get` binary-searches the key's list for the largest timestamp ≤ the query. Second Design entry. |
 | 2026-08-31 | 199 | Binary Tree Right Side View | Medium | Trees | 1 | Conf 4; solved but the approach came with help from mentor. BFS level-order traversal — for each level, the last node visited (rightmost) is the one visible from the right side; collect one value per level. |
@@ -103,16 +106,6 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 15 | 3Sum | 2026-07-10 | 4 | 2.38 | 34 | 2026-08-13 | 0 | 0 |
-| 133 | Clone Graph | 2026-07-10 | 4 | 2.34 | 34 | 2026-08-13 | 0 | 0 |
-| 226 | Invert Binary Tree | 2026-07-07 | 4 | 2.46 | 38 | 2026-08-14 | 0 | 0 |
-| 102 | Binary Tree Level Order Traversal | 2026-07-07 | 4 | 2.48 | 38 | 2026-08-14 | 0 | 0 |
-| 101 | Symmetric Tree | 2026-08-14 | 1 | 2.04 | 3 | 2026-08-17 | 0 | 0 |
-| 35 | Search Insert Position | 2026-07-14 | 4 | 2.48 | 40 | 2026-08-23 | 0 | 0 |
-| 338 | Counting Bits | 2026-07-20 | 4 | 2.36 | 34 | 2026-08-23 | 0 | 0 |
-| 23 | Merge k Sorted Lists | 2026-08-21 | 1 | 2.36 | 3 | 2026-08-24 | 0 | 0 |
-| 129 | Sum Root to Leaf Numbers | 2026-08-21 | 1 | 2.36 | 3 | 2026-08-24 | 0 | 0 |
-| 146 | LRU Cache | 2026-08-21 | 1 | 2.04 | 3 | 2026-08-24 | 0 | 0 |
 | 543 | Diameter of Binary Tree | 2026-08-21 | 1 | 1.92 | 3 | 2026-08-24 | 0 | 0 |
 | 695 | Max Area of Island | 2026-08-21 | 1 | 2.80 | 3 | 2026-08-24 | 0 | 0 |
 | 735 | Asteroid Collision | 2026-08-21 | 1 | 2.60 | 3 | 2026-08-24 | 0 | 0 |
@@ -148,12 +141,24 @@
 | 191 | Number of 1 Bits | 2026-09-11 | 4 | 2.12 | 59 | 2026-11-09 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-08-12 | 5 | 2.58 | 104 | 2026-11-24 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-07-10 | 6 | 2.34 | 143 | 2026-11-30 | 0 | 0 |
+| 101 | Symmetric Tree | 2026-11-30 | 1 | 2.14 | 3 | 2026-12-03 | 0 | 0 |
+| 23 | Merge k Sorted Lists | 2026-11-30 | 1 | 2.46 | 3 | 2026-12-03 | 0 | 0 |
+| 129 | Sum Root to Leaf Numbers | 2026-11-30 | 1 | 2.46 | 3 | 2026-12-03 | 0 | 0 |
+| 146 | LRU Cache | 2026-11-30 | 1 | 2.14 | 3 | 2026-12-03 | 0 | 0 |
+| 739 | Daily Temperatures | 2026-11-30 | 1 | 2.60 | 3 | 2026-12-03 | 0 | 0 |
+| 57 | Insert Interval | 2026-11-30 | 1 | 2.60 | 3 | 2026-12-03 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-09-15 | 4 | 2.36 | 80 | 2026-12-04 | 0 | 0 |
 | 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
 | 200 | Number of Islands | 2026-08-21 | 6 | 2.34 | 171 | 2027-02-08 | 0 | 0 |
 | 11 | Container With Most Water | 2026-08-21 | 5 | 3.00 | 174 | 2027-02-11 | 0 | 0 |
+| 133 | Clone Graph | 2026-11-30 | 3 | 2.44 | 80 | 2027-02-18 | 0 | 0 |
+| 338 | Counting Bits | 2026-11-30 | 4 | 2.46 | 80 | 2027-02-18 | 0 | 0 |
+| 15 | 3Sum | 2026-11-30 | 3 | 2.48 | 81 | 2027-02-19 | 0 | 0 |
+| 226 | Invert Binary Tree | 2026-11-30 | 4 | 2.56 | 93 | 2027-03-03 | 0 | 0 |
+| 102 | Binary Tree Level Order Traversal | 2026-11-30 | 4 | 2.58 | 94 | 2027-03-04 | 0 | 0 |
+| 35 | Search Insert Position | 2026-11-30 | 4 | 2.58 | 99 | 2027-03-09 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-08-21 | 6 | 2.64 | 261 | 2027-05-09 | 0 | 0 |
 | 33 | Search in Rotated Sorted Array | 2026-08-21 | 6 | 2.76 | 298 | 2027-06-15 | 0 | 0 |
 | 1 | Two Sum | 2026-08-21 | 6 | 3.00 | 420 | 2027-10-15 | 0 | 0 |
@@ -187,7 +192,7 @@
 | Arrays & Hashing | 10 | 6 | **4** | 2026-06-11 | 0 | 🔥 urgent |
 | Two Pointers | 5 | 4 | **1** | 2026-08-28 | 0 | 🔥 urgent |
 | Sliding Window | 6 | 3 | **3** | 2026-06-11 | 0 | 🔥 urgent |
-| Stack | 7 | 3 | **4** | 2026-08-08 | 0 | 🔥 urgent |
+| Stack | 7 | 4 | **3** | 2026-11-30 | 0 | 🔥 urgent |
 | Binary Search | 7 | 5 | **2** | 2026-07-29 | 0 | 🔥 urgent |
 | Linked List | 10 | 5 | **5** | 2026-08-11 | 0 | 🔥 urgent |
 | Trees | 12 | 11 | **1** | 2026-08-31 | 0 | 🔥 urgent |
@@ -197,7 +202,7 @@
 | Graphs | 10 | 5 | **5** | 2026-09-05 | 0 | 🔥 urgent |
 | Dynamic Programming | 12 | 1 | **11** | 2026-05-27 | 0 | ⬇️ low (deprioritized) |
 | Greedy | 8 | 0 | **8** | never | — | 🔥 urgent |
-| Intervals | 5 | 2 | **3** | 2026-08-26 | 0 | 🔥 urgent |
+| Intervals | 5 | 3 | **2** | 2026-11-30 | 0 | 🔥 urgent |
 | Bit Manipulation | 5 | 3 | **2** | 2026-06-20 | 0 | ⬇️ low (deprioritized) |
 | Math | 3 | 1 | **2** | 2026-07-29 | 0 | 🔥 urgent |
 | Design | 3 | 2 | **1** | 2026-09-01 | 0 | 🔥 urgent |
@@ -212,7 +217,7 @@
 | Arrays & Hashing | 6 | Two Sum ✓, Valid Anagram ✓, Longest Consecutive Sequence ✓, Group Anagrams ✓, Top K Frequent Elements ✓, Contains Duplicate ✓ |
 | Two Pointers | 4 | Valid Palindrome ✓, Container With Most Water ✓, 3Sum ✓, Two Sum II - Input Array Is Sorted ✓ |
 | Sliding Window | 3 | Best Time to Buy and Sell Stock ✓, Longest Substring Without Repeating Characters ✓, Moving Average from Data Stream ✓ |
-| Stack | 3 | Valid Parentheses ✓, Min Stack ✓, Asteroid Collision ✓ (monotonic stack) |
+| Stack | 4 | Valid Parentheses ✓, Min Stack ✓, Asteroid Collision ✓ (monotonic stack), Daily Temperatures ✓ (monotonic decreasing stack of indices) |
 | Binary Search | 5 | Find Minimum in Rotated Sorted Array ✓, Search in Rotated Sorted Array ✓, Search Insert Position ✓, Binary Search ✓, Koko Eating Bananas ✓ (binary-search-on-answer) |
 | Linked List | 5 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓, Middle of Linked List ✓, Merge In Between Linked Lists ✓ |
 | Trees | 11 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓, Validate Binary Search Tree ✓, Diameter of Binary Tree ✓, Sum Root to Leaf Numbers ✓, Symmetric Tree ✓, Binary Tree Right Side View ✓ |
@@ -222,7 +227,7 @@
 | Graphs | 5 | Number of Islands ✓ (flood-fill DFS), Clone Graph ✓, Max Area of Island ✓, Open the Lock ✓ (BFS on state graph), Course Schedule ✓ (cycle detection via DFS coloring / topological sort) |
 | Dynamic Programming | 1 | Longest Palindromic Substring ✓ (expand-around-center) |
 | Greedy | 0 | Not started |
-| Intervals | 2 | Meeting Rooms ✓ (sort by start time, check consecutive pairs for overlap — first 2D-array sort via Comparator), Meeting Rooms II ✓ (sweep-line via TreeMap: +1 at start time, -1 at end time, running sum = concurrent meetings, max running sum = rooms needed) |
+| Intervals | 3 | Meeting Rooms ✓ (sort by start time, check consecutive pairs for overlap — first 2D-array sort via Comparator), Meeting Rooms II ✓ (sweep-line via TreeMap: +1 at start time, -1 at end time, running sum = concurrent meetings, max running sum = rooms needed), Insert Interval ✓ (three-pass merge: before / overlapping-merge / after) |
 | Bit Manipulation | 3 | Number of 1 Bits ✓, Missing Number ✓, Counting Bits ✓ |
 | Math | 1 | Add Strings ✓ (digit-by-digit addition with carry) |
 | Design | 2 | LRU Cache ✓ (needed mentor help; doubly linked list + hashmap), Time Based Key-Value Store ✓ (hashmap of lists + binary search on timestamp) |
@@ -289,6 +294,12 @@
 ---
 
 ## Session Notes
+
+**2026-11-30**
+- 76-day gap since the last session (2026-09-15) — well past the 30-day warm-up-sprint threshold, but this session opened with a direct batch-log request rather than a review sprint, so logged as given.
+- Batch of 10 confidence-only re-solves (conf 5 each, lateness decay applied per SM-2): #15 3Sum (Reps 2→3, Interval→81, next 2027-02-19), #133 Clone Graph (Reps 2→3, Interval→80, next 2027-02-18), #226 Invert Binary Tree (Reps 3→4, Interval→93, next 2027-03-03), #102 Binary Tree Level Order Traversal (Reps 3→4, Interval→94, next 2027-03-04), #101 Symmetric Tree (Reps 0→1, Interval→3, next 2026-12-03), #35 Search Insert Position (Reps 3→4, Interval→99, next 2027-03-09), #338 Counting Bits (Reps 3→4, Interval→80, next 2027-02-18), #23 Merge k Sorted Lists (Reps 0→1, Interval→3, next 2026-12-03), #129 Sum Root to Leaf Numbers (Reps 0→1, Interval→3, next 2026-12-03), #146 LRU Cache (Reps 0→1, Interval→3, next 2026-12-03). All clean passes despite the long gap — no regressions.
+- #739 Daily Temperatures: **new problem** (Stack 3→4, Gap 4→3). Conf 5, independent. Monotonic decreasing stack of indices — pop while the top is cooler than today, answer for each popped index is `i - poppedIndex`, push today last.
+- #57 Insert Interval: **new problem** (Intervals 2→3, Gap 3→2). Conf 5, independent. Three-pass merge: copy intervals ending before the new one, merge all overlapping intervals into one widened interval, copy intervals starting after it ends.
 
 **2026-09-15 (cont.)**
 - #235 Lowest Common Ancestor of a BST: conf 4 (approach-only recall), 36 days late against a 34-day interval (`lateness_ratio≈2.06`, decay 1 — Reps 4→3). Reps 3→4, EF 2.36 (flat), Interval 34→80, next 2026-12-04.
