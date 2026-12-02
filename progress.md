@@ -153,7 +153,6 @@
 | 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
-| 200 | Number of Islands | 2026-08-21 | 6 | 2.34 | 171 | 2027-02-08 | 0 | 0 |
 | 11 | Container With Most Water | 2026-08-21 | 5 | 3.00 | 174 | 2027-02-11 | 0 | 0 |
 | 133 | Clone Graph | 2026-11-30 | 3 | 2.44 | 80 | 2027-02-18 | 0 | 0 |
 | 338 | Counting Bits | 2026-11-30 | 4 | 2.46 | 80 | 2027-02-18 | 0 | 0 |
@@ -164,6 +163,7 @@
 | 20 | Valid Parentheses | 2026-08-21 | 6 | 2.64 | 261 | 2027-05-09 | 0 | 0 |
 | 33 | Search in Rotated Sorted Array | 2026-08-21 | 6 | 2.76 | 298 | 2027-06-15 | 0 | 0 |
 | 1 | Two Sum | 2026-08-21 | 6 | 3.00 | 420 | 2027-10-15 | 0 | 0 |
+| 200 | Number of Islands | 2026-12-02 | 7 | 2.34 | 400 | 2028-01-06 | 0 | 0 |
 
 ---
 
@@ -278,6 +278,7 @@
 - #20 Valid Parentheses — conf 5, reviewed far ahead of schedule (76 days early). Reps 5→6, EF 2.54→2.64, Interval 99→261, next 2027-05-09. Still clean at this distance.
 - #33 Search in Rotated Sorted Array — conf 5, reviewed far ahead of schedule (98 days early). Reps 5→6, EF 2.66→2.76, Interval 108→298, next 2027-06-15. Still clean.
 - #200 Number of Islands — conf 5, reviewed 50 days early. Reps 5→6, EF 2.24→2.34, Interval 73→171, next 2027-02-08. Still clean.
+- #200 Number of Islands — conf 4, solved via BFS for the first time (every prior solve used DFS flood-fill). First attempt happened to be the same session as a Rotting Oranges attempt that needed BFS and failed — switching traversal styles on a problem already deeply consolidated under DFS is a good sign of real flexibility, not rote memorization. Reps 6→7, EF 2.34 (flat), Interval 171→400, next 2028-01-06 — very long horizon now.
 - #23 Merge k Sorted Lists — conf 4, 7 days late (lateness decay dropped pre-grade Reps 1→0). Reps 0→1, EF 2.36 (flat), Interval→3, next 2026-08-24.
 - #129 Sum Root to Leaf Numbers — conf 4, 6 days late (decay Reps 1→0). Reps 0→1, EF 2.36 (flat), Interval→3, next 2026-08-24.
 - #146 LRU Cache — conf 4, 13 days late (decay Reps 1→0). Reps 0→1, EF 2.04 (flat), Interval→3, next 2026-08-24. Previously flagged "still not independent" after two mentor-assisted attempts — this pass didn't report needing help, worth confirming at the 08-24 retry whether that holds.
@@ -296,6 +297,10 @@
 ---
 
 ## Session Notes
+
+**2026-12-02**
+- #200 Number of Islands: conf 4, reviewed well ahead of schedule (next review wasn't due until 2027-02-08, so no decay applied). Solved via BFS for the first time ever — all six prior passes used the DFS flood-fill template. Reps 6→7, EF 2.34 (flat), Interval 171→400, next 2028-01-06.
+- Session also included an attempt at Rotting Oranges (not yet logged — reached for DFS first, realized it needs multi-source BFS, didn't land it independently). Pending confidence to file it.
 
 **2026-11-30 (cont.)**
 - #1011 Capacity To Ship Packages Within D Days: **new problem** (Binary Search 5→6, Gap 2→1). Conf 4, mentor hints needed. Explicitly recognized as the same binary-search-on-the-answer shape as #875 Koko Eating Bananas — search the capacity over `[max(weights), sum(weights)]`, feasibility = can it ship within D days at that capacity (greedy accumulate-and-reset), minimize capacity. Pattern transfer from Koko noticed independently before coding.
