@@ -10,7 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-11-30 – 2026-12-06 | 3 | 3 | ✅ done |
+| 2026-11-30 – 2026-12-06 | 4 | 3 | ✅ done |
 | 2026-08-31 – 2026-09-06 | 3 | 3 | ✅ done |
 | 2026-08-24 – 2026-08-30 | 4 | 3 | ✅ done |
 | 2026-08-17 – 2026-08-23 | 1 | 3 | ❌ missed |
@@ -31,8 +31,8 @@
 ---
 
 ## Stats
-- Total solved: 57
-- Easy: 28 | Medium: 27 | Hard: 2
+- Total solved: 58
+- Easy: 28 | Medium: 28 | Hard: 2
 - Tracker active since: 2026-05-01
 
 ---
@@ -44,6 +44,7 @@
 |------|---|-------|------------|----------|----------|-------|
 | 2026-11-30 | 57 | Insert Interval | Medium | Intervals | 1 | Conf 5, independent. Merge the new interval into the sorted non-overlapping list in three passes: copy intervals ending before the new one starts untouched, merge all intervals that overlap the new one into a single widened interval (min of starts, max of ends), then copy the remaining intervals that start after the new one ends. |
 | 2026-11-30 | 739 | Daily Temperatures | Medium | Stack | 1 | Conf 5, independent. Monotonic decreasing stack of indices — for each day, pop while the stack's top index has a cooler temperature than today, and for each popped index the answer is `i - poppedIndex`; push today's index last. |
+| 2026-12-02 | 994 | Rotting Oranges | Medium | Graphs | 1 | Conf 1, **fail**. Reached for DFS first (habit from flood-fill problems like Number of Islands), but rot spreads level-by-level from *all* initially rotten oranges simultaneously — that needs multi-source BFS, not DFS, to track the synchronized expansion correctly. Didn't land a working solution this session. |
 | 2026-11-30 | 1011 | Capacity To Ship Packages Within D Days | Medium | Binary Search | 1 | Conf 4; mentor hints needed. Binary-search-on-the-answer, same shape as #875 Koko Eating Bananas — search the ship capacity over `[max(weights), sum(weights)]`, feasibility check = can the packages be split into ≤ D groups where each group's sum ≤ capacity (greedy accumulate-and-reset scan), minimize capacity. |
 | 2026-09-05 | 207 | Course Schedule | Medium | Graphs | 1 | Conf 3; mentor-assisted. Model courses as a directed graph (prerequisite → course); the courses can all be finished iff the graph has no cycle — detect via DFS with a visiting/visited coloring (or Kahn's topological sort). |
 | 2026-09-01 | 981 | Time Based Key-Value Store | Medium | Design | 1 | Conf 4; solved with ideas from mentor. HashMap<String, List<[timestamp,value]>> per key, appended in increasing timestamp order (set is always increasing); `get` binary-searches the key's list for the largest timestamp ≤ the query. Second Design entry. |
@@ -142,6 +143,7 @@
 | 191 | Number of 1 Bits | 2026-09-11 | 4 | 2.12 | 59 | 2026-11-09 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-08-12 | 5 | 2.58 | 104 | 2026-11-24 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-07-10 | 6 | 2.34 | 143 | 2026-11-30 | 0 | 0 |
+| 994 | Rotting Oranges | 2026-12-02 | 0 | 1.96 | 1 | 2026-12-03 | 1 | 0 |
 | 101 | Symmetric Tree | 2026-11-30 | 1 | 2.14 | 3 | 2026-12-03 | 0 | 0 |
 | 1011 | Capacity To Ship Packages Within D Days | 2026-11-30 | 1 | 2.50 | 3 | 2026-12-03 | 0 | 0 |
 | 23 | Merge k Sorted Lists | 2026-11-30 | 1 | 2.46 | 3 | 2026-12-03 | 0 | 0 |
@@ -201,7 +203,7 @@
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
 | Heap / Priority Queue | 7 | 2 | **5** | 2026-08-11 | 0 | 🔥 urgent |
 | Backtracking | 8 | 0 | **8** | never | — | 🔥 urgent |
-| Graphs | 10 | 5 | **5** | 2026-09-05 | 0 | 🔥 urgent |
+| Graphs | 10 | 6 | **4** | 2026-12-02 | 0 | 🔥 urgent |
 | Dynamic Programming | 12 | 1 | **11** | 2026-05-27 | 0 | ⬇️ low (deprioritized) |
 | Greedy | 8 | 0 | **8** | never | — | 🔥 urgent |
 | Intervals | 5 | 3 | **2** | 2026-11-30 | 0 | 🔥 urgent |
@@ -226,7 +228,7 @@
 | Tries | 0 | Not started |
 | Heap / Priority Queue | 2 | Kth Largest Element in a Stream ✓ (first heap problem, PriorityQueue Queue-vs-Deque API confusion), Merge k Sorted Lists ✓ |
 | Backtracking | 0 | Not started |
-| Graphs | 5 | Number of Islands ✓ (flood-fill DFS), Clone Graph ✓, Max Area of Island ✓, Open the Lock ✓ (BFS on state graph), Course Schedule ✓ (cycle detection via DFS coloring / topological sort) |
+| Graphs | 6 | Number of Islands ✓ (flood-fill DFS), Clone Graph ✓, Max Area of Island ✓, Open the Lock ✓ (BFS on state graph), Course Schedule ✓ (cycle detection via DFS coloring / topological sort), Rotting Oranges ✗ (conf 1 fail — reached for DFS, needed multi-source BFS instead) |
 | Dynamic Programming | 1 | Longest Palindromic Substring ✓ (expand-around-center) |
 | Greedy | 0 | Not started |
 | Intervals | 3 | Meeting Rooms ✓ (sort by start time, check consecutive pairs for overlap — first 2D-array sort via Comparator), Meeting Rooms II ✓ (sweep-line via TreeMap: +1 at start time, -1 at end time, running sum = concurrent meetings, max running sum = rooms needed), Insert Interval ✓ (three-pass merge: before / overlapping-merge / after) |
@@ -297,6 +299,9 @@
 ---
 
 ## Session Notes
+
+**2026-12-02 (cont.)**
+- #994 Rotting Oranges: **new problem, fail** (Graphs 5→6, Gap 5→4). Conf 1. Reached for DFS first out of habit (the Number of Islands flood-fill template), but rot spreads level-by-level from *all* initially rotten oranges at once — that's multi-source BFS (seed the queue with every rotten cell, track minutes as BFS levels), not DFS. Didn't land a working solution. Tight retry tomorrow 2026-12-03 (Interval=1, Fails=1) — one more fail parks it.
 
 **2026-12-02**
 - #200 Number of Islands: conf 4, reviewed well ahead of schedule (next review wasn't due until 2027-02-08, so no decay applied). Solved via BFS for the first time ever — all six prior passes used the DFS flood-fill template. Reps 6→7, EF 2.34 (flat), Interval 171→400, next 2028-01-06.
