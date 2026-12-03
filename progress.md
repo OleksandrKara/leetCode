@@ -109,7 +109,6 @@
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
 | 543 | Diameter of Binary Tree | 2026-08-21 | 1 | 1.92 | 3 | 2026-08-24 | 0 | 0 |
-| 695 | Max Area of Island | 2026-08-21 | 1 | 2.80 | 3 | 2026-08-24 | 0 | 0 |
 | 735 | Asteroid Collision | 2026-08-21 | 1 | 2.60 | 3 | 2026-08-24 | 0 | 0 |
 | 875 | Koko Eating Bananas | 2026-08-21 | 1 | 1.96 | 3 | 2026-08-24 | 0 | 0 |
 | 498 | Diagonal Traverse | 2026-08-24 | 1 | 2.28 | 3 | 2026-08-27 | 0 | 0 |
@@ -151,6 +150,7 @@
 | 146 | LRU Cache | 2026-11-30 | 1 | 2.14 | 3 | 2026-12-03 | 0 | 0 |
 | 739 | Daily Temperatures | 2026-11-30 | 1 | 2.60 | 3 | 2026-12-03 | 0 | 0 |
 | 57 | Insert Interval | 2026-11-30 | 1 | 2.60 | 3 | 2026-12-03 | 0 | 0 |
+| 695 | Max Area of Island | 2026-12-03 | 1 | 2.90 | 3 | 2026-12-06 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-09-15 | 4 | 2.36 | 80 | 2026-12-04 | 0 | 0 |
 | 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
@@ -299,6 +299,9 @@
 ---
 
 ## Session Notes
+
+**2026-12-03**
+- #695 Max Area of Island: conf 5, 101 days late against a 3-day interval (`lateness_ratio≈34.67`, decay 5 — Reps already 0). Reps 0→1, EF 2.80→2.90, Interval→3, next 2026-12-06. Solved via BFS instead of the original DFS flood-fill — second grid problem in two days (after #200 Number of Islands on 12-02) switched to BFS cleanly, confirming the earlier DFS-only habit is breaking.
 
 **2026-12-02 (cont.)**
 - #994 Rotting Oranges: **new problem, fail** (Graphs 5→6, Gap 5→4). Conf 1. Reached for DFS first out of habit (the Number of Islands flood-fill template), but rot spreads level-by-level from *all* initially rotten oranges at once — that's multi-source BFS (seed the queue with every rotten cell, track minutes as BFS levels), not DFS. Didn't land a working solution. Tight retry tomorrow 2026-12-03 (Interval=1, Fails=1) — one more fail parks it.
