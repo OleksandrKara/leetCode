@@ -142,7 +142,6 @@
 | 191 | Number of 1 Bits | 2026-09-11 | 4 | 2.12 | 59 | 2026-11-09 | 0 | 0 |
 | 21 | Merge Two Sorted Lists | 2026-08-12 | 5 | 2.58 | 104 | 2026-11-24 | 0 | 0 |
 | 153 | Find Minimum in Rotated Sorted Array | 2026-07-10 | 6 | 2.34 | 143 | 2026-11-30 | 0 | 0 |
-| 994 | Rotting Oranges | 2026-12-02 | 0 | 1.96 | 1 | 2026-12-03 | 1 | 0 |
 | 101 | Symmetric Tree | 2026-11-30 | 1 | 2.14 | 3 | 2026-12-03 | 0 | 0 |
 | 1011 | Capacity To Ship Packages Within D Days | 2026-11-30 | 1 | 2.50 | 3 | 2026-12-03 | 0 | 0 |
 | 23 | Merge k Sorted Lists | 2026-11-30 | 1 | 2.46 | 3 | 2026-12-03 | 0 | 0 |
@@ -151,6 +150,7 @@
 | 739 | Daily Temperatures | 2026-11-30 | 1 | 2.60 | 3 | 2026-12-03 | 0 | 0 |
 | 57 | Insert Interval | 2026-11-30 | 1 | 2.60 | 3 | 2026-12-03 | 0 | 0 |
 | 695 | Max Area of Island | 2026-12-03 | 1 | 2.90 | 3 | 2026-12-06 | 0 | 0 |
+| 994 | Rotting Oranges | 2026-12-03 | 1 | 1.96 | 3 | 2026-12-06 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-09-15 | 4 | 2.36 | 80 | 2026-12-04 | 0 | 0 |
 | 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
@@ -299,6 +299,9 @@
 ---
 
 ## Session Notes
+
+**2026-12-03 (cont.)**
+- #994 Rotting Oranges: conf 4, tight retry on time (no decay). **Fails cleared 1→0** — multi-source BFS landed this time. Reps 0→1, EF 1.96 (flat), Interval→3, next 2026-12-06. Clean recovery one day after the DFS-habit fail.
 
 **2026-12-03**
 - #695 Max Area of Island: conf 5, 101 days late against a 3-day interval (`lateness_ratio≈34.67`, decay 5 — Reps already 0). Reps 0→1, EF 2.80→2.90, Interval→3, next 2026-12-06. Solved via BFS instead of the original DFS flood-fill — second grid problem in two days (after #200 Number of Islands on 12-02) switched to BFS cleanly, confirming the earlier DFS-only habit is breaking.
