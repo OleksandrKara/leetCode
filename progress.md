@@ -156,7 +156,7 @@
 | 994 | Rotting Oranges | 2026-12-03 | 1 | 1.96 | 3 | 2026-12-06 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-09-15 | 4 | 2.36 | 80 | 2026-12-04 | 0 | 0 |
 | 92 | Reverse Linked List II | 2026-12-07 | 1 | 2.36 | 3 | 2026-12-10 | 0 | 0 |
-| 394 | Decode String | 2026-12-08 | 1 | 2.36 | 3 | 2026-12-11 | 0 | 0 |
+| 394 | Decode String | 2026-12-08 | 2 | 2.36 | 3 | 2026-12-11 | 0 | 0 |
 | 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
@@ -304,6 +304,9 @@
 ---
 
 ## Session Notes
+
+**2026-12-08 (cont.)**
+- #394 Decode String: same-day second pass right after a mentor session, conf 4, faster. Reps 1→2, EF 2.36 (flat). User wants to repeat in a few days, so Interval kept at 3 (not SM-2's 7), next 2026-12-11.
 
 **2026-12-08**
 - #394 Decode String: **new problem** (Stack 4→5, Gap 3→2). Conf 3. Each `[` saves the outer context on a stack and each `]` restores it. New SR entry: Reps 0→1, EF 2.50→2.36, Interval→3, next 2026-12-11.
