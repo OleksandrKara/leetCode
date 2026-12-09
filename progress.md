@@ -10,7 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-12-07 – 2026-12-13 | 1 | 3 | ⏳ in progress |
+| 2026-12-07 – 2026-12-13 | 2 | 3 | ⏳ in progress |
 | 2026-11-30 – 2026-12-06 | 4 | 3 | ✅ done |
 | 2026-08-31 – 2026-09-06 | 3 | 3 | ✅ done |
 | 2026-08-24 – 2026-08-30 | 4 | 3 | ✅ done |
@@ -32,8 +32,8 @@
 ---
 
 ## Stats
-- Total solved: 59
-- Easy: 28 | Medium: 29 | Hard: 2
+- Total solved: 60
+- Easy: 28 | Medium: 30 | Hard: 2
 - Tracker active since: 2026-05-01
 
 ---
@@ -43,6 +43,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-12-08 | 394 | Decode String | Medium | Stack | 1 | Conf 3. Stack of (string so far, repeat count): push on `[`, on `]` pop and append the current segment repeated; build multi-digit counts with `k*10 + digit`. |
 | 2026-12-07 | 92 | Reverse Linked List II | Medium | Linked List | 1 | Conf 3, "easy to forget". Dummy node, walk to the node just before `left`, reverse only the `left..right` segment, reconnect both ends. Extends #206 Reverse Linked List with the boundary rewiring of #1669. |
 | 2026-11-30 | 57 | Insert Interval | Medium | Intervals | 1 | Conf 5, independent. Merge the new interval into the sorted non-overlapping list in three passes: copy intervals ending before the new one starts untouched, merge all intervals that overlap the new one into a single widened interval (min of starts, max of ends), then copy the remaining intervals that start after the new one ends. |
 | 2026-11-30 | 739 | Daily Temperatures | Medium | Stack | 1 | Conf 5, independent. Monotonic decreasing stack of indices — for each day, pop while the stack's top index has a cooler temperature than today, and for each popped index the answer is `i - poppedIndex`; push today's index last. |
@@ -155,6 +156,7 @@
 | 994 | Rotting Oranges | 2026-12-03 | 1 | 1.96 | 3 | 2026-12-06 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-09-15 | 4 | 2.36 | 80 | 2026-12-04 | 0 | 0 |
 | 92 | Reverse Linked List II | 2026-12-07 | 1 | 2.36 | 3 | 2026-12-10 | 0 | 0 |
+| 394 | Decode String | 2026-12-08 | 1 | 2.36 | 3 | 2026-12-11 | 0 | 0 |
 | 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
@@ -199,7 +201,7 @@
 | Arrays & Hashing | 10 | 6 | **4** | 2026-06-11 | 0 | 🔥 urgent |
 | Two Pointers | 5 | 4 | **1** | 2026-08-28 | 0 | 🔥 urgent |
 | Sliding Window | 6 | 3 | **3** | 2026-06-11 | 0 | 🔥 urgent |
-| Stack | 7 | 4 | **3** | 2026-11-30 | 0 | 🔥 urgent |
+| Stack | 7 | 5 | **2** | 2026-12-08 | 0 | 🔥 urgent |
 | Binary Search | 7 | 6 | **1** | 2026-11-30 | 0 | 🔥 urgent |
 | Linked List | 10 | 6 | **4** | 2026-12-07 | 0 | 🔥 urgent |
 | Trees | 12 | 11 | **1** | 2026-08-31 | 0 | 🔥 urgent |
@@ -224,7 +226,7 @@
 | Arrays & Hashing | 6 | Two Sum ✓, Valid Anagram ✓, Longest Consecutive Sequence ✓, Group Anagrams ✓, Top K Frequent Elements ✓, Contains Duplicate ✓ |
 | Two Pointers | 4 | Valid Palindrome ✓, Container With Most Water ✓, 3Sum ✓, Two Sum II - Input Array Is Sorted ✓ |
 | Sliding Window | 3 | Best Time to Buy and Sell Stock ✓, Longest Substring Without Repeating Characters ✓, Moving Average from Data Stream ✓ |
-| Stack | 4 | Valid Parentheses ✓, Min Stack ✓, Asteroid Collision ✓ (monotonic stack), Daily Temperatures ✓ (monotonic decreasing stack of indices) |
+| Stack | 5 | Valid Parentheses ✓, Min Stack ✓, Asteroid Collision ✓ (monotonic stack), Daily Temperatures ✓ (monotonic decreasing stack of indices), Decode String ✓ (stack for nested repeats) |
 | Binary Search | 6 | Find Minimum in Rotated Sorted Array ✓, Search in Rotated Sorted Array ✓, Search Insert Position ✓, Binary Search ✓, Koko Eating Bananas ✓ (binary-search-on-answer), Capacity To Ship Packages Within D Days ✓ (binary-search-on-answer, same shape as Koko) |
 | Linked List | 6 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓, Middle of Linked List ✓, Merge In Between Linked Lists ✓, Reverse Linked List II ✓ (partial reversal, flagged easy to forget) |
 | Trees | 11 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓, Validate Binary Search Tree ✓, Diameter of Binary Tree ✓, Sum Root to Leaf Numbers ✓, Symmetric Tree ✓, Binary Tree Right Side View ✓ |
@@ -302,6 +304,9 @@
 ---
 
 ## Session Notes
+
+**2026-12-08**
+- #394 Decode String: **new problem** (Stack 4→5, Gap 3→2). Conf 3. Each `[` saves the outer context on a stack and each `]` restores it. New SR entry: Reps 0→1, EF 2.50→2.36, Interval→3, next 2026-12-11.
 
 **2026-12-07**
 - #92 Reverse Linked List II: **new problem** (Linked List 5→6, Gap 5→4). Conf 3, flagged "easy to forget". The key is holding on to the node before `left` and the segment's original head (which becomes its tail) so both ends can be reconnected. New SR entry: Reps 0→1, EF 2.50→2.36, Interval→3, next 2026-12-10.
