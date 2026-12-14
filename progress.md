@@ -10,7 +10,8 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-12-07 – 2026-12-13 | 2 | 3 | ⏳ in progress |
+| 2026-12-14 – 2026-12-20 | 2 | 3 | ⏳ in progress |
+| 2026-12-07 – 2026-12-13 | 2 | 3 | ❌ missed |
 | 2026-11-30 – 2026-12-06 | 4 | 3 | ✅ done |
 | 2026-08-31 – 2026-09-06 | 3 | 3 | ✅ done |
 | 2026-08-24 – 2026-08-30 | 4 | 3 | ✅ done |
@@ -32,8 +33,8 @@
 ---
 
 ## Stats
-- Total solved: 60
-- Easy: 28 | Medium: 30 | Hard: 2
+- Total solved: 62
+- Easy: 30 | Medium: 30 | Hard: 2
 - Tracker active since: 2026-05-01
 
 ---
@@ -43,6 +44,8 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-12-14 | 2558 | Take Gifts From the Richest Pile | Easy | Heap / Priority Queue | 1 | Conf 5, independent. Max-heap of pile sizes; k times, pop the largest and push back `floor(sqrt(pile))`; answer is the sum of what remains. |
+| 2026-12-14 | 1046 | Last Stone Weight | Easy | Heap / Priority Queue | 1 | Conf 5, independent. Max-heap; while 2+ stones remain, pop the two heaviest and push back their difference if non-zero; answer is the last stone or 0. |
 | 2026-12-08 | 394 | Decode String | Medium | Stack | 1 | Conf 3. Stack of (string so far, repeat count): push on `[`, on `]` pop and append the current segment repeated; build multi-digit counts with `k*10 + digit`. |
 | 2026-12-07 | 92 | Reverse Linked List II | Medium | Linked List | 1 | Conf 3, "easy to forget". Dummy node, walk to the node just before `left`, reverse only the `left..right` segment, reconnect both ends. Extends #206 Reverse Linked List with the boundary rewiring of #1669. |
 | 2026-11-30 | 57 | Insert Interval | Medium | Intervals | 1 | Conf 5, independent. Merge the new interval into the sorted non-overlapping list in three passes: copy intervals ending before the new one starts untouched, merge all intervals that overlap the new one into a single widened interval (min of starts, max of ends), then copy the remaining intervals that start after the new one ends. |
@@ -134,7 +137,6 @@
 | 752 | Open the Lock | 2026-09-09 | 2 | 2.04 | 7 | 2026-09-16 | 0 | 0 |
 | 207 | Course Schedule | 2026-09-09 | 2 | 2.22 | 7 | 2026-09-16 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-09-15 | 1 | 1.84 | 3 | 2026-09-18 | 0 | 0 |
-| 347 | Top K Frequent Elements | 2026-08-11 | 3 | 2.54 | 39 | 2026-09-19 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-08-11 | 5 | 2.12 | 51 | 2026-10-01 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-07-15 | 5 | 2.52 | 90 | 2026-10-13 | 0 | 0 |
 | 98 | Validate Binary Search Tree | 2026-07-10 | 5 | 2.56 | 98 | 2026-10-16 | 0 | 0 |
@@ -157,6 +159,8 @@
 | 235 | Lowest Common Ancestor of a BST | 2026-09-15 | 4 | 2.36 | 80 | 2026-12-04 | 0 | 0 |
 | 92 | Reverse Linked List II | 2026-12-07 | 1 | 2.36 | 3 | 2026-12-10 | 0 | 0 |
 | 394 | Decode String | 2026-12-08 | 2 | 2.36 | 3 | 2026-12-11 | 0 | 0 |
+| 1046 | Last Stone Weight | 2026-12-14 | 1 | 2.60 | 3 | 2026-12-17 | 0 | 0 |
+| 2558 | Take Gifts From the Richest Pile | 2026-12-14 | 1 | 2.60 | 3 | 2026-12-17 | 0 | 0 |
 | 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
@@ -167,6 +171,7 @@
 | 226 | Invert Binary Tree | 2026-11-30 | 4 | 2.56 | 93 | 2027-03-03 | 0 | 0 |
 | 102 | Binary Tree Level Order Traversal | 2026-11-30 | 4 | 2.58 | 94 | 2027-03-04 | 0 | 0 |
 | 35 | Search Insert Position | 2026-11-30 | 4 | 2.58 | 99 | 2027-03-09 | 0 | 0 |
+| 347 | Top K Frequent Elements | 2026-12-14 | 3 | 2.64 | 99 | 2027-03-23 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-08-21 | 6 | 2.64 | 261 | 2027-05-09 | 0 | 0 |
 | 33 | Search in Rotated Sorted Array | 2026-08-21 | 6 | 2.76 | 298 | 2027-06-15 | 0 | 0 |
 | 1 | Two Sum | 2026-08-21 | 6 | 3.00 | 420 | 2027-10-15 | 0 | 0 |
@@ -206,7 +211,7 @@
 | Linked List | 10 | 6 | **4** | 2026-12-07 | 0 | 🔥 urgent |
 | Trees | 12 | 11 | **1** | 2026-08-31 | 0 | 🔥 urgent |
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
-| Heap / Priority Queue | 7 | 2 | **5** | 2026-08-11 | 0 | 🔥 urgent |
+| Heap / Priority Queue | 7 | 4 | **3** | 2026-12-14 | 0 | 🔥 urgent |
 | Backtracking | 8 | 0 | **8** | never | — | 🔥 urgent |
 | Graphs | 10 | 6 | **4** | 2026-12-02 | 0 | 🔥 urgent |
 | Dynamic Programming | 12 | 1 | **11** | 2026-05-27 | 0 | ⬇️ low (deprioritized) |
@@ -231,7 +236,7 @@
 | Linked List | 6 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓, Middle of Linked List ✓, Merge In Between Linked Lists ✓, Reverse Linked List II ✓ (partial reversal, flagged easy to forget) |
 | Trees | 11 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓, Validate Binary Search Tree ✓, Diameter of Binary Tree ✓, Sum Root to Leaf Numbers ✓, Symmetric Tree ✓, Binary Tree Right Side View ✓ |
 | Tries | 0 | Not started |
-| Heap / Priority Queue | 2 | Kth Largest Element in a Stream ✓ (first heap problem, PriorityQueue Queue-vs-Deque API confusion), Merge k Sorted Lists ✓ |
+| Heap / Priority Queue | 4 | Kth Largest Element in a Stream ✓ (first heap problem, PriorityQueue Queue-vs-Deque API confusion), Merge k Sorted Lists ✓, Last Stone Weight ✓ (max-heap, pop two and push difference), Take Gifts From the Richest Pile ✓ (max-heap, pop and push sqrt) |
 | Backtracking | 0 | Not started |
 | Graphs | 6 | Number of Islands ✓ (flood-fill DFS), Clone Graph ✓, Max Area of Island ✓, Open the Lock ✓ (BFS on state graph), Course Schedule ✓ (cycle detection via DFS coloring / topological sort), Rotting Oranges ✗ (conf 1 fail — reached for DFS, needed multi-source BFS instead) |
 | Dynamic Programming | 1 | Longest Palindromic Substring ✓ (expand-around-center) |
@@ -294,6 +299,7 @@
 - #735 Asteroid Collision — conf 5, 10 days late (decay Reps 1→0). Reps 0→1, EF 2.50→2.60, Interval→3, next 2026-08-24.
 - #875 Koko Eating Bananas — conf 4, 14 days late (decay Reps 1→0). Reps 0→1, EF 1.96 (flat), Interval→3, next 2026-08-24. Encouraging — no fail despite the long gap, given the rocky two-fail original history.
 - #1 Two Sum — conf 5, reviewed 117 days early. Reps 5→6, EF 2.90→3.00, Interval 140→420, next 2027-10-15. Sixth clean pass, no fails ever — very long horizon now.
+- #347 Top K Frequent Elements — conf 5, 86 days late (decay Reps 3→2). Reps 2→3, EF 2.54→2.64, Interval→99, next 2027-03-23. Stream sort mechanics held up across a long gap.
 
 ## Requested Problems
 *(Problems from interviews or specific areas to practice — prioritize these in upcoming sessions)*
@@ -304,6 +310,11 @@
 ---
 
 ## Session Notes
+
+**2026-12-14**
+- 6-day gap since 2026-12-08 (normal session). #92 (due 12-10) and #394 (due 12-11) are now overdue in the SR queue.
+- #1046 Last Stone Weight and #2558 Take Gifts From the Richest Pile: **new problems** (Heap / Priority Queue 2→4, Gap 5→3). Both conf 5, independent: max-heap, pop the largest, push back the transformed value. New SR entries: Reps 0→1, EF 2.60, Interval→3, next 2026-12-17 each.
+- #347 Top K Frequent Elements: conf 5, 86 days late against a 39-day interval (`lateness_ratio≈3.2`, decay 1 — Reps 3→2). Reps 2→3, EF 2.54→2.64, Interval→99, next 2027-03-23.
 
 **2026-12-08 (cont.)**
 - #394 Decode String: same-day second pass right after a mentor session, conf 4, faster. Reps 1→2, EF 2.36 (flat). User wants to repeat in a few days, so Interval kept at 3 (not SM-2's 7), next 2026-12-11.
