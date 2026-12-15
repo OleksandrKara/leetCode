@@ -157,7 +157,7 @@
 | 695 | Max Area of Island | 2026-12-03 | 1 | 2.90 | 3 | 2026-12-06 | 0 | 0 |
 | 994 | Rotting Oranges | 2026-12-03 | 1 | 1.96 | 3 | 2026-12-06 | 0 | 0 |
 | 235 | Lowest Common Ancestor of a BST | 2026-09-15 | 4 | 2.36 | 80 | 2026-12-04 | 0 | 0 |
-| 92 | Reverse Linked List II | 2026-12-07 | 1 | 2.36 | 3 | 2026-12-10 | 0 | 0 |
+| 92 | Reverse Linked List II | 2026-12-15 | 1 | 2.36 | 3 | 2026-12-18 | 0 | 0 |
 | 394 | Decode String | 2026-12-08 | 2 | 2.36 | 3 | 2026-12-11 | 0 | 0 |
 | 1046 | Last Stone Weight | 2026-12-14 | 1 | 2.60 | 3 | 2026-12-17 | 0 | 0 |
 | 2558 | Take Gifts From the Richest Pile | 2026-12-14 | 1 | 2.60 | 3 | 2026-12-17 | 0 | 0 |
@@ -312,6 +312,9 @@
 ---
 
 ## Session Notes
+
+**2026-12-15 (cont. 2)**
+- #92 Reverse Linked List II: conf 4 (up from conf 3 on the first solve), 5 days late against a 3-day interval (`lateness_ratio≈2.67`, decay 1 — Reps 1→0). Reps 0→1, EF 2.36 (flat), Interval→3, next 2026-12-18.
 
 **2026-12-15 (cont.)**
 - #703 Kth Largest Element in a Stream: conf 5, 88 days late against a 3-day interval (`lateness_ratio≈30`, decay 4, Reps already 1→0). Reps 0→1, EF 1.84→1.94, Interval→3, next 2026-12-18. Clean pass on a problem with a fail history (PriorityQueue API confusion) after a long gap; four heap problems in the last two days likely helped.
