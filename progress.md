@@ -10,7 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-12-14 – 2026-12-20 | 2 | 3 | ⏳ in progress |
+| 2026-12-14 – 2026-12-20 | 3 | 3 | ✅ done |
 | 2026-12-07 – 2026-12-13 | 2 | 3 | ❌ missed |
 | 2026-11-30 – 2026-12-06 | 4 | 3 | ✅ done |
 | 2026-08-31 – 2026-09-06 | 3 | 3 | ✅ done |
@@ -33,8 +33,8 @@
 ---
 
 ## Stats
-- Total solved: 62
-- Easy: 30 | Medium: 30 | Hard: 2
+- Total solved: 63
+- Easy: 31 | Medium: 30 | Hard: 2
 - Tracker active since: 2026-05-01
 
 ---
@@ -44,6 +44,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-12-15 | 3264 | Final Array State After K Multiplication Operations I | Easy | Heap / Priority Queue | 1 | Conf 5, independent. Min-heap ordered by (value, index); k times pop the smallest, multiply it, push it back; write results into the array by index. |
 | 2026-12-14 | 2558 | Take Gifts From the Richest Pile | Easy | Heap / Priority Queue | 1 | Conf 5, independent. Max-heap of pile sizes; k times, pop the largest and push back `floor(sqrt(pile))`; answer is the sum of what remains. |
 | 2026-12-14 | 1046 | Last Stone Weight | Easy | Heap / Priority Queue | 1 | Conf 5, independent. Max-heap; while 2+ stones remain, pop the two heaviest and push back their difference if non-zero; answer is the last stone or 0. |
 | 2026-12-08 | 394 | Decode String | Medium | Stack | 1 | Conf 3. Stack of (string so far, repeat count): push on `[`, on `]` pop and append the current segment repeated; build multi-digit counts with `k*10 + digit`. |
@@ -161,6 +162,7 @@
 | 394 | Decode String | 2026-12-08 | 2 | 2.36 | 3 | 2026-12-11 | 0 | 0 |
 | 1046 | Last Stone Weight | 2026-12-14 | 1 | 2.60 | 3 | 2026-12-17 | 0 | 0 |
 | 2558 | Take Gifts From the Richest Pile | 2026-12-14 | 1 | 2.60 | 3 | 2026-12-17 | 0 | 0 |
+| 3264 | Final Array State After K Multiplication Operations I | 2026-12-15 | 1 | 2.60 | 3 | 2026-12-18 | 0 | 0 |
 | 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
@@ -211,7 +213,7 @@
 | Linked List | 10 | 6 | **4** | 2026-12-07 | 0 | 🔥 urgent |
 | Trees | 12 | 11 | **1** | 2026-08-31 | 0 | 🔥 urgent |
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
-| Heap / Priority Queue | 7 | 4 | **3** | 2026-12-14 | 0 | 🔥 urgent |
+| Heap / Priority Queue | 7 | 5 | **2** | 2026-12-15 | 0 | 🔥 urgent |
 | Backtracking | 8 | 0 | **8** | never | — | 🔥 urgent |
 | Graphs | 10 | 6 | **4** | 2026-12-02 | 0 | 🔥 urgent |
 | Dynamic Programming | 12 | 1 | **11** | 2026-05-27 | 0 | ⬇️ low (deprioritized) |
@@ -236,7 +238,7 @@
 | Linked List | 6 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓, Middle of Linked List ✓, Merge In Between Linked Lists ✓, Reverse Linked List II ✓ (partial reversal, flagged easy to forget) |
 | Trees | 11 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓, Validate Binary Search Tree ✓, Diameter of Binary Tree ✓, Sum Root to Leaf Numbers ✓, Symmetric Tree ✓, Binary Tree Right Side View ✓ |
 | Tries | 0 | Not started |
-| Heap / Priority Queue | 4 | Kth Largest Element in a Stream ✓ (first heap problem, PriorityQueue Queue-vs-Deque API confusion), Merge k Sorted Lists ✓, Last Stone Weight ✓ (max-heap, pop two and push difference), Take Gifts From the Richest Pile ✓ (max-heap, pop and push sqrt) |
+| Heap / Priority Queue | 5 | Kth Largest Element in a Stream ✓ (first heap problem, PriorityQueue Queue-vs-Deque API confusion), Merge k Sorted Lists ✓, Last Stone Weight ✓ (max-heap, pop two and push difference), Take Gifts From the Richest Pile ✓ (max-heap, pop and push sqrt), Final Array State After K Multiplication Operations I ✓ (min-heap by value then index) |
 | Backtracking | 0 | Not started |
 | Graphs | 6 | Number of Islands ✓ (flood-fill DFS), Clone Graph ✓, Max Area of Island ✓, Open the Lock ✓ (BFS on state graph), Course Schedule ✓ (cycle detection via DFS coloring / topological sort), Rotting Oranges ✗ (conf 1 fail — reached for DFS, needed multi-source BFS instead) |
 | Dynamic Programming | 1 | Longest Palindromic Substring ✓ (expand-around-center) |
@@ -310,6 +312,9 @@
 ---
 
 ## Session Notes
+
+**2026-12-15**
+- #3264 Final Array State After K Multiplication Operations I: **new problem** (Heap / Priority Queue 4→5, Gap 3→2). Conf 5, independent. Min-heap with an index tie-break. New SR entry: Reps 0→1, EF 2.60, Interval→3, next 2026-12-18. Week of 12-14 hit 3/3.
 
 **2026-12-14**
 - 6-day gap since 2026-12-08 (normal session). #92 (due 12-10) and #394 (due 12-11) are now overdue in the SR queue.
