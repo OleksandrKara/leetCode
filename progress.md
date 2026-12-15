@@ -137,7 +137,6 @@
 | 876 | Middle of Linked List | 2026-07-20 | 4 | 2.90 | 56 | 2026-09-14 | 0 | 0 |
 | 752 | Open the Lock | 2026-09-09 | 2 | 2.04 | 7 | 2026-09-16 | 0 | 0 |
 | 207 | Course Schedule | 2026-09-09 | 2 | 2.22 | 7 | 2026-09-16 | 0 | 0 |
-| 703 | Kth Largest Element in a Stream | 2026-09-15 | 1 | 1.84 | 3 | 2026-09-18 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-08-11 | 5 | 2.12 | 51 | 2026-10-01 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-07-15 | 5 | 2.52 | 90 | 2026-10-13 | 0 | 0 |
 | 98 | Validate Binary Search Tree | 2026-07-10 | 5 | 2.56 | 98 | 2026-10-16 | 0 | 0 |
@@ -163,6 +162,7 @@
 | 1046 | Last Stone Weight | 2026-12-14 | 1 | 2.60 | 3 | 2026-12-17 | 0 | 0 |
 | 2558 | Take Gifts From the Richest Pile | 2026-12-14 | 1 | 2.60 | 3 | 2026-12-17 | 0 | 0 |
 | 3264 | Final Array State After K Multiplication Operations I | 2026-12-15 | 1 | 2.60 | 3 | 2026-12-18 | 0 | 0 |
+| 703 | Kth Largest Element in a Stream | 2026-12-15 | 1 | 1.94 | 3 | 2026-12-18 | 0 | 0 |
 | 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
@@ -312,6 +312,9 @@
 ---
 
 ## Session Notes
+
+**2026-12-15 (cont.)**
+- #703 Kth Largest Element in a Stream: conf 5, 88 days late against a 3-day interval (`lateness_ratio≈30`, decay 4, Reps already 1→0). Reps 0→1, EF 1.84→1.94, Interval→3, next 2026-12-18. Clean pass on a problem with a fail history (PriorityQueue API confusion) after a long gap; four heap problems in the last two days likely helped.
 
 **2026-12-15**
 - #3264 Final Array State After K Multiplication Operations I: **new problem** (Heap / Priority Queue 4→5, Gap 3→2). Conf 5, independent. Min-heap with an index tie-break. New SR entry: Reps 0→1, EF 2.60, Interval→3, next 2026-12-18. Week of 12-14 hit 3/3.
