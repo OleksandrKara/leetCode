@@ -164,7 +164,7 @@
 | 2558 | Take Gifts From the Richest Pile | 2026-12-14 | 1 | 2.60 | 3 | 2026-12-17 | 0 | 0 |
 | 3264 | Final Array State After K Multiplication Operations I | 2026-12-15 | 1 | 2.60 | 3 | 2026-12-18 | 0 | 0 |
 | 703 | Kth Largest Element in a Stream | 2026-12-15 | 1 | 1.94 | 3 | 2026-12-18 | 0 | 0 |
-| 55 | Jump Game | 2026-12-17 | 0 | 2.18 | 1 | 2026-12-18 | 1 | 0 |
+| 55 | Jump Game | 2026-12-18 | 1 | 2.18 | 3 | 2026-12-21 | 0 | 0 |
 | 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
@@ -244,7 +244,7 @@
 | Backtracking | 0 | Not started |
 | Graphs | 6 | Number of Islands ✓ (flood-fill DFS), Clone Graph ✓, Max Area of Island ✓, Open the Lock ✓ (BFS on state graph), Course Schedule ✓ (cycle detection via DFS coloring / topological sort), Rotting Oranges ✗ (conf 1 fail — reached for DFS, needed multi-source BFS instead) |
 | Dynamic Programming | 1 | Longest Palindromic Substring ✓ (expand-around-center) |
-| Greedy | 1 | Jump Game ✗ (conf 2 fail, first greedy problem; short code but the idea was hard to grasp) |
+| Greedy | 1 | Jump Game ✓ (conf 2 fail on 12-17, conf 4 on the 12-18 retry; first greedy problem) |
 | Intervals | 3 | Meeting Rooms ✓ (sort by start time, check consecutive pairs for overlap — first 2D-array sort via Comparator), Meeting Rooms II ✓ (sweep-line via TreeMap: +1 at start time, -1 at end time, running sum = concurrent meetings, max running sum = rooms needed), Insert Interval ✓ (three-pass merge: before / overlapping-merge / after) |
 | Bit Manipulation | 3 | Number of 1 Bits ✓, Missing Number ✓, Counting Bits ✓ |
 | Math | 1 | Add Strings ✓ (digit-by-digit addition with carry) |
@@ -314,6 +314,9 @@
 ---
 
 ## Session Notes
+
+**2026-12-18**
+- #55 Jump Game: conf 4 on the tight retry, on time (no decay). **Fails cleared 1→0.** Reps 0→1, EF 2.18 (flat), Interval→3, next 2026-12-21.
 
 **2026-12-17 (cont.)**
 - #55 Jump Game: **new problem** (Greedy 0→1, Gap 8→7, first Greedy entry). Conf 2 fail: the idea behind the short solution was hard to understand. Fails 0→1, Reps 0, EF 2.50→2.18, Interval→1, tight retry 2026-12-18 (user plans to work on it tomorrow). One more fail leaves Fails=2, so a third parks it.
