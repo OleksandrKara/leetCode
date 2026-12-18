@@ -313,6 +313,9 @@
 
 ## Session Notes
 
+**2026-12-17**
+- #347 Top K Frequent Elements: re-solved 3 days after the 12-14 review, this time with a bucket array (index = frequency, O(n) time) instead of the earlier stream sort (O(n log n)). No confidence given and the problem was not due, so SR state is unchanged (Reps 3, EF 2.64, next 2027-03-23).
+
 **2026-12-15 (cont. 2)**
 - #92 Reverse Linked List II: conf 4 (up from conf 3 on the first solve), 5 days late against a 3-day interval (`lateness_ratio≈2.67`, decay 1 — Reps 1→0). Reps 0→1, EF 2.36 (flat), Interval→3, next 2026-12-18.
 
