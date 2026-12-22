@@ -10,7 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-12-21 – 2026-12-27 | 1 | 3 | ⏳ in progress |
+| 2026-12-21 – 2026-12-27 | 2 | 3 | ⏳ in progress |
 | 2026-12-14 – 2026-12-20 | 4 | 3 | ✅ done |
 | 2026-12-07 – 2026-12-13 | 2 | 3 | ❌ missed |
 | 2026-11-30 – 2026-12-06 | 4 | 3 | ✅ done |
@@ -34,8 +34,8 @@
 ---
 
 ## Stats
-- Total solved: 65
-- Easy: 31 | Medium: 32 | Hard: 2
+- Total solved: 66
+- Easy: 31 | Medium: 33 | Hard: 2
 - Tracker active since: 2026-05-01
 
 ---
@@ -45,6 +45,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-12-22 | 210 | Course Schedule II | Medium | Graphs | 1 | Conf 5, independent. Same prerequisite graph as #207, but return the order: Kahn's topological sort (in-degree queue) or DFS post-order, and return an empty array if a cycle blocks it. |
 | 2026-12-21 | 134 | Gas Station | Medium | Greedy | 1 | Conf 3. Greedy single pass: track the running tank and the total surplus; when the tank drops below zero, the start can't be at or before this station, so restart from the next one. Same "reset on failure" thinking as #55 Jump Game. |
 | 2026-12-17 | 55 | Jump Game | Medium | Greedy | many | Conf 2, **fail**. Found the solution very hard to understand even though the code is short; retry planned for 12-18. First Greedy problem (Nvidia list). |
 | 2026-12-15 | 3264 | Final Array State After K Multiplication Operations I | Easy | Heap / Priority Queue | 1 | Conf 5, independent. Min-heap ordered by (value, index); k times pop the smallest, multiply it, push it back; write results into the array by index. |
@@ -168,6 +169,7 @@
 | 55 | Jump Game | 2026-12-18 | 1 | 2.18 | 3 | 2026-12-21 | 0 | 0 |
 | 134 | Gas Station | 2026-12-21 | 1 | 2.36 | 3 | 2026-12-24 | 0 | 0 |
 | 207 | Course Schedule | 2026-12-22 | 1 | 2.22 | 3 | 2026-12-25 | 0 | 0 |
+| 210 | Course Schedule II | 2026-12-22 | 1 | 2.60 | 3 | 2026-12-25 | 0 | 0 |
 | 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
@@ -220,7 +222,7 @@
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
 | Heap / Priority Queue | 7 | 5 | **2** | 2026-12-15 | 0 | 🔥 urgent |
 | Backtracking | 8 | 0 | **8** | never | — | 🔥 urgent |
-| Graphs | 10 | 6 | **4** | 2026-12-02 | 0 | 🔥 urgent |
+| Graphs | 10 | 7 | **3** | 2026-12-22 | 0 | 🔥 urgent |
 | Dynamic Programming | 12 | 1 | **11** | 2026-05-27 | 0 | ⬇️ low (deprioritized) |
 | Greedy | 8 | 2 | **6** | 2026-12-21 | 0 | 🔥 urgent |
 | Intervals | 5 | 3 | **2** | 2026-11-30 | 0 | 🔥 urgent |
@@ -245,7 +247,7 @@
 | Tries | 0 | Not started |
 | Heap / Priority Queue | 5 | Kth Largest Element in a Stream ✓ (first heap problem, PriorityQueue Queue-vs-Deque API confusion), Merge k Sorted Lists ✓, Last Stone Weight ✓ (max-heap, pop two and push difference), Take Gifts From the Richest Pile ✓ (max-heap, pop and push sqrt), Final Array State After K Multiplication Operations I ✓ (min-heap by value then index) |
 | Backtracking | 0 | Not started |
-| Graphs | 6 | Number of Islands ✓ (flood-fill DFS), Clone Graph ✓, Max Area of Island ✓, Open the Lock ✓ (BFS on state graph), Course Schedule ✓ (cycle detection via DFS coloring / topological sort), Rotting Oranges ✗ (conf 1 fail — reached for DFS, needed multi-source BFS instead) |
+| Graphs | 7 | Number of Islands ✓ (flood-fill DFS), Clone Graph ✓, Max Area of Island ✓, Open the Lock ✓ (BFS on state graph), Course Schedule ✓ (cycle detection via DFS coloring / topological sort), Rotting Oranges ✗ (conf 1 fail — reached for DFS, needed multi-source BFS instead), Course Schedule II ✓ (topological order, conf 5) |
 | Dynamic Programming | 1 | Longest Palindromic Substring ✓ (expand-around-center) |
 | Greedy | 2 | Jump Game ✓ (conf 2 fail on 12-17, conf 4 on the 12-18 retry; first greedy problem), Gas Station ✓ (conf 3, single-pass greedy with reset) |
 | Intervals | 3 | Meeting Rooms ✓ (sort by start time, check consecutive pairs for overlap — first 2D-array sort via Comparator), Meeting Rooms II ✓ (sweep-line via TreeMap: +1 at start time, -1 at end time, running sum = concurrent meetings, max running sum = rooms needed), Insert Interval ✓ (three-pass merge: before / overlapping-merge / after) |
@@ -317,6 +319,9 @@
 ---
 
 ## Session Notes
+
+**2026-12-22 (cont.)**
+- #210 Course Schedule II: **new problem** (Graphs 6→7, Gap 4→3). Conf 5, independent, the same day as the #207 review, so the topological-sort idea transferred directly. New SR entry: Reps 0→1, EF 2.50→2.60, Interval→3, next 2026-12-25.
 
 **2026-12-22**
 - #207 Course Schedule: conf 4, 97 days late against a 7-day interval (`lateness_ratio≈14.9`, decay 3 — Reps 2→0). Reps 0→1, EF 2.22 (flat), Interval→3, next 2026-12-25. Up from conf 3 on the last two passes.
