@@ -139,7 +139,6 @@
 | 155 | Min Stack | 2026-09-11 | 1 | 2.20 | 3 | 2026-09-14 | 0 | 0 |
 | 876 | Middle of Linked List | 2026-07-20 | 4 | 2.90 | 56 | 2026-09-14 | 0 | 0 |
 | 752 | Open the Lock | 2026-09-09 | 2 | 2.04 | 7 | 2026-09-16 | 0 | 0 |
-| 207 | Course Schedule | 2026-09-09 | 2 | 2.22 | 7 | 2026-09-16 | 0 | 0 |
 | 3 | Longest Substring Without Repeating Characters | 2026-08-11 | 5 | 2.12 | 51 | 2026-10-01 | 0 | 0 |
 | 104 | Maximum Depth of Binary Tree | 2026-07-15 | 5 | 2.52 | 90 | 2026-10-13 | 0 | 0 |
 | 98 | Validate Binary Search Tree | 2026-07-10 | 5 | 2.56 | 98 | 2026-10-16 | 0 | 0 |
@@ -168,6 +167,7 @@
 | 703 | Kth Largest Element in a Stream | 2026-12-15 | 1 | 1.94 | 3 | 2026-12-18 | 0 | 0 |
 | 55 | Jump Game | 2026-12-18 | 1 | 2.18 | 3 | 2026-12-21 | 0 | 0 |
 | 134 | Gas Station | 2026-12-21 | 1 | 2.36 | 3 | 2026-12-24 | 0 | 0 |
+| 207 | Course Schedule | 2026-12-22 | 1 | 2.22 | 3 | 2026-12-25 | 0 | 0 |
 | 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
@@ -317,6 +317,9 @@
 ---
 
 ## Session Notes
+
+**2026-12-22**
+- #207 Course Schedule: conf 4, 97 days late against a 7-day interval (`lateness_ratio≈14.9`, decay 3 — Reps 2→0). Reps 0→1, EF 2.22 (flat), Interval→3, next 2026-12-25. Up from conf 3 on the last two passes.
 
 **2026-12-21**
 - #134 Gas Station: **new problem** (Greedy 1→2, Gap 7→6). Conf 3, reason not yet given. New SR entry: Reps 0→1, EF 2.50→2.36, Interval→3, next 2026-12-24. Second Greedy problem in a week, same family as #55.
