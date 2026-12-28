@@ -45,6 +45,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-12-28 | 253 | Meeting Rooms II | Medium | Intervals | unknown | Repeat, conf 3 coach assessment; min-heap after guided oral review, List<Interval> comparator syntax assistance; user reports NeetCode accepted. |
 | 2026-12-22 | 210 | Course Schedule II | Medium | Graphs | 1 | Conf 5, independent. Same prerequisite graph as #207, but return the order: Kahn's topological sort (in-degree queue) or DFS post-order, and return an empty array if a cycle blocks it. |
 | 2026-12-21 | 134 | Gas Station | Medium | Greedy | 1 | Conf 3. Greedy single pass: track the running tank and the total surplus; when the tank drops below zero, the start can't be at or before this station, so restart from the next one. Same "reset on failure" thinking as #55 Jump Game. |
 | 2026-12-17 | 55 | Jump Game | Medium | Greedy | many | Conf 2, **fail**. Found the solution very hard to understand even though the code is short; retry planned for 12-18. First Greedy problem (Nvidia list). |
@@ -126,7 +127,6 @@
 | 1669 | Merge In Between Linked Lists | 2026-08-24 | 1 | 2.46 | 3 | 2026-08-27 | 0 | 0 |
 | 346 | Moving Average from Data Stream | 2026-07-10 | 4 | 2.80 | 49 | 2026-08-28 | 0 | 0 |
 | 252 | Meeting Rooms | 2026-08-26 | 1 | 2.50 | 3 | 2026-08-29 | 0 | 0 |
-| 253 | Meeting Rooms II | 2026-08-26 | 1 | 2.36 | 3 | 2026-08-29 | 0 | 0 |
 | 141 | Linked List Cycle | 2026-07-08 | 4 | 2.90 | 53 | 2026-08-30 | 0 | 0 |
 | 167 | Two Sum II - Input Array Is Sorted | 2026-08-28 | 1 | 2.60 | 3 | 2026-08-31 | 0 | 0 |
 | 217 | Contains Duplicate | 2026-07-10 | 4 | 2.90 | 53 | 2026-09-01 | 0 | 0 |
@@ -173,6 +173,7 @@
 | 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
+| 253 | Meeting Rooms II | 2026-12-28 | 1 | 2.22 | 3 | 2026-12-31 | 0 | 0 |
 | 11 | Container With Most Water | 2026-08-21 | 5 | 3.00 | 174 | 2027-02-11 | 0 | 0 |
 | 133 | Clone Graph | 2026-11-30 | 3 | 2.44 | 80 | 2027-02-18 | 0 | 0 |
 | 338 | Counting Bits | 2026-11-30 | 4 | 2.46 | 80 | 2027-02-18 | 0 | 0 |
@@ -321,7 +322,8 @@
 ## Session Notes
 
 **2026-12-28 — Voice review**
-- #253 and #252: oral confidence 2/5 each, guided recall, no code tested. Heap complexity drill: revisit fixed vs variable k, peek vs offer/poll, min-heap for largest k. Next independent check recommended 2026-12-29. See [voice_sessions.md](voice_sessions.md). Coding SM-2 and solved counts unchanged.
+- #253 and #252: oral confidence 2/5 each, guided recall, no code tested. Heap complexity drill: revisit fixed vs variable k, peek vs offer/poll, min-heap for largest k. Next independent check recommended 2026-12-29. See [voice_sessions.md](voice_sessions.md). At oral stage, coding SM-2 and solved counts unchanged.
+- Later same session #253: user reports NeetCode tests passed after coding with Java comparator assistance and prior guided algorithm recall. Coach grade 3 (assisted borderline pass), lateness decay Reps 1→0 then 0→1, EF 2.36→2.22, next 2026-12-31. Independent oral retry still recommended Dec 29. Unique solved count unchanged.
 
 
 **2026-12-22 (cont.)**
