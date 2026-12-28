@@ -10,7 +10,8 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-12-21 – 2026-12-27 | 2 | 3 | ⏳ in progress |
+| 2026-12-28 – 2027-01-03 | 1 | 3 | ⏳ in progress |
+| 2026-12-21 – 2026-12-27 | 2 | 3 | ❌ missed |
 | 2026-12-14 – 2026-12-20 | 4 | 3 | ✅ done |
 | 2026-12-07 – 2026-12-13 | 2 | 3 | ❌ missed |
 | 2026-11-30 – 2026-12-06 | 4 | 3 | ✅ done |
@@ -34,8 +35,8 @@
 ---
 
 ## Stats
-- Total solved: 66
-- Easy: 31 | Medium: 33 | Hard: 2
+- Total solved: 67
+- Easy: 31 | Medium: 34 | Hard: 2
 - Tracker active since: 2026-05-01
 
 ---
@@ -45,6 +46,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-12-28 | 34 | Find First and Last Position of Element in Sorted Array | Medium | Binary Search | 1 | Conf 4 (almost 5). Two binary searches: lower bound (first index with value >= target) and upper bound (first index with value > target, minus 1 for the last position). First time deliberately using lower and upper bounds. Learned what binary search returns when the target is missing: the insertion position. |
 | 2026-12-28 | 253 | Meeting Rooms II | Medium | Intervals | unknown | Repeat, conf 3 coach assessment; min-heap after guided oral review, List<Interval> comparator syntax assistance; user reports NeetCode accepted. |
 | 2026-12-22 | 210 | Course Schedule II | Medium | Graphs | 1 | Conf 5, independent. Same prerequisite graph as #207, but return the order: Kahn's topological sort (in-degree queue) or DFS post-order, and return an empty array if a cycle blocks it. |
 | 2026-12-21 | 134 | Gas Station | Medium | Greedy | 1 | Conf 3. Greedy single pass: track the running tank and the total surplus; when the tank drops below zero, the start can't be at or before this station, so restart from the next one. Same "reset on failure" thinking as #55 Jump Game. |
@@ -170,6 +172,7 @@
 | 134 | Gas Station | 2026-12-21 | 1 | 2.36 | 3 | 2026-12-24 | 0 | 0 |
 | 207 | Course Schedule | 2026-12-22 | 1 | 2.22 | 3 | 2026-12-25 | 0 | 0 |
 | 210 | Course Schedule II | 2026-12-22 | 1 | 2.60 | 3 | 2026-12-25 | 0 | 0 |
+| 34 | Find First and Last Position of Element in Sorted Array | 2026-12-28 | 1 | 2.50 | 3 | 2026-12-31 | 0 | 0 |
 | 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
@@ -217,7 +220,7 @@
 | Two Pointers | 5 | 4 | **1** | 2026-08-28 | 0 | 🔥 urgent |
 | Sliding Window | 6 | 3 | **3** | 2026-06-11 | 0 | 🔥 urgent |
 | Stack | 7 | 5 | **2** | 2026-12-08 | 0 | 🔥 urgent |
-| Binary Search | 7 | 6 | **1** | 2026-11-30 | 0 | 🔥 urgent |
+| Binary Search | 7 | 7 | **0** | 2026-12-28 | 0 | 🔥 urgent |
 | Linked List | 10 | 6 | **4** | 2026-12-07 | 0 | 🔥 urgent |
 | Trees | 12 | 11 | **1** | 2026-08-31 | 0 | 🔥 urgent |
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
@@ -242,7 +245,7 @@
 | Two Pointers | 4 | Valid Palindrome ✓, Container With Most Water ✓, 3Sum ✓, Two Sum II - Input Array Is Sorted ✓ |
 | Sliding Window | 3 | Best Time to Buy and Sell Stock ✓, Longest Substring Without Repeating Characters ✓, Moving Average from Data Stream ✓ |
 | Stack | 5 | Valid Parentheses ✓, Min Stack ✓, Asteroid Collision ✓ (monotonic stack), Daily Temperatures ✓ (monotonic decreasing stack of indices), Decode String ✓ (stack for nested repeats) |
-| Binary Search | 6 | Find Minimum in Rotated Sorted Array ✓, Search in Rotated Sorted Array ✓, Search Insert Position ✓, Binary Search ✓, Koko Eating Bananas ✓ (binary-search-on-answer), Capacity To Ship Packages Within D Days ✓ (binary-search-on-answer, same shape as Koko) |
+| Binary Search | 7 | Find Minimum in Rotated Sorted Array ✓, Search in Rotated Sorted Array ✓, Search Insert Position ✓, Binary Search ✓, Koko Eating Bananas ✓ (binary-search-on-answer), Capacity To Ship Packages Within D Days ✓ (binary-search-on-answer, same shape as Koko), Find First and Last Position ✓ (lower and upper bound) |
 | Linked List | 6 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓, Middle of Linked List ✓, Merge In Between Linked Lists ✓, Reverse Linked List II ✓ (partial reversal, flagged easy to forget) |
 | Trees | 11 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓, Validate Binary Search Tree ✓, Diameter of Binary Tree ✓, Sum Root to Leaf Numbers ✓, Symmetric Tree ✓, Binary Tree Right Side View ✓ |
 | Tries | 0 | Not started |
@@ -321,6 +324,10 @@
 
 ## Session Notes
 
+**2026-12-28**
+- 6-day gap since 2026-12-22 (normal session). Week of 12-21 closed at 2/3 (missed). Many SR items are overdue (#394 since 12-11).
+- Nvidia list check: of the 16 "most common in the last 6 months" problems, 5 are unsolved: #34 (done now), #93, #239, #42, #158. Planned order: #34, #93, #239, #42, #158.
+- #34 Find First and Last Position: **new problem** (Binary Search 6→7, Gap 1→0, target reached). Conf 4, almost 5. First time using lower and upper bounds: previously only used the plain lower-bound-style search, and never knew what binary search returns when the target is absent (the insertion position, same as #35 Search Insert Position). Two bound searches: first index with value >= target, first index with value > target. New SR entry: Reps 0→1, EF 2.50, Interval→3, next 2026-12-31.
 **2026-12-28 — Voice review**
 - #253 and #252: oral confidence 2/5 each, guided recall, no code tested. Heap complexity drill: revisit fixed vs variable k, peek vs offer/poll, min-heap for largest k. Next independent check recommended 2026-12-29. See [voice_sessions.md](voice_sessions.md). At oral stage, coding SM-2 and solved counts unchanged.
 - Later same session #253: user reports NeetCode tests passed after coding with Java comparator assistance and prior guided algorithm recall. Coach grade 3 (assisted borderline pass), lateness decay Reps 1→0 then 0→1, EF 2.36→2.22, next 2026-12-31. Independent oral retry still recommended Dec 29. Unique solved count unchanged.
