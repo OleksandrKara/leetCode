@@ -320,6 +320,10 @@
 
 ## Session Notes
 
+**2026-12-28 — Voice review**
+- #253 and #252: oral confidence 2/5 each, guided recall, no code tested. Heap complexity drill: revisit fixed vs variable k, peek vs offer/poll, min-heap for largest k. Next independent check recommended 2026-12-29. See [voice_sessions.md](voice_sessions.md). Coding SM-2 and solved counts unchanged.
+
+
 **2026-12-22 (cont.)**
 - #210 Course Schedule II: **new problem** (Graphs 6→7, Gap 4→3). Conf 5, independent, the same day as the #207 review, so the topological-sort idea transferred directly. New SR entry: Reps 0→1, EF 2.50→2.60, Interval→3, next 2026-12-25.
 
