@@ -284,3 +284,9 @@ The pattern-target table above is a **Phase 1 / breadth** milestone — hit coun
 ## Roadmap reference (NeetCode 150 order)
 
 Arrays & Hashing → Two Pointers → Sliding Window → Stack → Binary Search → Linked List → Trees → Tries → Heap → Backtracking → Graphs → DP → Greedy → Intervals → Bit Manipulation
+
+
+### Voice coaching — graduated hints
+- Ask one short question at a time; speak slowly and allow uninterrupted thinking and full answers. Do not finish the user's sentences.
+- Start with neutral clarification only. Ask permission before offering a hint; give the smallest conceptual nudge, then wait. Do not name the data structure, algorithm, or solution unless explicitly requested or the user agrees to escalate.
+- If the coach reveals the approach prematurely, mark independent recall as unassessed rather than treating it as an independent solve. Keep oral and coded results distinct.
