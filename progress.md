@@ -158,7 +158,6 @@
 | 1011 | Capacity To Ship Packages Within D Days | 2026-11-30 | 1 | 2.50 | 3 | 2026-12-03 | 0 | 0 |
 | 23 | Merge k Sorted Lists | 2026-11-30 | 1 | 2.46 | 3 | 2026-12-03 | 0 | 0 |
 | 129 | Sum Root to Leaf Numbers | 2026-11-30 | 1 | 2.46 | 3 | 2026-12-03 | 0 | 0 |
-| 146 | LRU Cache | 2026-11-30 | 1 | 2.14 | 3 | 2026-12-03 | 0 | 0 |
 | 739 | Daily Temperatures | 2026-11-30 | 1 | 2.60 | 3 | 2026-12-03 | 0 | 0 |
 | 57 | Insert Interval | 2026-11-30 | 1 | 2.60 | 3 | 2026-12-03 | 0 | 0 |
 | 695 | Max Area of Island | 2026-12-03 | 1 | 2.90 | 3 | 2026-12-06 | 0 | 0 |
@@ -177,6 +176,7 @@
 | 34 | Find First and Last Position of Element in Sorted Array | 2026-12-28 | 1 | 2.50 | 3 | 2026-12-31 | 0 | 0 |
 | 744 | Find Smallest Letter Greater Than Target | 2026-12-29 | 1 | 2.60 | 3 | 2027-01-01 | 0 | 0 |
 | 2529 | Maximum Count of Positive Integer and Negative Integer | 2026-12-29 | 1 | 2.60 | 3 | 2027-01-01 | 0 | 0 |
+| 146 | LRU Cache | 2026-12-29 | 1 | 2.14 | 3 | 2027-01-01 | 0 | 0 |
 | 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
@@ -327,6 +327,9 @@
 ---
 
 ## Session Notes
+
+**2026-12-29 (cont. 3)**
+- #146 LRU Cache: conf 4, 26 days late against a 3-day interval (`lateness_ratio≈9.7`, decay 3 — Reps 1→0). Reps 0→1, EF 2.14 (flat), Interval→3, next 2027-01-01. Nvidia-list problem; its history was shaky (conf 2 fail, mentor-assisted, then conf 4 and conf 5 passes), so a short interval is right.
 
 **2026-12-29 (cont. 2)**
 - #2529 Maximum Count of Positive Integer and Negative Integer: **new problem** (Binary Search 8→9, Gap -1→-2). Conf 5, independent. Third bound drill in a row after #34 and #744: negatives = lower bound of 0, positives = n minus the upper bound of 0. New SR entry: Reps 0→1, EF 2.60, Interval→3, next 2027-01-01. Week of 12-28 hit 3/3.
