@@ -183,10 +183,10 @@
 | 15 | 3Sum | 2026-11-30 | 3 | 2.48 | 81 | 2027-02-19 | 0 | 0 |
 | 226 | Invert Binary Tree | 2026-11-30 | 4 | 2.56 | 93 | 2027-03-03 | 0 | 0 |
 | 102 | Binary Tree Level Order Traversal | 2026-11-30 | 4 | 2.58 | 94 | 2027-03-04 | 0 | 0 |
-| 35 | Search Insert Position | 2026-11-30 | 4 | 2.58 | 99 | 2027-03-09 | 0 | 0 |
 | 347 | Top K Frequent Elements | 2026-12-14 | 3 | 2.64 | 99 | 2027-03-23 | 0 | 0 |
 | 20 | Valid Parentheses | 2026-08-21 | 6 | 2.64 | 261 | 2027-05-09 | 0 | 0 |
 | 33 | Search in Rotated Sorted Array | 2026-08-21 | 6 | 2.76 | 298 | 2027-06-15 | 0 | 0 |
+| 35 | Search Insert Position | 2026-12-29 | 5 | 2.68 | 255 | 2027-09-10 | 0 | 0 |
 | 1 | Two Sum | 2026-08-21 | 6 | 3.00 | 420 | 2027-10-15 | 0 | 0 |
 | 200 | Number of Islands | 2026-12-02 | 7 | 2.34 | 400 | 2028-01-06 | 0 | 0 |
 
@@ -323,6 +323,9 @@
 ---
 
 ## Session Notes
+
+**2026-12-29**
+- #35 Search Insert Position: conf 5, reviewed 70 days early (no decay), done on purpose to cement the lower-bound idea after #34. Reps 4→5, EF 2.58→2.68, Interval 99→255, next 2027-09-10. `left` at loop exit is the lower bound (first index with value >= target), the same fact #34 relies on.
 
 **2026-12-28**
 - 6-day gap since 2026-12-22 (normal session). Week of 12-21 closed at 2/3 (missed). Many SR items are overdue (#394 since 12-11).
