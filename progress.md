@@ -10,7 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-12-28 – 2027-01-03 | 2 | 3 | ⏳ in progress |
+| 2026-12-28 – 2027-01-03 | 3 | 3 | ✅ done |
 | 2026-12-21 – 2026-12-27 | 2 | 3 | ❌ missed |
 | 2026-12-14 – 2026-12-20 | 4 | 3 | ✅ done |
 | 2026-12-07 – 2026-12-13 | 2 | 3 | ❌ missed |
@@ -35,8 +35,8 @@
 ---
 
 ## Stats
-- Total solved: 68
-- Easy: 32 | Medium: 34 | Hard: 2
+- Total solved: 69
+- Easy: 33 | Medium: 34 | Hard: 2
 - Tracker active since: 2026-05-01
 
 ---
@@ -46,6 +46,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-12-29 | 2529 | Maximum Count of Positive Integer and Negative Integer | Easy | Binary Search | 1 | Conf 5, independent. On a sorted array, the negatives count is the lower bound of 0 and the positives count is n minus the upper bound of 0; the answer is the larger of the two. Uses both bounds in one problem. |
 | 2026-12-29 | 744 | Find Smallest Letter Greater Than Target | Easy | Binary Search | 1 | Conf 5, independent. Upper-bound search (first letter strictly greater than target), wrapping to `letters[0]` when none exists. Done on purpose to cement the upper bound after #34. |
 | 2026-12-28 | 34 | Find First and Last Position of Element in Sorted Array | Medium | Binary Search | 1 | Conf 4 (almost 5). Two binary searches: lower bound (first index with value >= target) and upper bound (first index with value > target, minus 1 for the last position). First time deliberately using lower and upper bounds. Learned what binary search returns when the target is missing: the insertion position. |
 | 2026-12-28 | 253 | Meeting Rooms II | Medium | Intervals | unknown | Repeat, conf 3 coach assessment; min-heap after guided oral review, List<Interval> comparator syntax assistance; user reports NeetCode accepted. |
@@ -175,6 +176,7 @@
 | 210 | Course Schedule II | 2026-12-22 | 1 | 2.60 | 3 | 2026-12-25 | 0 | 0 |
 | 34 | Find First and Last Position of Element in Sorted Array | 2026-12-28 | 1 | 2.50 | 3 | 2026-12-31 | 0 | 0 |
 | 744 | Find Smallest Letter Greater Than Target | 2026-12-29 | 1 | 2.60 | 3 | 2027-01-01 | 0 | 0 |
+| 2529 | Maximum Count of Positive Integer and Negative Integer | 2026-12-29 | 1 | 2.60 | 3 | 2027-01-01 | 0 | 0 |
 | 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
@@ -222,7 +224,7 @@
 | Two Pointers | 5 | 4 | **1** | 2026-08-28 | 0 | 🔥 urgent |
 | Sliding Window | 6 | 3 | **3** | 2026-06-11 | 0 | 🔥 urgent |
 | Stack | 7 | 5 | **2** | 2026-12-08 | 0 | 🔥 urgent |
-| Binary Search | 7 | 8 | **-1** | 2026-12-29 | 0 | 🔥 urgent |
+| Binary Search | 7 | 9 | **-2** | 2026-12-29 | 0 | 🔥 urgent |
 | Linked List | 10 | 6 | **4** | 2026-12-07 | 0 | 🔥 urgent |
 | Trees | 12 | 11 | **1** | 2026-08-31 | 0 | 🔥 urgent |
 | Tries | 3 | 0 | **3** | never | — | 🔥 urgent |
@@ -247,7 +249,7 @@
 | Two Pointers | 4 | Valid Palindrome ✓, Container With Most Water ✓, 3Sum ✓, Two Sum II - Input Array Is Sorted ✓ |
 | Sliding Window | 3 | Best Time to Buy and Sell Stock ✓, Longest Substring Without Repeating Characters ✓, Moving Average from Data Stream ✓ |
 | Stack | 5 | Valid Parentheses ✓, Min Stack ✓, Asteroid Collision ✓ (monotonic stack), Daily Temperatures ✓ (monotonic decreasing stack of indices), Decode String ✓ (stack for nested repeats) |
-| Binary Search | 8 | Find Minimum in Rotated Sorted Array ✓, Search in Rotated Sorted Array ✓, Search Insert Position ✓, Binary Search ✓, Koko Eating Bananas ✓ (binary-search-on-answer), Capacity To Ship Packages Within D Days ✓ (binary-search-on-answer, same shape as Koko), Find First and Last Position ✓ (lower and upper bound), Find Smallest Letter Greater Than Target ✓ (upper bound, wrap-around) |
+| Binary Search | 9 | Find Minimum in Rotated Sorted Array ✓, Search in Rotated Sorted Array ✓, Search Insert Position ✓, Binary Search ✓, Koko Eating Bananas ✓ (binary-search-on-answer), Capacity To Ship Packages Within D Days ✓ (binary-search-on-answer, same shape as Koko), Find First and Last Position ✓ (lower and upper bound), Find Smallest Letter Greater Than Target ✓ (upper bound, wrap-around), Maximum Count of Positive and Negative Integer ✓ (both bounds around 0) |
 | Linked List | 6 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓, Middle of Linked List ✓, Merge In Between Linked Lists ✓, Reverse Linked List II ✓ (partial reversal, flagged easy to forget) |
 | Trees | 11 | Invert Binary Tree ✓, Maximum Depth of Binary Tree ✓, Same Tree ✓, Subtree of Another Tree ✓, Lowest Common Ancestor of a BST ✓, Binary Tree Level Order Traversal ✓, Validate Binary Search Tree ✓, Diameter of Binary Tree ✓, Sum Root to Leaf Numbers ✓, Symmetric Tree ✓, Binary Tree Right Side View ✓ |
 | Tries | 0 | Not started |
@@ -325,6 +327,9 @@
 ---
 
 ## Session Notes
+
+**2026-12-29 (cont. 2)**
+- #2529 Maximum Count of Positive Integer and Negative Integer: **new problem** (Binary Search 8→9, Gap -1→-2). Conf 5, independent. Third bound drill in a row after #34 and #744: negatives = lower bound of 0, positives = n minus the upper bound of 0. New SR entry: Reps 0→1, EF 2.60, Interval→3, next 2027-01-01. Week of 12-28 hit 3/3.
 
 **2026-12-29 (cont.)**
 - #744 Find Smallest Letter Greater Than Target: **new problem** (Binary Search 7→8, past target, Gap 0→-1). Conf 5, independent, chosen on purpose to cement the upper bound after #34. The upper-bound search (first element strictly greater) plus wrap-around to index 0 when the search runs off the end. New SR entry: Reps 0→1, EF 2.60, Interval→3, next 2027-01-01.
