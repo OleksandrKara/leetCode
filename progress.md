@@ -10,7 +10,7 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
-| 2026-12-28 – 2027-01-03 | 3 | 3 | ✅ done |
+| 2026-12-28 – 2027-01-03 | 4 | 3 | ✅ done |
 | 2026-12-21 – 2026-12-27 | 2 | 3 | ❌ missed |
 | 2026-12-14 – 2026-12-20 | 4 | 3 | ✅ done |
 | 2026-12-07 – 2026-12-13 | 2 | 3 | ❌ missed |
@@ -35,8 +35,8 @@
 ---
 
 ## Stats
-- Total solved: 69
-- Easy: 33 | Medium: 34 | Hard: 2
+- Total solved: 70
+- Easy: 33 | Medium: 34 | Hard: 3
 - Tracker active since: 2026-05-01
 
 ---
@@ -46,6 +46,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-12-30 | 239 | Sliding Window Maximum | Hard | Sliding Window | 1 | Conf 3; needed help with the solution and failed to define the PriorityQueue comparator. Solved with a max-heap of (value, index) pairs: for each window, pop the top while its index is outside the window (lazy deletion), then the top is the max. O(n log n); the optimal O(n) uses a monotonic deque. |
 | 2026-12-29 | 2529 | Maximum Count of Positive Integer and Negative Integer | Easy | Binary Search | 1 | Conf 5, independent. On a sorted array, the negatives count is the lower bound of 0 and the positives count is n minus the upper bound of 0; the answer is the larger of the two. Uses both bounds in one problem. |
 | 2026-12-29 | 744 | Find Smallest Letter Greater Than Target | Easy | Binary Search | 1 | Conf 5, independent. Upper-bound search (first letter strictly greater than target), wrapping to `letters[0]` when none exists. Done on purpose to cement the upper bound after #34. |
 | 2026-12-28 | 34 | Find First and Last Position of Element in Sorted Array | Medium | Binary Search | 1 | Conf 4 (almost 5). Two binary searches: lower bound (first index with value >= target) and upper bound (first index with value > target, minus 1 for the last position). First time deliberately using lower and upper bounds. Learned what binary search returns when the target is missing: the insertion position. |
@@ -177,6 +178,7 @@
 | 744 | Find Smallest Letter Greater Than Target | 2026-12-29 | 1 | 2.60 | 3 | 2027-01-01 | 0 | 0 |
 | 2529 | Maximum Count of Positive Integer and Negative Integer | 2026-12-29 | 1 | 2.60 | 3 | 2027-01-01 | 0 | 0 |
 | 146 | LRU Cache | 2026-12-29 | 1 | 2.14 | 3 | 2027-01-01 | 0 | 0 |
+| 239 | Sliding Window Maximum | 2026-12-30 | 1 | 2.36 | 3 | 2027-01-02 | 0 | 0 |
 | 49 | Group Anagrams | 2026-09-11 | 5 | 2.68 | 108 | 2026-12-28 | 0 | 0 |
 | 242 | Valid Anagram | 2026-08-11 | 5 | 2.90 | 140 | 2026-12-29 | 0 | 0 |
 | 125 | Valid Palindrome | 2026-08-12 | 5 | 2.90 | 140 | 2026-12-30 | 0 | 0 |
@@ -222,7 +224,7 @@
 |---------|--------|--------|-----|----------|------------|----------|
 | Arrays & Hashing | 10 | 6 | **4** | 2026-06-11 | 0 | 🔥 urgent |
 | Two Pointers | 5 | 4 | **1** | 2026-08-28 | 0 | 🔥 urgent |
-| Sliding Window | 6 | 3 | **3** | 2026-06-11 | 0 | 🔥 urgent |
+| Sliding Window | 6 | 4 | **2** | 2026-12-30 | 0 | 🔥 urgent |
 | Stack | 7 | 5 | **2** | 2026-12-08 | 0 | 🔥 urgent |
 | Binary Search | 7 | 9 | **-2** | 2026-12-29 | 0 | 🔥 urgent |
 | Linked List | 10 | 6 | **4** | 2026-12-07 | 0 | 🔥 urgent |
@@ -247,7 +249,7 @@
 |----------|----------------|----------------|
 | Arrays & Hashing | 6 | Two Sum ✓, Valid Anagram ✓, Longest Consecutive Sequence ✓, Group Anagrams ✓, Top K Frequent Elements ✓, Contains Duplicate ✓ |
 | Two Pointers | 4 | Valid Palindrome ✓, Container With Most Water ✓, 3Sum ✓, Two Sum II - Input Array Is Sorted ✓ |
-| Sliding Window | 3 | Best Time to Buy and Sell Stock ✓, Longest Substring Without Repeating Characters ✓, Moving Average from Data Stream ✓ |
+| Sliding Window | 4 | Best Time to Buy and Sell Stock ✓, Longest Substring Without Repeating Characters ✓, Moving Average from Data Stream ✓, Sliding Window Maximum ✓ (max-heap with lazy deletion, conf 3; monotonic deque not yet tried) |
 | Stack | 5 | Valid Parentheses ✓, Min Stack ✓, Asteroid Collision ✓ (monotonic stack), Daily Temperatures ✓ (monotonic decreasing stack of indices), Decode String ✓ (stack for nested repeats) |
 | Binary Search | 9 | Find Minimum in Rotated Sorted Array ✓, Search in Rotated Sorted Array ✓, Search Insert Position ✓, Binary Search ✓, Koko Eating Bananas ✓ (binary-search-on-answer), Capacity To Ship Packages Within D Days ✓ (binary-search-on-answer, same shape as Koko), Find First and Last Position ✓ (lower and upper bound), Find Smallest Letter Greater Than Target ✓ (upper bound, wrap-around), Maximum Count of Positive and Negative Integer ✓ (both bounds around 0) |
 | Linked List | 6 | Reverse Linked List ✓, Merge Two Sorted Lists ✓, Linked List Cycle ✓, Middle of Linked List ✓, Merge In Between Linked Lists ✓, Reverse Linked List II ✓ (partial reversal, flagged easy to forget) |
@@ -317,6 +319,7 @@
 - #875 Koko Eating Bananas — conf 4, 14 days late (decay Reps 1→0). Reps 0→1, EF 1.96 (flat), Interval→3, next 2026-08-24. Encouraging — no fail despite the long gap, given the rocky two-fail original history.
 - #1 Two Sum — conf 5, reviewed 117 days early. Reps 5→6, EF 2.90→3.00, Interval 140→420, next 2027-10-15. Sixth clean pass, no fails ever — very long horizon now.
 - #347 Top K Frequent Elements — conf 5, 86 days late (decay Reps 3→2). Reps 2→3, EF 2.54→2.64, Interval→99, next 2027-03-23. Stream sort mechanics held up across a long gap.
+- Java comparators for PriorityQueue (conf 3 on #239 Sliding Window Maximum, 2026-12-30; also needed comparator-syntax help on #253 Meeting Rooms II on 12-28): defining `(a, b) -> ...` for pairs and tie-breaks is a repeated stumbling block, not a one-off. Drill with #692 Top K Frequent Words (frequency desc, then alphabetical) and #973 K Closest Points. Also: #239 solved with the O(n log n) heap, the O(n) monotonic deque is still untried.
 
 ## Requested Problems
 *(Problems from interviews or specific areas to practice — prioritize these in upcoming sessions)*
@@ -327,6 +330,9 @@
 ---
 
 ## Session Notes
+
+**2026-12-30**
+- #239 Sliding Window Maximum: **new problem** (Sliding Window 3→4, Gap 3→2; first Hard since #23). Conf 3, needed help with the solution and failed at defining the comparator for the max-heap (user wants more comparator practice). Max-heap of (value, index) with lazy deletion of out-of-window indices. Attempts inferred as 1. New SR entry: Reps 0→1, EF 2.50→2.36, Interval→3, next 2027-01-02. Week of 12-28 now 4/3.
 
 **2026-12-29 (cont. 3)**
 - #146 LRU Cache: conf 4, 26 days late against a 3-day interval (`lateness_ratio≈9.7`, decay 3 — Reps 1→0). Reps 0→1, EF 2.14 (flat), Interval→3, next 2027-01-01. Nvidia-list problem; its history was shaky (conf 2 fail, mentor-assisted, then conf 4 and conf 5 passes), so a short interval is right.
